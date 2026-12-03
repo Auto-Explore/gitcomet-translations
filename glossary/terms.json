@@ -1,0 +1,7 @@
+{
+  "protected": [
+    "GitComet", "GitComet Pro", "Git", "GitHub", "GitLab", "Bitbucket", "Gitea", "Forgejo",
+    "Azure DevOps", "SSH", "HTTPS", "GPG", "OpenAI", "Anthropic", "Stripe"
+  ],
+  "terms": []
+}

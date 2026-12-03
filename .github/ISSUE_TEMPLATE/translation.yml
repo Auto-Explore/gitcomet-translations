@@ -1,0 +1,53 @@
+name: Report a translation issue
+description: A wrong, unclear or missing translation in any GitComet product.
+title: "[translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. The links in GitComet, GitComet Pro, the account portal, the emails, the website and the documentation fill in the first fields for you. You only need to say what you saw and what it should say.
+        Please do not include anything private, such as an email address, a repository name or a licence key.
+  - type: input
+    id: locale
+    attributes:
+      label: Language
+      description: The language code, such as ja, ar or zh-Hant.
+    validations:
+      required: true
+  - type: input
+    id: surface
+    attributes:
+      label: Where
+      description: desktop, desktop-pro, portal, mail, website, docs or readme.
+    validations:
+      required: true
+  - type: input
+    id: ref
+    attributes:
+      label: Page, screen or email
+      description: A page path such as getting-started/index.md, a screen such as portal.billing, or an email id.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Only for the desktop app.
+  - type: input
+    id: rev
+    attributes:
+      label: Translation revision
+      description: Filled in by the product. Leave it as it is.
+  - type: textarea
+    id: seen
+    attributes:
+      label: What you saw
+      description: The wording as it appears, copied if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should say
+      description: Your suggestion, and why if it is not obvious. A rough suggestion is fine.
+    validations:
+      required: true

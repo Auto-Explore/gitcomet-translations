@@ -1,0 +1,42 @@
+[package]
+name = "gitcomet-translations"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "AGPL-3.0-only"
+description = "GitComet's translations, embedded per surface and per launch language"
+repository = "https://github.com/Auto-Explore/gitcomet-translations"
+publish = false
+build = "build.rs"
+include = [
+    "/build.rs",
+    "/src/**",
+    "/source/**",
+    "/locales/**",
+    "/locales.json",
+    "/surfaces.json",
+    "/status.json",
+    "/LICENSE-AGPL-3.0",
+    "/NOTICE",
+]
+
+# One feature per surface the Rust package serves (surfaces.json lists
+# "rust" in its packages). A build embeds only the surfaces it enables.
+[features]
+default = []
+desktop = []
+desktop-pro = []
+mail = []
+# en-XA and ar-XB, generated from English. Embedded only when this feature is
+# on and the build profile is not release, so they never reach a release.
+pseudo = []
+
+[dependencies]
+miniz_oxide = "0.8"
+
+[build-dependencies]
+miniz_oxide = "0.8"
+serde_json = "1"
+
+[lints.rust]
+unsafe_code = "forbid"

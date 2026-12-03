@@ -1,0 +1,23 @@
+{
+  "surfaces": [
+    { "id": "desktop", "format": "fluent", "owner": "Auto-Explore/GitComet", "path": "crates/*/i18n/en/*.ftl",
+      "consumers": ["Community desktop", "Pro desktop"], "packages": ["rust"] },
+    { "id": "desktop-pro", "format": "fluent", "owner": "Auto-Explore/gitcomet_pro", "path": "desktop/crates-pro/*/i18n/en/*.ftl",
+      "consumers": ["Pro desktop"], "packages": ["rust"] },
+    { "id": "portal", "format": "fluent", "owner": "Auto-Explore/gitcomet_pro", "path": "web/src/i18n/en/portal.ftl",
+      "consumers": ["Account portal"], "packages": ["npm"], "single_file": "portal.ftl" },
+    { "id": "mail", "format": "fluent", "owner": "Auto-Explore/gitcomet_pro", "path": "services/crates/*/i18n/en/*.ftl",
+      "consumers": ["Worker email"], "packages": ["rust"] },
+    { "id": "website", "format": "fluent", "owner": "Auto-Explore/gitcomet_website", "path": "src/i18n/en/*.ftl",
+      "consumers": ["Website build"], "packages": ["npm"] },
+    { "id": "docs", "format": "markdown", "owner": "Auto-Explore/gitcomet_docs", "path": "src/**/*.md",
+      "consumers": ["Docs build"], "packages": ["npm"] },
+    { "id": "readme", "format": "markdown", "owner": "Auto-Explore/GitComet", "path": "README.md",
+      "consumers": ["Readers on GitHub"], "packages": [] }
+  ],
+  "never": [
+    "LICENSE*", "NOTICE", "CLA*.md", "AI_POLICY.md", "CONTRIBUTING.md", "TRANSLATIONS_POLICY.md",
+    "legal/**", "**/legal/**", "**/eula/**", "**/eula.md", "**/terms*.md", "**/privacy*.md",
+    "**/subprocessors*.md", "**/security-overview*.md", "**/accessibility-statement*.md"
+  ]
+}

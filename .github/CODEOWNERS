@@ -1,0 +1,16 @@
+# The maintainer reviews everything. Each language's reviewers are added on its
+# line as they join, and are listed in locales.json too.
+*                   @Havunen
+
+/locales/zh-Hans/   @Havunen
+/locales/zh-Hant/   @Havunen
+/locales/es/        @Havunen
+/locales/ja/        @Havunen
+/locales/ko/        @Havunen
+/locales/ru/        @Havunen
+/locales/ar/        @Havunen
+/locales/hi/        @Havunen
+
+# Only the tool writes these.
+/meta/              @Havunen
+/status.json        @Havunen

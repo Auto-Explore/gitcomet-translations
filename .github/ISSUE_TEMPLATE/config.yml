@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A problem with GitComet itself
+    url: https://github.com/Auto-Explore/GitComet/issues
+    about: Bugs and feature requests for the app go to the GitComet repository.

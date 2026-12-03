@@ -1,0 +1,35 @@
+{
+  "name": "gitcomet-translations",
+  "version": "0.1.0",
+  "description": "GitComet's translations, one export per surface",
+  "license": "AGPL-3.0-only",
+  "repository": "github:Auto-Explore/gitcomet-translations",
+  "type": "module",
+  "engines": { "node": ">=20.10" },
+  "files": [
+    "js/",
+    "source/portal/",
+    "source/website/",
+    "source/docs/",
+    "locales/*/portal/",
+    "locales/*/website/",
+    "locales/*/docs/",
+    "locales.json",
+    "surfaces.json",
+    "status.json",
+    "LICENSE-AGPL-3.0",
+    "NOTICE"
+  ],
+  "exports": {
+    ".": "./js/index.js",
+    "./portal": "./js/portal.js",
+    "./website": "./js/website.js",
+    "./docs": "./js/docs.js",
+    "./locales.json": "./locales.json",
+    "./status.json": "./status.json",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node --test tests/consumer-node/consumer.test.mjs"
+  }
+}

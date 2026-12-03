@@ -1,0 +1,42 @@
+# The one required check. It runs on every pull request, needs no secret,
+# starts no model and finishes in about a minute.
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: l10n check
+        env:
+          # Only the translations GitHub App (sync and after-merge pull requests)
+          # may change meta/ and status.json. Rename it here when it is created.
+          L10N_ALLOW_GENERATED: ${{ github.event.pull_request.user.login == 'gitcomet-translations[bot]' && '1' || '0' }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ -n "$BASE" ]; then
+            python3 tools/l10n check --base "$BASE"
+          else
+            python3 tools/l10n check
+          fi
+      - name: Tool tests
+        run: python3 -m unittest discover -s tests

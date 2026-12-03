@@ -1,0 +1,501 @@
+{
+  "locales": {
+    "ar": {
+      "ai": 2,
+      "edited": 1,
+      "low_score": 1,
+      "messages": 9,
+      "missing": 6,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {
+        "desktop": {
+          "ai": 1,
+          "edited": 1,
+          "low_score": 1,
+          "messages": 5,
+          "missing": 3,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs": {
+          "ai": 1,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 0,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "mail": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "portal": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "website": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        }
+      },
+      "tier": "ai"
+    },
+    "es": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 9,
+      "missing": 9,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {
+        "desktop": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 5,
+          "missing": 5,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "mail": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "portal": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "website": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        }
+      },
+      "tier": "ai"
+    },
+    "hi": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 9,
+      "missing": 9,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {
+        "desktop": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 5,
+          "missing": 5,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "mail": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "portal": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "website": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        }
+      },
+      "tier": "ai"
+    },
+    "ja": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 9,
+      "missing": 9,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {
+        "desktop": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 5,
+          "missing": 5,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "mail": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "portal": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "website": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        }
+      },
+      "tier": "ai"
+    },
+    "ko": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 9,
+      "missing": 9,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {
+        "desktop": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 5,
+          "missing": 5,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "mail": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "portal": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "website": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        }
+      },
+      "tier": "ai"
+    },
+    "ru": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 9,
+      "missing": 9,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {
+        "desktop": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 5,
+          "missing": 5,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "mail": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "portal": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "website": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        }
+      },
+      "tier": "ai"
+    },
+    "zh-Hans": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 9,
+      "missing": 9,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {
+        "desktop": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 5,
+          "missing": 5,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "mail": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "portal": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "website": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        }
+      },
+      "tier": "ai"
+    },
+    "zh-Hant": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 9,
+      "missing": 9,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {
+        "desktop": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 5,
+          "missing": 5,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "mail": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "portal": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "website": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 1,
+          "missing": 1,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        }
+      },
+      "tier": "ai"
+    }
+  },
+  "source": "en"
+}

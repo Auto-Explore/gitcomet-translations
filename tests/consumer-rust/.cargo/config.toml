@@ -1,0 +1,2 @@
+[env]
+GITCOMET_TRANSLATIONS_ROOT = { value = "../fixtures/catalog", relative = true }

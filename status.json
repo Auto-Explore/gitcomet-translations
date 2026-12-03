@@ -1,0 +1,93 @@
+{
+  "locales": {
+    "ar": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 0,
+      "missing": 0,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {},
+      "tier": "ai"
+    },
+    "es": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 0,
+      "missing": 0,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {},
+      "tier": "ai"
+    },
+    "hi": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 0,
+      "missing": 0,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {},
+      "tier": "ai"
+    },
+    "ja": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 0,
+      "missing": 0,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {},
+      "tier": "ai"
+    },
+    "ko": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 0,
+      "missing": 0,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {},
+      "tier": "ai"
+    },
+    "ru": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 0,
+      "missing": 0,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {},
+      "tier": "ai"
+    },
+    "zh-Hans": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 0,
+      "missing": 0,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {},
+      "tier": "ai"
+    },
+    "zh-Hant": {
+      "ai": 0,
+      "edited": 0,
+      "low_score": 0,
+      "messages": 0,
+      "missing": 0,
+      "reviewed": 0,
+      "stale": 0,
+      "surfaces": {},
+      "tier": "ai"
+    }
+  },
+  "source": "en"
+}

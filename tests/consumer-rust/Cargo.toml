@@ -1,0 +1,15 @@
+# A product as the plan describes it: the desktop feature only, reading the
+# test catalog in tests/fixtures/catalog. Run: cargo test (from this folder).
+[package]
+name = "consumer-rust"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+gitcomet-translations = { path = "../..", features = ["desktop"] }
+
+[features]
+pseudo = ["gitcomet-translations/pseudo"]
+
+[workspace]
