@@ -102,10 +102,21 @@ gitcomet open .
 شغّل `gitcomet --help` لعرض الخيارات.
 """
 
+def _hashes(text: str) -> dict[str, str]:
+    return {e.id: e.content_hash() for e in fluent.parse(text).entries}
+
+
+_SRC, _AR = _hashes(SOURCE_FTL), _hashes(AR_FTL)
 AR_RECORDS = {
-    "settings-general-language-label": {"origin": "ai", "stale": False, "source_hash": "x", "ai_hash": "y",
-                                        "panel": {"scores": {"accuracy": 3, "terminology": 3, "fluency": 1, "style": 3}}},
-    "changes-file-count": {"origin": "edited", "stale": False, "source_hash": "x", "ai_hash": "z"},
+    "settings-general-language-label": {
+        "origin": "ai", "stale": False, "source_hash": _SRC["settings-general-language-label"],
+        "ai_hash": _AR["settings-general-language-label"],
+        "panel": {"scores": {"accuracy": 3, "terminology": 3, "fluency": 1, "style": 3}},
+    },
+    "changes-file-count": {
+        "origin": "edited", "stale": False, "source_hash": _SRC["changes-file-count"],
+        "ai_hash": "000000000000", "text_hash": _AR["changes-file-count"],
+    },
 }
 
 
