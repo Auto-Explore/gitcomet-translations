@@ -18,7 +18,7 @@ LOCALE_KEYS = {"tag", "name", "english", "dir", "status", "fallback", "os", "plu
 REQUIRED_LOCALE_KEYS = LOCALE_KEYS - {"cjk"}
 SURFACE_KEYS = {"id", "format", "owner", "path", "consumers", "packages", "single_file"}
 REQUIRED_SURFACE_KEYS = SURFACE_KEYS - {"single_file"}
-RECORD_KEYS = {"origin", "stale", "source_hash", "ai_hash", "panel", "reused_from", "edited_by", "reviewed_by"}
+RECORD_KEYS = {"origin", "stale", "source_hash", "ai_hash", "text_hash", "panel", "reused_from", "edited_by", "reviewed_by"}
 GENERATED = ("meta/", "status.json")
 
 

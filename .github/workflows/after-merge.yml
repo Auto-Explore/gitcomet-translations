@@ -1,0 +1,101 @@
+# After every merge to main, and on a reviewer's "/reviewed <path>" comment:
+# turn what people did into records, markers, status and credits (F-13, F-14),
+# and open a pull request with the result. Contributors never touch metadata.
+#
+# Needs the translations GitHub App: its id in the variable L10N_APP_ID and
+# its private key in the secret L10N_APP_PRIVATE_KEY. The App is the only
+# author allowed to change meta/ and status.json (see check.yml).
+name: after-merge
+
+on:
+  push:
+    branches: [main]
+    paths: ["locales/**", "source/**", "glossary/**", "locales.json"]
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: after-merge
+  cancel-in-progress: false
+
+jobs:
+  record:
+    if: >-
+      github.event_name != 'issue_comment' ||
+      startsWith(github.event.comment.body, '/reviewed ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 50
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Records for the merged pull request
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.sha }}
+          BEFORE: ${{ github.event.before }}
+          REPO: ${{ github.repository }}
+        run: |
+          # Credit the authors of the merged pull request, then mark what its
+          # listed reviewers approved.
+          pr=$(gh api "repos/$REPO/commits/$SHA/pulls" --jq '.[0].number // empty')
+          authors=$(gh api "repos/$REPO/commits/$SHA/pulls" --jq '.[0].user.login // empty' | grep -v '\[bot\]$' || true)
+          args=()
+          for a in $authors; do args+=(--author "$a"); done
+          python3 tools/l10n record "${args[@]}"
+          if [ -n "$pr" ]; then
+            for reviewer in $(gh api "repos/$REPO/pulls/$pr/reviews" --jq '[.[] | select(.state == "APPROVED") | .user.login] | unique | .[]'); do
+              python3 tools/l10n review --reviewer "$reviewer" --base "$BEFORE" || true
+            done
+          fi
+      - name: Records for a /reviewed comment
+        if: github.event_name == 'issue_comment'
+        env:
+          LOGIN: ${{ github.event.comment.user.login }}
+          BODY: ${{ github.event.comment.body }}
+        run: |
+          path=$(printf '%s\n' "$BODY" | head -1 | sed -n 's#^/reviewed \(locales/[A-Za-z0-9/._-]*\)\s*$#\1#p')
+          if [ -z "$path" ]; then echo "Usage: /reviewed locales/<language>/<surface>/<file>"; exit 1; fi
+          python3 tools/l10n review --reviewer "$LOGIN" --file "$path"
+      - name: Manual run
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 tools/l10n record
+      - name: Anything to commit?
+        id: diff
+        run: |
+          python3 tools/l10n check
+          if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        if: steps.diff.outputs.changed == 'true'
+        id: app
+        with:
+          app-id: ${{ vars.L10N_APP_ID }}
+          private-key: ${{ secrets.L10N_APP_PRIVATE_KEY }}
+      - name: Open or update the records pull request
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          branch="l10n/records-${GITHUB_RUN_ID}"
+          git config user.name "gitcomet-translations[bot]"
+          git config user.email "gitcomet-translations[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add -A
+          git commit -qm "Update translation records"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${REPO}" "$branch"
+          number=$(gh api "repos/$REPO/pulls" -f title="Update translation records" -f head="$branch" -f base=main \
+            -f body="Records, markers, status and credits after the latest merge, written by tools/l10n." --jq .number)
+          # Merges itself once the required check passes.
+          gh pr merge "$number" --repo "$REPO" --auto --squash || \
+            echo "Auto-merge is off for this repository; a maintainer merges #$number."
