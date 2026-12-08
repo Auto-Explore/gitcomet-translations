@@ -47,3 +47,14 @@ Reports through the issue form need no signature. Questions about contribution p
 ## Code of the tool
 
 `tools/l10n` uses the Python standard library only, and its tests use `unittest`. The Rust crate and the npm package are described in [PACKAGES.md](PACKAGES.md). Code changes here follow the [GitComet AI policy](https://github.com/Auto-Explore/GitComet/blob/dev/AI_POLICY.md).
+
+### The model panel
+
+`python3 tools/l10n translate` runs the panel on whatever is missing or out of date. Add `--dry-run` to list the work without calling a model. `models.json` names each model:
+
+```json
+{ "name": "proposer-a", "provider": "anthropic", "model": "<model id>", "role": "proposer",
+  "secret": "ANTHROPIC_API_KEY", "effort": "medium", "input_usd_per_mtok": 4, "output_usd_per_mtok": 20 }
+```
+
+`role` is `proposer`, `judge` or `back-translator`. The back-translator is optional, and the judge does the back-translation when there is none. `panel.proposers` sets how many proposers take part, and they must come from different providers. `budget.run_cap_usd` stops a run once it has spent that much. `provider` is `anthropic`, `openai` or `google`. A new provider needs an adapter in `tools/l10n/providers.py`. `secret` is the name of the repository secret that holds the key.

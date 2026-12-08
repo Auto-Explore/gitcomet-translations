@@ -6,6 +6,8 @@ Commands:
   record [--author L]  after a merge: turn people's changes into records, markers and status
   review --reviewer L (--file PATH | --base REF)
                        mark a whole file, or what changed since REF, as reviewed by L
+  translate [--locale T] [--surface S] [--dry-run] [--transcript DIR]
+                       run the model panel on what is missing or out of date
 """
 
 from __future__ import annotations
@@ -18,7 +20,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from l10n import check, record, status  # noqa: E402
+from l10n import check, record, status, translate  # noqa: E402
+from l10n.providers import ProviderError  # noqa: E402
 from l10n.repo import load  # noqa: E402
 
 
@@ -37,6 +40,11 @@ def main(argv: list[str] | None = None) -> int:
     group = v.add_mutually_exclusive_group(required=True)
     group.add_argument("--file", action="append", help="a translation file under locales/ to mark whole")
     group.add_argument("--base", help="mark the messages that changed since this ref")
+    t = sub.add_parser("translate", help="run the model panel")
+    t.add_argument("--locale", action="append", help="only this language (repeatable)")
+    t.add_argument("--surface", action="append", help="only this surface (repeatable)")
+    t.add_argument("--dry-run", action="store_true", help="list the work without calling any model")
+    t.add_argument("--transcript", type=Path, help="write the full exchange and token use here")
     args = parser.parse_args(argv)
     root = args.root.resolve()
 
@@ -59,6 +67,22 @@ def main(argv: list[str] | None = None) -> int:
         for p in problems:
             print(p)
         return 1
+    if args.command == "translate":
+        try:
+            summaries, panel = translate.run(repo, args.locale, args.surface, args.dry_run, transcript_dir=args.transcript)
+        except (ProviderError, translate.BudgetExceeded) as e:
+            print(f"l10n translate: {e}", file=sys.stderr)
+            return 1
+        failed = 0
+        for s_ in summaries:
+            if s_["todo"]:
+                print(f"{s_['file']}: {s_['todo']} to do, {s_['reused']} reused, {s_['translated']} translated"
+                      + (f", failed: {', '.join(s_['failed'])}" if s_["failed"] else ""))
+                failed += len(s_["failed"])
+        if panel:
+            for m in panel.models:
+                print(f"{m.name}: {m.usage.input_tokens} in, {m.usage.output_tokens} out, ${m.cost_usd:.2f}")
+        return 1 if failed else 0
     if args.command == "record":
         for path in record.run(repo, args.author):
             print(f"wrote {path.relative_to(root)}")
