@@ -1,7 +1,263 @@
 {
   "protected": [
-    "GitComet", "GitComet Pro", "Git", "GitHub", "GitLab", "Bitbucket", "Gitea", "Forgejo",
-    "Azure DevOps", "SSH", "HTTPS", "GPG", "OpenAI", "Anthropic", "Stripe"
+    "Anthropic",
+    "Azure DevOps",
+    "Bitbucket",
+    "Forgejo",
+    "Git",
+    "GitComet",
+    "GitComet Pro",
+    "Gitea",
+    "GitHub",
+    "GitLab",
+    "GPG",
+    "HEAD",
+    "HTTPS",
+    "OpenAI",
+    "SSH",
+    "Stripe"
   ],
-  "terms": []
+  "terms": [
+    {
+      "en": "commit",
+      "note": "A saved snapshot, and the act of saving one. Noun and verb.",
+      "translations": {
+        "zh-Hans": "提交",
+        "zh-Hant": "提交",
+        "es": "commit",
+        "ru": "коммит",
+        "ko": "커밋"
+      }
+    },
+    {
+      "en": "branch",
+      "translations": {
+        "zh-Hans": "分支",
+        "zh-Hant": "分支",
+        "es": "rama",
+        "ru": "ветка",
+        "ko": "브랜치"
+      }
+    },
+    {
+      "en": "merge",
+      "note": "Noun and verb. Spanish verb: fusionar.",
+      "translations": {
+        "zh-Hans": "合并",
+        "zh-Hant": "合併",
+        "es": "fusión",
+        "ru": "слияние",
+        "ko": "병합"
+      }
+    },
+    {
+      "en": "rebase",
+      "note": "Russian verb: переместить.",
+      "translations": {
+        "zh-Hans": "变基",
+        "zh-Hant": "重定基底",
+        "es": "rebase",
+        "ru": "перемещение",
+        "ko": "리베이스"
+      }
+    },
+    {
+      "en": "stash",
+      "note": "Noun and verb. Chinese: n. 储藏区 / 貯存區, v. 储藏 / 貯存.",
+      "translations": {
+        "zh-Hans": "储藏",
+        "zh-Hant": "貯存",
+        "es": "stash",
+        "ru": "спрятать",
+        "ko": "스태시"
+      }
+    },
+    {
+      "en": "tag",
+      "translations": {
+        "zh-Hans": "标签",
+        "zh-Hant": "標籤",
+        "es": "tag",
+        "ru": "метка",
+        "ko": "태그"
+      }
+    },
+    {
+      "en": "remote",
+      "note": "A remote repository.",
+      "translations": {
+        "zh-Hans": "远程仓库",
+        "zh-Hant": "遠端版本庫",
+        "es": "remoto",
+        "ru": "внешний репозиторий",
+        "ko": "리모트"
+      }
+    },
+    {
+      "en": "repository",
+      "translations": {
+        "zh-Hans": "仓库",
+        "zh-Hant": "版本庫",
+        "es": "repositorio",
+        "ru": "репозиторий",
+        "ko": "저장소"
+      }
+    },
+    {
+      "en": "working tree",
+      "note": "Also worktree. The checked-out files.",
+      "translations": {
+        "zh-Hans": "工作区",
+        "zh-Hant": "工作區",
+        "es": "árbol de trabajo",
+        "ru": "рабочий каталог",
+        "ko": "작업 폴더"
+      }
+    },
+    {
+      "en": "index",
+      "note": "The staging area. Git's Chinese uses 暂存区 / 暫存區 for the staging area and 索引 for the index itself.",
+      "translations": {
+        "zh-Hans": "索引",
+        "zh-Hant": "索引",
+        "es": "índice",
+        "ru": "индекс",
+        "ko": "인덱스"
+      }
+    },
+    {
+      "en": "stage",
+      "note": "To add changes to the index. Unstage is the opposite.",
+      "translations": {
+        "zh-Hans": "暂存",
+        "zh-Hant": "暫存",
+        "es": "stage",
+        "ru": "индексировать",
+        "ko": "스테이징"
+      }
+    },
+    {
+      "en": "cherry-pick",
+      "translations": {
+        "zh-Hans": "拣选",
+        "zh-Hant": "揀選",
+        "es": "cherry-pick",
+        "ru": "копирование коммита",
+        "ko": "커밋 빼오기"
+      }
+    },
+    {
+      "en": "fetch",
+      "translations": {
+        "zh-Hans": "获取",
+        "zh-Hant": "抓取",
+        "es": "extraer",
+        "ru": "извлечь",
+        "ko": "가져오기"
+      }
+    },
+    {
+      "en": "pull",
+      "translations": {
+        "zh-Hans": "拉取",
+        "zh-Hant": "拉取",
+        "es": "pull",
+        "ru": "получить"
+      }
+    },
+    {
+      "en": "push",
+      "translations": {
+        "zh-Hans": "推送",
+        "zh-Hant": "推送",
+        "es": "empujar",
+        "ru": "отправить",
+        "ko": "푸시"
+      }
+    },
+    {
+      "en": "clone",
+      "translations": {
+        "zh-Hans": "克隆",
+        "zh-Hant": "拓製",
+        "es": "clonar",
+        "ru": "клонировать",
+        "ko": "복제"
+      }
+    },
+    {
+      "en": "checkout",
+      "note": "Switching to a branch or commit.",
+      "translations": {
+        "zh-Hans": "检出",
+        "zh-Hant": "簽出",
+        "es": "checkout",
+        "ru": "переключиться"
+      }
+    },
+    {
+      "en": "submodule",
+      "translations": {
+        "zh-Hans": "子模组",
+        "zh-Hant": "子模組",
+        "es": "submódulo",
+        "ru": "подмодуль",
+        "ko": "하위 모듈"
+      }
+    },
+    {
+      "en": "conflict",
+      "translations": {
+        "zh-Hans": "冲突",
+        "zh-Hant": "衝突",
+        "es": "conflicto",
+        "ru": "конфликт",
+        "ko": "충돌"
+      }
+    },
+    {
+      "en": "upstream",
+      "note": "The branch a local branch tracks.",
+      "translations": {
+        "zh-Hans": "上游",
+        "zh-Hant": "上游",
+        "es": "upstream",
+        "ru": "вышестоящая ветка",
+        "ko": "업스트림"
+      }
+    },
+    {
+      "en": "fast-forward",
+      "translations": {
+        "zh-Hans": "快进",
+        "zh-Hant": "快轉",
+        "es": "fast-forward",
+        "ru": "быстрая перемотка",
+        "ko": "정방향 진행"
+      }
+    },
+    {
+      "en": "hunk",
+      "note": "A block of changed lines in a diff.",
+      "translations": {
+        "zh-Hans": "补丁块",
+        "zh-Hant": "區塊",
+        "es": "fragmento",
+        "ru": "блок изменений",
+        "ko": "부분"
+      }
+    },
+    {
+      "en": "revert",
+      "note": "Undoing a commit with a new commit.",
+      "translations": {
+        "zh-Hans": "还原",
+        "zh-Hant": "還原",
+        "es": "revertir",
+        "ru": "обратить изменения",
+        "ko": "되돌리기"
+      }
+    }
+  ],
+  "about": "Git terms follow Git's own translation where Git ships that language (zh-Hans, zh-Hant, es, ru, ko), from git/git po/*.po. A language with no entry for a term, including Japanese, Arabic and Hindi, which Git does not ship, keeps the English word in Latin script. English Git words always work in search."
 }

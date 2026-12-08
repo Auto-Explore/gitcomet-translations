@@ -189,6 +189,9 @@ def _check_glossary(repo: Repo) -> list[Problem]:
         return out
     if not isinstance(g.get("protected"), list) or not all(isinstance(w, str) and w for w in g["protected"]):
         out.append(Problem("glossary/terms.json", 0, "protected must be a list of words"))
+    unknown_top = g.keys() - {"about", "protected", "terms"}
+    if unknown_top:
+        out.append(Problem("glossary/terms.json", 0, f"unknown key {', '.join(sorted(unknown_top))}"))
     tags = {l["tag"] for l in repo.translated_locales}
     for n, term in enumerate(g.get("terms", [])):
         name = term.get("en", f"terms[{n}]") if isinstance(term, dict) else f"terms[{n}]"

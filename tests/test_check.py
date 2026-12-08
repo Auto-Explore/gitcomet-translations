@@ -129,6 +129,10 @@ class Catalog:
         for name in ("locales.json", "surfaces.json", "models.json", "glossary/terms.json", "README.md"):
             (self.root / name).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy(ROOT / name, self.root / name)
+        for instructions in ROOT.glob("locales/*/instructions.md"):
+            target = self.root / instructions.relative_to(ROOT)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(instructions, target)
         self.write("source/desktop/settings.ftl", SOURCE_FTL)
         self.write("locales/ar/desktop/settings.ftl", AR_FTL)
         self.write("locales/ja/desktop/settings.ftl", JA_FTL)
@@ -174,7 +178,9 @@ class CleanCatalog(unittest.TestCase):
     def test_the_package_fixture_passes_and_matches_the_manifests(self):
         fixture = ROOT / "tests" / "fixtures" / "catalog"
         self.assertEqual([str(p) for p in check.run(fixture)], [])
-        for name in ("locales.json", "surfaces.json", "models.json", "glossary/terms.json"):
+        names = ["locales.json", "surfaces.json", "models.json", "glossary/terms.json"]
+        names += [p.relative_to(ROOT).as_posix() for p in ROOT.glob("locales/*/instructions.md")]
+        for name in names:
             self.assertEqual((fixture / name).read_text(encoding="utf-8"), (ROOT / name).read_text(encoding="utf-8"),
                              f"tests/fixtures/catalog/{name} must be a copy of {name}")
 
@@ -299,6 +305,14 @@ class SeededMistakes(unittest.TestCase):
         self.assertFails("front matter needs title")
 
     # Layout and the manifests
+    def test_launch_language_without_instructions(self):
+        (self.c.root / "locales/hi/instructions.md").unlink()
+        self.assertFails("locales/hi/instructions.md: every launch language needs its instructions")
+
+    def test_glossary_term_for_unknown_language(self):
+        self.c.edit_json("glossary/terms.json", lambda d: d["terms"][0]["translations"].update({"fr": "commit"}))
+        self.assertFails("commit: unknown locale fr")
+
     def test_unknown_locale_folder(self):
         self.c.write("locales/fr/desktop/settings.ftl", "")
         self.assertFails("locales/fr: unknown locale")

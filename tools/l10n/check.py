@@ -56,6 +56,9 @@ def check_layout(repo: Repo) -> list[Problem]:
                         continue
                     if q.name not in surfaces:
                         out.append(Problem(rel(repo.root, q), 0, "unknown surface: add it to surfaces.json first"))
+    for loc in repo.locales:
+        if loc["status"] == "launch" and not (repo.root / "locales" / loc["tag"] / "instructions.md").is_file():
+            out.append(Problem(f"locales/{loc['tag']}/instructions.md", 0, "every launch language needs its instructions for translators and models"))
     for top in ("source", "locales"):
         base = repo.root / top
         if base.is_dir():
