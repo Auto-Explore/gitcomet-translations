@@ -22,7 +22,7 @@ MODELS = {
     "models": [
         {"name": "model-a", "provider": "anthropic", "model": "a-1", "role": "proposer", "secret": "A_KEY"},
         {"name": "model-b", "provider": "openai", "model": "b-1", "role": "proposer", "secret": "B_KEY"},
-        {"name": "model-c", "provider": "google", "model": "c-1", "role": "judge", "secret": "C_KEY"},
+        {"name": "model-c", "provider": "deepseek", "model": "c-1", "role": "judge", "secret": "C_KEY"},
     ],
 }
 

@@ -221,8 +221,8 @@ def _check_models(repo: Repo) -> list[Problem]:
         missing = {"name", "provider", "model", "role", "secret"} - model.keys()
         if missing:
             out.append(Problem("models.json", 0, f"{name}: missing {', '.join(sorted(missing))}"))
-        if model.get("provider") not in ("anthropic", "openai", "google"):
-            out.append(Problem("models.json", 0, f"{name}: provider must be anthropic, openai or google"))
+        if model.get("provider") not in ("anthropic", "openai", "deepseek", "google"):
+            out.append(Problem("models.json", 0, f"{name}: provider must be anthropic, openai, deepseek or google"))
         if model.get("role") not in ("proposer", "judge", "back-translator"):
             out.append(Problem("models.json", 0, f"{name}: role must be proposer, judge or back-translator"))
         if name in names:

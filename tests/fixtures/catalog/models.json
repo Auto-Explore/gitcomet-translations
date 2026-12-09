@@ -8,5 +8,35 @@
   "budget": {
     "run_cap_usd": 25
   },
-  "models": []
+  "models": [
+    {
+      "name": "claude-opus",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "role": "proposer",
+      "secret": "ANTHROPIC_API_KEY",
+      "effort": "high",
+      "input_usd_per_mtok": 4,
+      "output_usd_per_mtok": 20
+    },
+    {
+      "name": "gpt-astra",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "role": "proposer",
+      "secret": "OPENAI_API_KEY",
+      "effort": "high",
+      "input_usd_per_mtok": 8,
+      "output_usd_per_mtok": 40
+    },
+    {
+      "name": "deepseek-pro",
+      "provider": "deepseek",
+      "model": "deepseek-v4-pro",
+      "role": "judge",
+      "secret": "DEEPSEEK_API_KEY",
+      "input_usd_per_mtok": 1.32,
+      "output_usd_per_mtok": 3.96
+    }
+  ]
 }

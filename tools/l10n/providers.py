@@ -109,6 +109,27 @@ def _anthropic(model: Model, system: str, user: str) -> tuple[str, Usage]:
 
 
 def _openai(model: Model, system: str, user: str) -> tuple[str, Usage]:
+    """OpenAI's Responses API."""
+    body: dict = {
+        "model": model.model,
+        "instructions": system,
+        "input": user,
+        "text": {"format": {"type": "json_object"}},
+    }
+    if model.effort:
+        body["reasoning"] = {"effort": model.effort}
+    reply = _post("https://api.openai.com/v1/responses", {"authorization": f"Bearer {secret(model.secret)}"}, body)
+    text = "".join(
+        part.get("text", "")
+        for item in reply.get("output", []) if item.get("type") == "message"
+        for part in item.get("content", []) if part.get("type") == "output_text"
+    )
+    u = reply.get("usage", {})
+    return text, Usage(u.get("input_tokens", 0), u.get("output_tokens", 0))
+
+
+def _deepseek(model: Model, system: str, user: str) -> tuple[str, Usage]:
+    """DeepSeek's OpenAI-compatible chat completions."""
     body: dict = {
         "model": model.model,
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
@@ -116,7 +137,7 @@ def _openai(model: Model, system: str, user: str) -> tuple[str, Usage]:
     }
     if model.effort:
         body["reasoning_effort"] = model.effort
-    reply = _post("https://api.openai.com/v1/chat/completions", {"authorization": f"Bearer {secret(model.secret)}"}, body)
+    reply = _post("https://api.deepseek.com/chat/completions", {"authorization": f"Bearer {secret(model.secret)}"}, body)
     text = reply["choices"][0]["message"].get("content") or ""
     u = reply.get("usage", {})
     return text, Usage(u.get("prompt_tokens", 0), u.get("completion_tokens", 0))
@@ -135,7 +156,7 @@ def _google(model: Model, system: str, user: str) -> tuple[str, Usage]:
     return "".join(p.get("text", "") for p in parts), Usage(u.get("promptTokenCount", 0), u.get("candidatesTokenCount", 0))
 
 
-PROVIDERS = {"anthropic": _anthropic, "openai": _openai, "google": _google}
+PROVIDERS = {"anthropic": _anthropic, "openai": _openai, "deepseek": _deepseek, "google": _google}
 
 
 def call(model: Model, system: str, user: str) -> str:
