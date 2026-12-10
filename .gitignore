@@ -6,3 +6,5 @@
 /tests/consumer-*/node_modules/
 /tests/consumer-*/package-lock.json
 __pycache__/
+/.env.local
+/.transcripts/

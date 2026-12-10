@@ -1,0 +1,170 @@
+# Runs the model panel on a sync pull request from an owning repository, or
+# when a maintainer starts it by hand on main, and publishes the result: onto
+# the sync pull request, or onto a new pull request for a manual run. Never
+# onto main directly, and never on a community pull request: only the
+# translations GitHub App opens l10n/ branches, and fork pull requests get no
+# secrets.
+#
+# Machine translations merge without a person's approval once they pass the
+# check (TRANSLATIONS_POLICY.md), so after publishing, the App merges the pull
+# request itself, pinned to the commit it checked, and only when every change
+# in it is English from an owning repository or the tool's own output.
+# Anything else waits for a maintainer.
+#
+# The model keys are passed by name below, and nothing else is: a model in
+# models.json whose secret is not listed in the Translate step cannot run here.
+name: translate
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+    inputs:
+      locale:
+        description: "Only this language (blank for all)"
+        required: false
+      surface:
+        description: "Only this surface (blank for all)"
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: translate-${{ github.event.pull_request.number || 'manual' }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    # bash -eo pipefail: a failure inside a pipe fails the step.
+    shell: bash
+
+jobs:
+  translate:
+    # Without the App (vars.L10N_APP_ID unset) a maintainer runs
+    # scripts/local.sh translate instead.
+    if: >-
+      vars.L10N_APP_ID != '' &&
+      ((github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+       (github.event_name == 'pull_request' &&
+        startsWith(github.head_ref, 'l10n/sync-') &&
+        github.event.pull_request.head.repo.full_name == github.repository &&
+        github.event.pull_request.user.login == 'gitcomet-translations[bot]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Anything new?
+        id: new
+        run: |
+          # The panel's own push to a pull request starts this workflow again;
+          # that run has nothing to do.
+          if [ "$GITHUB_EVENT_NAME" = pull_request ] && [ "$(git log -1 --format=%s)" = "Translate with the model panel" ]; then
+            echo "The last commit is the panel's own."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Use the tool and models.json from main
+        # A sync pull request changes only source/. The code that runs, and the
+        # models and key names it reads, always come from main.
+        if: steps.new.outputs.run == 'true' && github.event_name == 'pull_request'
+        run: git checkout origin/main -- tools/ models.json
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.new.outputs.run == 'true'
+        with:
+          python-version: "3.13"
+      - name: Translate
+        id: translate
+        if: steps.new.outputs.run == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          LOCALE: ${{ inputs.locale }}
+          SURFACE: ${{ inputs.surface }}
+        run: |
+          args=(--transcript transcript)
+          if [ -n "$LOCALE" ]; then args+=(--locale "$LOCALE"); fi
+          if [ -n "$SURFACE" ]; then args+=(--surface "$SURFACE"); fi
+          set +e
+          python3 tools/l10n translate "${args[@]}" 2>&1 | tee summary.txt
+          code=${PIPESTATUS[0]}
+          set -e
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          case "$code" in
+            0) ;;
+            2) echo "::warning::Some messages were not translated, or the run stopped early. What was written passed the checks and is published; the rest is tried again on the next run." ;;
+            *) echo "::error::The panel could not run (exit $code). Nothing is published."; exit 1 ;;
+          esac
+      - name: Check
+        if: steps.new.outputs.run == 'true'
+        run: python3 tools/l10n check
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always() && steps.new.outputs.run == 'true'
+        with:
+          name: panel-transcript
+          path: transcript/
+          if-no-files-found: ignore
+          retention-days: 90
+      - name: Commit
+        id: commit
+        if: steps.new.outputs.run == 'true'
+        run: |
+          git checkout HEAD -- tools/ models.json
+          git add -A locales/ meta/ status.json README.md
+          if git diff --cached --quiet; then
+            echo "Nothing to translate."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "gitcomet-translations[bot]"
+          git config user.email "gitcomet-translations[bot]@users.noreply.github.com"
+          git commit -q -m "Translate with the model panel" -m "$(cat summary.txt)"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        # Minted only now: an installation token lasts an hour, and the panel can take longer.
+        id: app
+        if: steps.new.outputs.run == 'true'
+        with:
+          app-id: ${{ vars.L10N_APP_ID }}
+          private-key: ${{ secrets.L10N_APP_PRIVATE_KEY }}
+      - name: Publish and merge
+        if: steps.new.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          BRANCH: ${{ github.head_ref }}
+          CHANGED: ${{ steps.commit.outputs.changed }}
+        run: |
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          if [ -z "$PR" ]; then
+            # A manual run publishes on a pull request of its own, never onto main.
+            if [ "$CHANGED" != true ]; then exit 0; fi
+            BRANCH="l10n/translate-${GITHUB_RUN_ID}"
+            git push -q "$remote" "HEAD:refs/heads/$BRANCH"
+            { echo "Started by hand: ${GITHUB_SERVER_URL}/${REPO}/actions/runs/${GITHUB_RUN_ID}"; echo
+              echo '```'; cat summary.txt; echo '```'; } > body.md
+            PR=$(gh api "repos/$REPO/pulls" -f title="Translate with the model panel" -f head="$BRANCH" \
+              -f base=main -F body=@body.md --jq .number)
+            echo "Opened #$PR."
+          elif [ "$CHANGED" = true ]; then
+            git push -q "$remote" "HEAD:refs/heads/$BRANCH"
+          fi
+          # Merge only generated work: English from an owning repository, the
+          # translations, their records and the status. Anything else, such as
+          # instructions, the glossary or the tool, waits for a maintainer.
+          other=$(git -c core.quotePath=false diff --name-only --no-renames origin/main...HEAD \
+            | grep -Ev '^(source/[^/]+/.+|locales/[^/]+/[^/]+/.+|meta/.+|status\.json|README\.md)$' || true)
+          if [ -n "$other" ]; then
+            echo "::warning::#$PR changes more than English and translations, so a maintainer merges it: $(echo $other)"
+            exit 0
+          fi
+          gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f sha="$(git rev-parse HEAD)" -f merge_method=squash \
+            --jq '"Merged #'"$PR"': \(.sha)"' \
+            || echo "::warning::#$PR is published but was not merged. Is the App allowed past the review rule (scripts/local.sh protect)?"

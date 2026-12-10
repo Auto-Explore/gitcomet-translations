@@ -16,9 +16,13 @@ PACKAGES = {"rust", "npm"}
 ORIGINS = ("ai", "edited", "reviewed")
 LOCALE_KEYS = {"tag", "name", "english", "dir", "status", "fallback", "os", "plurals", "reviewers", "stripe", "cjk"}
 REQUIRED_LOCALE_KEYS = LOCALE_KEYS - {"cjk"}
-SURFACE_KEYS = {"id", "format", "owner", "path", "consumers", "packages", "single_file"}
-REQUIRED_SURFACE_KEYS = SURFACE_KEYS - {"single_file"}
-RECORD_KEYS = {"origin", "stale", "source_hash", "ai_hash", "panel", "reused_from", "edited_by", "reviewed_by"}
+SURFACE_KEYS = {"id", "format", "owner", "path", "consumers", "packages", "single_file", "fields"}
+REQUIRED_SURFACE_KEYS = SURFACE_KEYS - {"single_file", "fields"}
+RECORD_KEYS = {"origin", "stale", "source_hash", "ai_hash", "text_hash", "guidance_hash", "panel", "reused_from",
+               "edited_by", "reviewed_by", "suggestion"}
+API_PROVIDERS = ("anthropic", "openai", "deepseek", "google")
+LOCAL_PROVIDERS = ("claude-code", "codex")
+SECRET_NAME = re.compile(r"^[A-Z][A-Z0-9_]*_API_KEY$")
 GENERATED = ("meta/", "status.json")
 
 
@@ -174,6 +178,10 @@ def load(root: Path) -> tuple[Repo, list[Problem]]:
             problems.append(Problem("surfaces.json", 0, f"{sid}: packages may only list rust and npm"))
         if "single_file" in s and s.get("format") != "fluent":
             problems.append(Problem("surfaces.json", 0, f"{sid}: single_file is for Fluent surfaces"))
+        if "fields" in s and (s.get("format") != "markdown" or not isinstance(s["fields"], list)
+                              or not all(isinstance(f, str) and f for f in s["fields"])
+                              or {"origin", "stale"} & set(s["fields"])):
+            problems.append(Problem("surfaces.json", 0, f"{sid}: fields lists the front matter keys a Markdown surface translates"))
         repo.surfaces.append(s)
     repo.never = surfaces.get("never", [])
 
@@ -189,6 +197,9 @@ def _check_glossary(repo: Repo) -> list[Problem]:
         return out
     if not isinstance(g.get("protected"), list) or not all(isinstance(w, str) and w for w in g["protected"]):
         out.append(Problem("glossary/terms.json", 0, "protected must be a list of words"))
+    unknown_top = g.keys() - {"about", "protected", "terms"}
+    if unknown_top:
+        out.append(Problem("glossary/terms.json", 0, f"unknown key {', '.join(sorted(unknown_top))}"))
     tags = {l["tag"] for l in repo.translated_locales}
     for n, term in enumerate(g.get("terms", [])):
         name = term.get("en", f"terms[{n}]") if isinstance(term, dict) else f"terms[{n}]"
@@ -209,18 +220,51 @@ def _check_models(repo: Repo) -> list[Problem]:
     m = repo.models
     if not m:
         return out
+
+    def bad(message: str) -> None:
+        out.append(Problem("models.json", 0, message))
+
+    def whole(value, low: int, high: int | None = None) -> bool:
+        return isinstance(value, int) and not isinstance(value, bool) and value >= low and (high is None or value <= high)
+
+    def price(value) -> bool:
+        return isinstance(value, (int, float)) and not isinstance(value, bool) and value > 0
+
     panel = m.get("panel", {})
-    if not isinstance(panel.get("proposers"), int) or panel["proposers"] < 1:
-        out.append(Problem("models.json", 0, "panel.proposers must be a whole number of at least 1"))
+    if not whole(panel.get("proposers"), 1):
+        bad("panel.proposers must be a whole number of at least 1")
+    if not whole(panel.get("debate_rounds", 1), 0, 3):
+        bad("panel.debate_rounds must be a whole number from 0 to 3")
+    if not isinstance(panel.get("back_translation", True), bool):
+        bad("panel.back_translation must be true or false")
+    if not whole(panel.get("low_score", 2), 0, 3):
+        bad("panel.low_score must be a whole number from 0 to 3")
+    if not whole(panel.get("batch_chars", 4000), 200):
+        bad("panel.batch_chars must be a whole number of at least 200")
+    if not whole(panel.get("batch_items", 30), 1):
+        bad("panel.batch_items must be a whole number of at least 1")
+    if not price(m.get("budget", {}).get("run_cap_usd")):
+        bad("budget.run_cap_usd must be more than 0: the most one run may spend, in US dollars")
     names: set[str] = set()
     for n, model in enumerate(m.get("models", [])):
         name = model.get("name", f"models[{n}]")
         missing = {"name", "provider", "model", "role", "secret"} - model.keys()
         if missing:
-            out.append(Problem("models.json", 0, f"{name}: missing {', '.join(sorted(missing))}"))
+            bad(f"{name}: missing {', '.join(sorted(missing))}")
+        if model.get("provider") not in API_PROVIDERS:
+            bad(f"{name}: provider must be {', '.join(API_PROVIDERS[:-1])} or {API_PROVIDERS[-1]}")
+        if not SECRET_NAME.match(str(model.get("secret", ""))):
+            bad(f"{name}: secret must be the name of an environment variable ending in _API_KEY")
+        if not (price(model.get("input_usd_per_mtok")) and price(model.get("output_usd_per_mtok"))):
+            bad(f"{name}: input_usd_per_mtok and output_usd_per_mtok must be its API prices, so the run cap holds")
+        if "max_output_tokens" in model and not whole(model["max_output_tokens"], 1000):
+            bad(f"{name}: max_output_tokens must be a whole number of at least 1000")
+        local = model.get("local")
+        if local is not None and (not isinstance(local, dict) or local.get("provider") not in LOCAL_PROVIDERS):
+            bad(f"{name}: local.provider must be claude-code or codex")
         if model.get("role") not in ("proposer", "judge", "back-translator"):
-            out.append(Problem("models.json", 0, f"{name}: role must be proposer, judge or back-translator"))
+            bad(f"{name}: role must be proposer, judge or back-translator")
         if name in names:
-            out.append(Problem("models.json", 0, f"{name}: listed twice"))
+            bad(f"{name}: listed twice")
         names.add(name)
     return out

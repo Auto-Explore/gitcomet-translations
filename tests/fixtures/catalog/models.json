@@ -1,5 +1,53 @@
 {
-  "panel": { "proposers": 2, "debate_rounds": 1, "back_translation": true, "low_score": 2 },
-  "budget": { "monthly_cap_usd": 0 },
-  "models": []
+  "panel": {
+    "proposers": 2,
+    "debate_rounds": 1,
+    "back_translation": true,
+    "low_score": 2,
+    "batch_chars": 4000,
+    "batch_items": 30
+  },
+  "budget": {
+    "run_cap_usd": 25
+  },
+  "models": [
+    {
+      "name": "claude-opus",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "role": "proposer",
+      "secret": "ANTHROPIC_API_KEY",
+      "effort": "high",
+      "input_usd_per_mtok": 4,
+      "output_usd_per_mtok": 20,
+      "max_output_tokens": 32000,
+      "local": {
+        "provider": "claude-code"
+      }
+    },
+    {
+      "name": "gpt-astra",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "role": "proposer",
+      "secret": "OPENAI_API_KEY",
+      "effort": "high",
+      "input_usd_per_mtok": 8,
+      "output_usd_per_mtok": 40,
+      "max_output_tokens": 32000,
+      "local": {
+        "provider": "codex"
+      }
+    },
+    {
+      "name": "deepseek-pro",
+      "provider": "deepseek",
+      "model": "deepseek-v4-pro",
+      "role": "judge",
+      "secret": "DEEPSEEK_API_KEY",
+      "input_usd_per_mtok": 1.32,
+      "output_usd_per_mtok": 3.96,
+      "max_output_tokens": 32000
+    }
+  ]
 }
