@@ -58,3 +58,16 @@ Reports through the issue form need no signature. Questions about contribution p
 ```
 
 `role` is `proposer`, `judge` or `back-translator`. The back-translator is optional, and the judge does the back-translation when there is none. `panel.proposers` sets how many proposers take part, and they must come from different providers. `budget.run_cap_usd` stops a run once it has spent that much. `provider` is `anthropic`, `openai` (Responses API), `deepseek` or `google`. A new provider needs an adapter in `tools/l10n/providers.py`. `secret` is the name of the repository secret that holds the key.
+
+### Running the panel on your own machine
+
+A maintainer can run the whole pipeline locally, with no model keys or GitHub App in the repository:
+
+```sh
+scripts/local.sh doctor                 # what is installed and signed in
+scripts/local.sh translate --locale ar  # run the panel and open a pull request
+scripts/local.sh record                 # after a merge: records, status and credits
+scripts/local.sh protect                # require the check on main (once)
+```
+
+`translate` passes `--local`, so a model whose entry has a `"local"` block runs through that command-line tool: `claude-code` is Claude Code signed in with a Claude subscription, and `codex` is the Codex CLI signed in with ChatGPT. Those calls use the subscription's limits and count nothing against `run_cap_usd`. A model with no `"local"` block still uses its API key, read from the environment or from `.env.local`, which git ignores. The pull request comes from an `l10n/local-*` branch of this repository, which the check allows to carry `meta/` and `status.json`.

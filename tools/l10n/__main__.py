@@ -6,8 +6,9 @@ Commands:
   record [--author L]  after a merge: turn people's changes into records, markers and status
   review --reviewer L (--file PATH | --base REF)
                        mark a whole file, or what changed since REF, as reviewed by L
-  translate [--locale T] [--surface S] [--dry-run] [--transcript DIR]
-                       run the model panel on what is missing or out of date
+  translate [--locale T] [--surface S] [--local] [--dry-run] [--transcript DIR]
+                       run the model panel on what is missing or out of date;
+                       --local uses the signed-in Claude Code and Codex CLIs
 """
 
 from __future__ import annotations
@@ -43,6 +44,7 @@ def main(argv: list[str] | None = None) -> int:
     t = sub.add_parser("translate", help="run the model panel")
     t.add_argument("--locale", action="append", help="only this language (repeatable)")
     t.add_argument("--surface", action="append", help="only this surface (repeatable)")
+    t.add_argument("--local", action="store_true", help="use each model's local CLI from models.json (subscriptions)")
     t.add_argument("--dry-run", action="store_true", help="list the work without calling any model")
     t.add_argument("--transcript", type=Path, help="write the full exchange and token use here")
     args = parser.parse_args(argv)
@@ -69,7 +71,8 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     if args.command == "translate":
         try:
-            summaries, panel = translate.run(repo, args.locale, args.surface, args.dry_run, transcript_dir=args.transcript)
+            summaries, panel = translate.run(repo, args.locale, args.surface, args.dry_run,
+                                              transcript_dir=args.transcript, local=args.local)
         except (ProviderError, translate.BudgetExceeded) as e:
             print(f"l10n translate: {e}", file=sys.stderr)
             return 1

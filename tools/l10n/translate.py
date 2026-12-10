@@ -74,8 +74,8 @@ class Panel:
     transcript: list[dict] = field(default_factory=list)
 
     @classmethod
-    def from_repo(cls, repo: Repo, call: Caller | None = None) -> "Panel":
-        models = [Model.from_json(m) for m in repo.models.get("models", [])]
+    def from_repo(cls, repo: Repo, call: Caller | None = None, local: bool = False) -> "Panel":
+        models = [Model.from_json(m, local) for m in repo.models.get("models", [])]
         settings = repo.models.get("panel", {})
         want = int(settings.get("proposers", 2))
         proposers = [m for m in models if m.role == "proposer"][:want]
@@ -575,8 +575,9 @@ def translate_page(panel: Panel | None, repo: Repo, loc: dict, surface: dict, re
 
 
 def run(repo: Repo, locales: list[str] | None, surfaces: list[str] | None, dry_run: bool,
-        call: Caller | None = None, transcript_dir: Path | None = None) -> tuple[list[dict], Panel | None]:
-    panel = None if dry_run else Panel.from_repo(repo, call)
+        call: Caller | None = None, transcript_dir: Path | None = None,
+        local: bool = False) -> tuple[list[dict], Panel | None]:
+    panel = None if dry_run else Panel.from_repo(repo, call, local)
     summaries: list[dict] = []
     try:
         for loc in repo.translated_locales:

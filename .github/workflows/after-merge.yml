@@ -24,9 +24,12 @@ concurrency:
 
 jobs:
   record:
+    # Without the App (vars.L10N_APP_ID unset) a maintainer runs
+    # scripts/local.sh record instead.
     if: >-
-      github.event_name != 'issue_comment' ||
-      startsWith(github.event.comment.body, '/reviewed ')
+      vars.L10N_APP_ID != '' &&
+      (github.event_name != 'issue_comment' ||
+       startsWith(github.event.comment.body, '/reviewed '))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

@@ -17,7 +17,10 @@
       "secret": "ANTHROPIC_API_KEY",
       "effort": "high",
       "input_usd_per_mtok": 4,
-      "output_usd_per_mtok": 20
+      "output_usd_per_mtok": 20,
+      "local": {
+        "provider": "claude-code"
+      }
     },
     {
       "name": "gpt-astra",
@@ -27,7 +30,10 @@
       "secret": "OPENAI_API_KEY",
       "effort": "high",
       "input_usd_per_mtok": 8,
-      "output_usd_per_mtok": 40
+      "output_usd_per_mtok": 40,
+      "local": {
+        "provider": "codex"
+      }
     },
     {
       "name": "deepseek-pro",

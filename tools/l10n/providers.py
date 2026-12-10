@@ -1,9 +1,15 @@
-"""The model providers the panel can use, over plain HTTPS.
+"""The model providers the panel can use: over plain HTTPS, or through a CLI.
 
 The tool is standard library only, so each provider is a small JSON-over-HTTPS
 adapter rather than an SDK. A model in models.json names its provider, its
 model id and the secret that holds its key. Adding a model from a provider
 already here is one entry in models.json and one repository secret.
+
+Run with --local, a model whose models.json entry has a "local" block uses the
+command-line tool named there instead: `claude-code` (Claude Code, signed in
+with a Claude subscription) or `codex` (Codex CLI, signed in with ChatGPT).
+Those calls are billed to the subscription, so they count no cost against the
+run cap. A model with no "local" block uses its API key from the environment.
 
 Every adapter takes a system prompt and a user prompt and returns the reply
 text and the tokens used. The panel asks for JSON and parses the reply itself.
@@ -13,6 +19,9 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
+import subprocess
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -48,13 +57,20 @@ class Model:
         return (self.usage.input_tokens * self.input_usd_per_mtok + self.usage.output_tokens * self.output_usd_per_mtok) / 1e6
 
     @classmethod
-    def from_json(cls, entry: dict) -> "Model":
-        return cls(
+    def from_json(cls, entry: dict, local: bool = False) -> "Model":
+        model = cls(
             name=entry["name"], provider=entry["provider"], model=entry["model"], role=entry["role"],
             secret=entry["secret"], effort=entry.get("effort"),
             input_usd_per_mtok=float(entry.get("input_usd_per_mtok", 0)),
             output_usd_per_mtok=float(entry.get("output_usd_per_mtok", 0)),
         )
+        if local and entry.get("local"):
+            swap = entry["local"]
+            model.provider = swap["provider"]
+            model.model = swap.get("model", model.model)
+            model.effort = swap.get("effort", model.effort)
+            model.input_usd_per_mtok = model.output_usd_per_mtok = 0.0  # billed to the subscription
+        return model
 
 
 def secret(name: str) -> str:
@@ -156,7 +172,84 @@ def _google(model: Model, system: str, user: str) -> tuple[str, Usage]:
     return "".join(p.get("text", "") for p in parts), Usage(u.get("promptTokenCount", 0), u.get("candidatesTokenCount", 0))
 
 
-PROVIDERS = {"anthropic": _anthropic, "openai": _openai, "deepseek": _deepseek, "google": _google}
+# ------------------------------------------------- command-line tools, --local
+
+CLI_TIMEOUT = 1800
+# Keys that would make a CLI bill an API account instead of the subscription.
+API_KEY_VARS = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "OPENAI_API_KEY", "CODEX_API_KEY")
+
+
+def _run_cli(argv: list[str], stdin: str, cwd: str) -> str:
+    exe = shutil.which(argv[0])
+    if exe is None:
+        raise ProviderError(f"{argv[0]} is not installed or not on PATH")
+    env = {k: v for k, v in os.environ.items() if k not in API_KEY_VARS}
+    try:
+        done = subprocess.run([exe, *argv[1:]], input=stdin, capture_output=True, text=True,
+                              cwd=cwd, env=env, timeout=CLI_TIMEOUT)
+    except subprocess.TimeoutExpired as e:
+        raise ProviderError(f"{argv[0]} gave no answer in {CLI_TIMEOUT} seconds") from e
+    if done.returncode != 0:
+        raise ProviderError(f"{argv[0]} exited with {done.returncode}: {(done.stderr or done.stdout)[-500:]}")
+    return done.stdout
+
+
+def _claude_code(model: Model, system: str, user: str) -> tuple[str, Usage]:
+    """Claude Code in print mode, with no tools, in an empty folder."""
+    argv = [os.environ.get("L10N_CLAUDE_BIN", "claude"), "-p", "--model", model.model,
+            "--system-prompt", system, "--tools", "", "--output-format", "json",
+            "--no-session-persistence", "--strict-mcp-config"]
+    if model.effort:
+        argv += ["--effort", model.effort]
+    with tempfile.TemporaryDirectory(prefix="l10n-claude-") as cwd:
+        out = _run_cli(argv, user, cwd)
+    try:
+        reply = json.loads(out)
+    except json.JSONDecodeError as e:
+        raise ProviderError(f"claude printed no JSON result: {out[-300:]}") from e
+    if reply.get("is_error"):
+        raise ProviderError(f"claude: {reply.get('result', 'unknown error')}")
+    u = reply.get("usage", {})
+    tokens_in = u.get("input_tokens", 0) + u.get("cache_read_input_tokens", 0) + u.get("cache_creation_input_tokens", 0)
+    return reply.get("result", ""), Usage(tokens_in, u.get("output_tokens", 0))
+
+
+def _codex(model: Model, system: str, user: str) -> tuple[str, Usage]:
+    """Codex CLI's exec mode, read-only, with nothing saved."""
+    with tempfile.TemporaryDirectory(prefix="l10n-codex-") as cwd:
+        last = os.path.join(cwd, "last-message.txt")
+        argv = [os.environ.get("L10N_CODEX_BIN", "codex"), "exec", "--model", model.model,
+                "--sandbox", "read-only", "--skip-git-repo-check", "--ephemeral", "--json",
+                "--output-last-message", last]
+        if model.effort:
+            argv += ["-c", f'model_reasoning_effort="{model.effort}"']
+        argv.append("-")
+        out = _run_cli(argv, f"{system}\n\n---\n\n{user}", cwd)
+        usage = Usage()
+        for line in out.splitlines():
+            try:
+                event = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if not isinstance(event, dict):
+                continue
+            if event.get("type") == "turn.completed":
+                u = event.get("usage", {})
+                usage.input_tokens += u.get("input_tokens", 0)
+                usage.output_tokens += u.get("output_tokens", 0)
+            elif event.get("type") in ("turn.failed", "error"):
+                raise ProviderError(f"codex: {json.dumps(event)[:300]}")
+        try:
+            with open(last, encoding="utf-8") as f:
+                text = f.read()
+        except OSError as e:
+            raise ProviderError("codex wrote no final message") from e
+    return text, usage
+
+
+PROVIDERS = {"anthropic": _anthropic, "openai": _openai, "deepseek": _deepseek, "google": _google,
+             "claude-code": _claude_code, "codex": _codex}
+LOCAL_PROVIDERS = ("claude-code", "codex")
 
 
 def call(model: Model, system: str, user: str) -> str:

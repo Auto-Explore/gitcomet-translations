@@ -28,9 +28,13 @@ jobs:
           python-version: "3.13"
       - name: l10n check
         env:
-          # Only the translations GitHub App (sync and after-merge pull requests)
-          # may change meta/ and status.json. Rename it here when it is created.
-          L10N_ALLOW_GENERATED: ${{ github.event.pull_request.user.login == 'gitcomet-translations[bot]' && '1' || '0' }}
+          # Only the translations GitHub App, or a maintainer's local run
+          # (scripts/local.sh, on an l10n/local-* branch of this repository),
+          # may change meta/ and status.json.
+          L10N_ALLOW_GENERATED: >-
+            ${{ (github.event.pull_request.user.login == 'gitcomet-translations[bot]' ||
+                 (startsWith(github.head_ref, 'l10n/local-') &&
+                  github.event.pull_request.head.repo.full_name == github.repository)) && '1' || '0' }}
           BASE: ${{ github.event.pull_request.base.sha }}
         run: |
           if [ -n "$BASE" ]; then
