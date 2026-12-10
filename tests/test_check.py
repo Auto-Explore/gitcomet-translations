@@ -6,6 +6,7 @@ Run from the repository root: python3 -m unittest discover -s tests
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -255,6 +256,16 @@ class SeededMistakes(unittest.TestCase):
         self.c.edit("locales/ar/desktop/settings.ftl", "إلى GitHub.", "إلى جيت هب.")
         self.assertFails("keep 'GitHub' exactly as written")
 
+    def test_protected_word_inside_japanese_text_is_found(self):  # F36
+        self.c.write("locales/ja/desktop/settings.ftl", JA_FTL + "remotes-sign-in-failed = GitHubにサインインできませんでした。\n")
+        self.assertEqual(self.c.problems(), [])
+        self.c.edit("locales/ja/desktop/settings.ftl", "GitHubに", "ギットハブに")
+        self.assertFails("keep 'GitHub' exactly as written")
+
+    def test_a_term_the_language_lacks_is_named(self):  # F14
+        self.c.edit("locales/ar/desktop/settings.ftl", "-brand-name = GitComet\n", "")
+        self.assertFails("refers to the term -brand-name, which no ar file of desktop has")
+
     def test_unknown_id(self):
         self.c.edit("locales/ar/desktop/settings.ftl", "settings-general-language-label =", "settings-general-langauge-label =")
         self.assertFails("settings-general-langauge-label: not in the English file")
@@ -304,6 +315,25 @@ class SeededMistakes(unittest.TestCase):
         self.c.edit("locales/ar/docs/getting-started/index.md", "title: البدء\n", "")
         self.assertFails("front matter needs title")
 
+    def with_order(self):
+        """The English page gains a field the tool does not translate."""
+        self.c.edit("source/docs/getting-started/index.md", "title: Getting started\n", "title: Getting started\norder: 3\n")
+        self.c.edit("locales/ar/docs/getting-started/index.md", "title: البدء\n", "title: البدء\norder: 3\n")
+        self.assertEqual(self.c.problems(), [])
+
+    def test_front_matter_the_tool_copies_is_not_translated(self):  # F20, F35
+        self.with_order()
+        self.c.edit("locales/ar/docs/getting-started/index.md", "order: 3", "order: ٣")
+        self.assertFails("front matter order stays as in English: the tool copies it")
+
+    def test_front_matter_key_the_english_lacks(self):  # F20
+        self.c.edit("locales/ar/docs/getting-started/index.md", "title: البدء\n", "title: البدء\nlayout: rtl\n")
+        self.assertFails("front matter layout is not in the English page")
+
+    def test_front_matter_title_is_one_line(self):  # F20
+        self.c.edit("locales/ar/docs/getting-started/index.md", "title: البدء\n", "title:\n  - البدء\n")
+        self.assertFails("front matter title is one line of text, as in English")
+
     # Layout and the manifests
     def test_launch_language_without_instructions(self):
         (self.c.root / "locales/hi/instructions.md").unlink()
@@ -345,6 +375,19 @@ class SeededMistakes(unittest.TestCase):
         self.c.edit_json("locales.json", lambda d: d["locales"][2].update({"fallback": ["zh-Hans", "en"]}))
         self.assertFails("zh-Hant: fallback must be [\"en\"]")
 
+    def test_model_secret_is_a_model_key(self):  # F5
+        self.c.edit_json("models.json", lambda d: d["models"][0].update({"secret": "L10N_APP_PRIVATE_KEY"}))
+        self.assertFails("claude-opus: secret must be the name of an environment variable ending in _API_KEY")
+
+    def test_model_prices_are_required(self):  # F26
+        self.c.edit_json("models.json", lambda d: d["models"][2].pop("output_usd_per_mtok"))
+        self.assertFails("deepseek-pro: input_usd_per_mtok and output_usd_per_mtok must be its API prices")
+
+    def test_panel_settings_are_checked(self):  # F37
+        self.c.edit_json("models.json", lambda d: d["panel"].update({"debate_rounds": 9, "back_translation": "no"}))
+        self.assertFails("panel.debate_rounds must be a whole number from 0 to 3")
+        self.assertFails("panel.back_translation must be true or false")
+
     def test_surface_unknown_format(self):
         self.c.edit_json("surfaces.json", lambda d: d["surfaces"][0].update({"format": "po"}))
         self.assertFails("desktop: format must be one of")
@@ -381,6 +424,45 @@ class SeededMistakes(unittest.TestCase):
     def test_record_with_unknown_origin(self):
         self.c.edit_json("meta/ar/desktop/settings.ftl.json", lambda d: d["changes-file-count"].update({"origin": "human"}))
         self.assertFails("changes-file-count: origin must be one of")
+
+    def test_symbolic_links_are_refused(self):  # A
+        outside = self.c.root.parent / (self.c.root.name + "-outside.ftl")
+        outside.write_text("settings-general-language-label = x\n", encoding="utf-8")
+        self.addCleanup(outside.unlink)
+        for rel in ("locales/ar/desktop/linked.ftl", "source/desktop/linked.ftl", "meta/ar/desktop/linked.ftl.json"):
+            with self.subTest(rel=rel):
+                link = self.c.root / rel
+                link.parent.mkdir(parents=True, exist_ok=True)
+                os.symlink(outside, link)
+                self.assertFails(f"{rel}: symbolic links are not allowed here")
+                link.unlink()
+        os.symlink(self.c.root / "locales/ar/desktop", self.c.root / "locales/ar/docs/linked")
+        self.assertFails("locales/ar/docs/linked: symbolic links are not allowed here")
+
+    def git(self, *args):
+        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.com", *args],
+                       cwd=self.c.root, check=True, capture_output=True)
+
+    def commit_base(self):
+        self.git("init", "-q", "-b", "main")
+        self.git("add", "-A")
+        self.git("commit", "-qm", "base")
+
+    def test_an_english_change_may_bring_its_status(self):  # F12
+        self.commit_base()
+        self.c.edit("source/desktop/settings.ftl", "remotes-sign-in-failed = Could not sign in to GitHub.\n",
+                    "remotes-sign-in-failed = Could not sign in to GitHub.\n\n"
+                    "# Screen: Remotes. Shown when the remote is gone.\nremotes-missing = The remote is gone.\n")
+        self.assertFails("status.json: does not match the records")
+        self.c.refresh_status()
+        self.git("commit", "-qam", "change")
+        self.assertEqual(self.c.problems(base="HEAD~1"), [])
+
+    def test_a_record_moved_out_of_meta_is_seen(self):
+        self.commit_base()
+        self.git("mv", "meta/ar/desktop/settings.ftl.json", "settings.ftl.json")
+        self.git("commit", "-qm", "move")
+        self.assertFails("meta/ar/desktop/settings.ftl.json: written only by the tool", base="HEAD~1")
 
     def test_pull_request_edits_meta(self):
         git = ["git", "-c", "user.name=t", "-c", "user.email=t@example.com"]

@@ -20,6 +20,8 @@ ENTRY_START = re.compile(r"^(-?[a-zA-Z][a-zA-Z0-9_-]*)[ \t]*=(.*)$")
 ATTRIBUTE_START = re.compile(r"^[ \t]+\.([a-zA-Z][a-zA-Z0-9_-]*)[ \t]*=(.*)$")
 NUMBER = re.compile(r"-?[0-9]+(\.[0-9]+)?")
 ORIGIN = re.compile(r"^origin:\s*(ai|edited|reviewed)(\s+stale)?\s*$")
+# The tool's suggested update for stale text a person wrote, one comment line per line.
+SUGGESTION = re.compile(r"^suggestion:(?: (.*))?$")
 PLURAL_CATEGORIES = {"zero", "one", "two", "few", "many", "other"}
 
 
@@ -73,7 +75,14 @@ class Entry:
 
     @property
     def translator_comment(self) -> list[str]:
-        return [c for c in self.comment if not ORIGIN.match(c)]
+        """The comment for translators: what the tool writes is left out."""
+        return [c for c in self.comment if not ORIGIN.match(c) and not SUGGESTION.match(c)]
+
+    @property
+    def suggestion(self) -> str | None:
+        lines = [SUGGESTION.match(c) for c in self.comment]
+        found = [m.group(1) or "" for m in lines if m]
+        return "\n".join(found) if found else None
 
     @property
     def origin(self) -> tuple[str, bool] | None:
@@ -225,6 +234,17 @@ def _dedent(lines: list[str]) -> str:
     while out and out[0] == "":
         out.pop(0)
     return "\n".join(out)
+
+
+def placeable_at(s: str, i: int) -> tuple[int, int]:
+    """For a placeable whose "{" is at s[i]: the index just past its closing
+    "}", and the index of its "->" if it is a select expression, else -1.
+    Raises FluentError if it cannot be read."""
+    k = _ws(s, i + 1)
+    _, k = _inline(s, k, PatternInfo())
+    k = _ws(s, k)
+    arrow = k if s.startswith("->", k) else -1
+    return _placeable(s, i + 1, PatternInfo()), arrow
 
 
 def read_pattern(pattern: str) -> PatternInfo:

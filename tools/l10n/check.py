@@ -7,7 +7,8 @@ import re
 import subprocess
 from pathlib import Path
 
-from . import fluent, markdown, status
+from . import fluent, markdown, record, status
+from .guidance import ascii_word
 from .repo import FORMATS, GENERATED, ORIGINS, RECORD_KEYS, Problem, Repo, load, rel
 
 MESSAGE_ID = re.compile(r"^-?[a-z][a-z0-9]*(-[a-z0-9]+)*$")
@@ -59,6 +60,14 @@ def check_layout(repo: Repo) -> list[Problem]:
     for loc in repo.locales:
         if loc["status"] == "launch" and not (repo.root / "locales" / loc["tag"] / "instructions.md").is_file():
             out.append(Problem(f"locales/{loc['tag']}/instructions.md", 0, "every launch language needs its instructions for translators and models"))
+    for top in ("source", "locales", "meta"):
+        base = repo.root / top
+        for dirpath, dirnames, filenames in os.walk(base):
+            for name in sorted(dirnames + filenames):
+                p = Path(dirpath) / name
+                if p.is_symlink():
+                    out.append(Problem(rel(repo.root, p), 0, "symbolic links are not allowed here; commit the file itself"))
+            dirnames[:] = [d for d in dirnames if not (Path(dirpath) / d).is_symlink()]
     for top in ("source", "locales"):
         base = repo.root / top
         if base.is_dir():
@@ -88,7 +97,7 @@ def check_sources(repo: Repo, surface: dict, problems: list[Problem]) -> dict[st
         text = path.read_text(encoding="utf-8")
         relpath = path.relative_to(base).as_posix()
         if surface["format"] == "markdown":
-            out[relpath] = markdown.read(text)
+            out[relpath] = text
             continue
         res = fluent.parse(text)
         for line, msg in res.errors:
@@ -112,9 +121,10 @@ def check_translations(repo: Repo, loc: dict, surface: dict, sources: dict, prob
     base = repo.root / "locales" / tag / sid
     meta_base = repo.root / "meta" / tag / sid
     ext = FORMATS[surface["format"]]
+    parsed: dict[str, fluent.Resource] = {}
     if base.is_dir():
         for path in sorted(base.rglob("*")):
-            if not path.is_file() or path.name.startswith("."):
+            if not path.is_file() or path.is_symlink() or path.name.startswith("."):
                 continue
             relpath = path.relative_to(base).as_posix()
             name = rel(repo.root, path)
@@ -125,11 +135,16 @@ def check_translations(repo: Repo, loc: dict, surface: dict, sources: dict, prob
                 problems.append(Problem(name, 0, f"no English file source/{sid}/{relpath}"))
                 continue
             text = path.read_text(encoding="utf-8")
-            records = repo.read_meta(tag, sid, relpath)
+            try:
+                records = repo.read_meta(tag, sid, relpath)
+            except ValueError:
+                records = {}  # reported below with the records
             if surface["format"] == "fluent":
-                check_fluent(repo, loc, name, sources[relpath], text, records, problems)
+                parsed[relpath] = check_fluent(repo, loc, name, sources[relpath], text, records, problems)
             else:
-                check_page(name, sources[relpath], text, records, problems)
+                check_page(record.page_fields(surface), name, sources[relpath], text, records, problems)
+    if parsed:
+        check_references(tag, sid, sources, parsed, problems)
     if meta_base.is_dir():
         for path in sorted(meta_base.rglob("*.json")):
             relpath = path.relative_to(meta_base).as_posix()[: -len(".json")]
@@ -157,7 +172,25 @@ def check_records(name: str, records: dict, problems: list[Problem]) -> None:
             problems.append(Problem(name, 0, f"{uid}: unknown key {', '.join(sorted(unknown))}"))
 
 
-def check_fluent(repo: Repo, loc: dict, name: str, source: fluent.Resource, text: str, records: dict, problems: list[Problem]) -> None:
+def check_references(tag: str, sid: str, sources: dict, parsed: dict[str, fluent.Resource], problems: list[Problem]) -> None:
+    """A term or message a translated message refers to must exist in this
+    language's files of the surface, wherever the English has it: products
+    look it up in the same language, and a missing one shows as an error."""
+    english = {e.id for res in sources.values() for e in res.entries}
+    defined = {e.id for res in parsed.values() for e in res.entries}
+    for relpath, res in parsed.items():
+        for e in res.entries:
+            info = e.all_info()
+            for ref in sorted({"-" + t for t in info.terms} | info.messages):
+                if ref in english and ref not in defined:
+                    what = "the term" if ref.startswith("-") else "the message"
+                    fix = "copy its English definition into this language" if ref.startswith("-") else "translate it too"
+                    problems.append(Problem(f"locales/{tag}/{sid}/{relpath}", e.line,
+                                            f"{e.id}: refers to {what} {ref}, which no {tag} file of {sid} has; {fix}"))
+
+
+def check_fluent(repo: Repo, loc: dict, name: str, source: fluent.Resource, text: str, records: dict,
+                 problems: list[Problem]) -> fluent.Resource:
     res = fluent.parse(text)
     for line, msg in res.errors:
         problems.append(Problem(name, line, msg))
@@ -181,6 +214,7 @@ def check_fluent(repo: Repo, loc: dict, name: str, source: fluent.Resource, text
             problems.append(Problem(name, e.line, f"{e.id}: the origin marker says {_marker(origin)} but its record says {_marker((record.get('origin'), bool(record.get('stale'))))}"))
         elif record and not origin and e.content_hash() == record.get("ai_hash"):
             problems.append(Problem(name, e.line, f"{e.id}: the origin marker was removed; leave the comments the tool writes in place"))
+    return res
 
 
 def _marker(origin: tuple) -> str:
@@ -207,8 +241,21 @@ def compare_entry(repo: Repo, loc: dict, src: fluent.Entry, tr: fluent.Entry) ->
         if s.messages != t.messages:
             out.append(f"{label}message references must match English: {', '.join(sorted(s.messages)) or 'none'}")
         out += _plural_problems(loc, s, t, label)
+        out += _markup_problems(s, t, label)
     out += _word_problems(repo, loc, src, tr)
     return out
+
+
+def _markup_problems(s: fluent.PatternInfo, t: fluent.PatternInfo, label: str) -> list[str]:
+    """HTML and template tags in a message must be the English ones. Plural
+    variants may use a tag more or less often, but never a new one."""
+    mine, theirs = markdown.markup(s.plain_text), markdown.markup(t.plain_text)
+    same = set(mine) == set(theirs) if s.selects else mine == theirs
+    if same:
+        return []
+    extra = sorted(set(theirs) - set(mine))
+    detail = f"; not in English: {', '.join(extra[:3])}" if extra else ""
+    return [f"{label}HTML and template tags must match English{detail}"]
 
 
 def _plural_problems(loc: dict, s: fluent.PatternInfo, t: fluent.PatternInfo, label: str) -> list[str]:
@@ -237,7 +284,7 @@ def _word_problems(repo: Repo, loc: dict, src: fluent.Entry, tr: fluent.Entry) -
     s_text = src.all_info().plain_text
     t_text = tr.all_info().plain_text
     for word in repo.glossary.get("protected", []):
-        pattern = re.compile(r"(?<![\w-])" + re.escape(word) + r"(?![\w-])")
+        pattern = ascii_word(word)
         n = len(pattern.findall(s_text))
         if n and len(pattern.findall(t_text)) < n:
             out.append(f"keep {word!r} exactly as written")
@@ -256,21 +303,39 @@ def _word_problems(repo: Repo, loc: dict, src: fluent.Entry, tr: fluent.Entry) -
     return out
 
 
-def check_page(name: str, source: markdown.Page, text: str, records: dict, problems: list[Problem]) -> None:
+def check_page(fields, name: str, source_text: str, text: str, records: dict, problems: list[Problem]) -> None:
+    source = markdown.read(source_text)
     page = markdown.read(text)
     for problem in markdown.compare(source, page):
         problems.append(Problem(name, 0, problem))
-    for key in source.front_matter:
-        if key not in page.front_matter:
+    english, _, _ = markdown.split(source_text)
+    mine, _, _ = markdown.split(text)
+    translated = set(markdown.translatable(english, fields))
+    theirs = english.values()
+    for key, value in theirs.items():
+        own = mine.get(key)
+        if key in markdown.GENERATED_KEYS:
+            continue
+        if own is None:
             problems.append(Problem(name, 1, f"front matter needs {key}, as the English page has"))
-    origin = page.front_matter.get("origin")
+        elif key in translated:
+            if own.value is None:
+                problems.append(Problem(name, 1, f"front matter {key} is one line of text, as in English"))
+        elif mine.values()[key] != value:
+            problems.append(Problem(name, 1, f"front matter {key} stays as in English: the tool copies it"))
+    for f in mine.fields:
+        if f.key not in theirs and f.key not in markdown.GENERATED_KEYS:
+            problems.append(Problem(name, 1, f"front matter {f.key} is not in the English page"))
+    origin_field = mine.get("origin")
+    origin = origin_field.value if origin_field else None
     record = records.get("page")
     if origin and origin not in ORIGINS:
         problems.append(Problem(name, 1, f"origin must be one of {', '.join(ORIGINS)}"))
     elif origin and not record:
         problems.append(Problem(name, 1, "has an origin in its front matter but no record; it is written by the tool"))
     elif origin and record:
-        stale = page.front_matter.get("stale", "false") == "true"
+        stale_field = mine.get("stale")
+        stale = stale_field is not None and stale_field.value == "true"
         if origin != record.get("origin") or stale != bool(record.get("stale")):
             problems.append(Problem(name, 1, f"front matter says {origin} but its record says {record.get('origin')}"))
 
@@ -299,14 +364,16 @@ def check_hand_edits(repo: Repo, base: str) -> list[Problem]:
     if os.environ.get(ALLOW_GENERATED_ENV) == "1":
         return []
     try:
+        # -z and no renames: a name with spaces or accents, or a file moved
+        # out of meta/, is still seen as the path it was.
         changed = subprocess.run(
-            ["git", "diff", "--name-only", f"{base}...HEAD"],
+            ["git", "-c", "core.quotePath=false", "diff", "--name-only", "--no-renames", "-z", f"{base}...HEAD"],
             cwd=repo.root, check=True, capture_output=True, text=True,
-        ).stdout.split()
+        ).stdout.split("\0")
     except (OSError, subprocess.CalledProcessError) as e:
         return [Problem(".", 0, f"cannot compare with {base}: {e}")]
     out = []
     for path in changed:
-        if path.startswith(GENERATED[0]) or path == GENERATED[1]:
+        if path.startswith(GENERATED[0]):
             out.append(Problem(path, 0, "written only by the tool after a merge; leave it out of the pull request"))
     return out

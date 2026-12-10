@@ -28,19 +28,27 @@ jobs:
           python-version: "3.13"
       - name: l10n check
         env:
-          # Only the translations GitHub App, or a maintainer's local run
-          # (scripts/local.sh, on an l10n/local-* branch of this repository),
-          # may change meta/ and status.json.
-          L10N_ALLOW_GENERATED: >-
-            ${{ (github.event.pull_request.user.login == 'gitcomet-translations[bot]' ||
-                 (startsWith(github.head_ref, 'l10n/local-') &&
-                  github.event.pull_request.head.repo.full_name == github.repository)) && '1' || '0' }}
+          # Who may change meta/: the translations GitHub App on its own l10n/
+          # branches, which scripts/local.sh protect lets only the App update,
+          # and the maintainers named in the L10N_MAINTAINERS variable, who run
+          # scripts/local.sh. Never a branch name alone.
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          HEAD_REF: ${{ github.head_ref }}
+          MAINTAINERS: ${{ vars.L10N_MAINTAINERS }}
+          REPO: ${{ github.repository }}
           BASE: ${{ github.event.pull_request.base.sha }}
+        shell: bash
         run: |
-          if [ -n "$BASE" ]; then
-            python3 tools/l10n check --base "$BASE"
-          else
-            python3 tools/l10n check
+          if [ -z "$BASE" ]; then python3 tools/l10n check; exit; fi
+          allow=0
+          if [ "$AUTHOR" = "gitcomet-translations[bot]" ] && [ "$HEAD_REPO" = "$REPO" ] && [[ "$HEAD_REF" == l10n/* ]]; then
+            allow=1
           fi
+          IFS=', ' read -r -a maintainers <<< "$MAINTAINERS"
+          for login in "${maintainers[@]}"; do
+            if [ -n "$login" ] && [ "${login,,}" = "${AUTHOR,,}" ]; then allow=1; fi
+          done
+          L10N_ALLOW_GENERATED=$allow python3 tools/l10n check --base "$BASE"
       - name: Tool tests
         run: python3 -m unittest discover -s tests

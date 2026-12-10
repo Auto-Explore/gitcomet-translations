@@ -3,7 +3,9 @@
     "proposers": 2,
     "debate_rounds": 1,
     "back_translation": true,
-    "low_score": 2
+    "low_score": 2,
+    "batch_chars": 4000,
+    "batch_items": 30
   },
   "budget": {
     "run_cap_usd": 25
@@ -18,6 +20,7 @@
       "effort": "high",
       "input_usd_per_mtok": 4,
       "output_usd_per_mtok": 20,
+      "max_output_tokens": 32000,
       "local": {
         "provider": "claude-code"
       }
@@ -31,6 +34,7 @@
       "effort": "high",
       "input_usd_per_mtok": 8,
       "output_usd_per_mtok": 40,
+      "max_output_tokens": 32000,
       "local": {
         "provider": "codex"
       }
@@ -42,7 +46,8 @@
       "role": "judge",
       "secret": "DEEPSEEK_API_KEY",
       "input_usd_per_mtok": 1.32,
-      "output_usd_per_mtok": 3.96
+      "output_usd_per_mtok": 3.96,
+      "max_output_tokens": 32000
     }
   ]
 }

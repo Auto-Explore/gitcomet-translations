@@ -72,7 +72,7 @@ Licences, contributor agreements, policies and legal pages (terms, privacy, EULA
 
 ## How text gets here
 
-English lives with the code. When English changes in one of the owning repositories, that repository opens a pull request here with the new English. A panel of AI models then translates it: two models propose, argue once where they disagree, and a third judges and scores the result. Text a person has edited or reviewed is never overwritten. If its English changes, it is flagged `stale` and the suggested update is shown beside it.
+English lives with the code. When English changes in one of the owning repositories, that repository opens a pull request here with the new English. A panel of AI models then translates it: two models propose, argue once where they disagree, and a third judges and scores the result. Text a person has edited or reviewed is never overwritten. If its English changes, it is flagged `stale` for a person to decide: interface text gets the suggested update beside it as a comment, and a stale page is listed in the pull request.
 
 The products only read this repository. Each one pins a commit and reads the text through a Rust crate or an npm package, so a merged fix reaches them through an ordinary dependency update.
 

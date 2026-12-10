@@ -11,7 +11,8 @@
     { "id": "website", "format": "fluent", "owner": "Auto-Explore/gitcomet_website", "path": "src/i18n/en/*.ftl",
       "consumers": ["Website build"], "packages": ["npm"] },
     { "id": "docs", "format": "markdown", "owner": "Auto-Explore/gitcomet_docs", "path": "src/**/*.md",
-      "consumers": ["Docs build"], "packages": ["npm"] },
+      "consumers": ["Docs build"], "packages": ["npm"],
+      "fields": ["title", "description", "navTitle", "sectionTitle"] },
     { "id": "readme", "format": "markdown", "owner": "Auto-Explore/GitComet", "path": "README.md",
       "consumers": ["Readers on GitHub"], "packages": [] }
   ],

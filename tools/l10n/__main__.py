@@ -3,12 +3,19 @@
 Commands:
   check [--base REF]   everything a pull request must pass; no model, no network
   status [--write]     the per-language roll-up; --write updates status.json and the README table
-  record [--author L]  after a merge: turn people's changes into records, markers and status
-  review --reviewer L (--file PATH | --base REF)
-                       mark a whole file, or what changed since REF, as reviewed by L
+  record (--github OWNER/REPO | --author L ...)
+                       after merges: replay every merge and /reviewed comment since the last
+                       run (--github), or credit L with what changed; then records, markers,
+                       status and credits
+  review --reviewer L --file PATH ...
+                       mark whole files reviewed by L, a reviewer listed for the language
   translate [--locale T] [--surface S] [--local] [--dry-run] [--transcript DIR]
                        run the model panel on what is missing or out of date;
                        --local uses the signed-in Claude Code and Codex CLIs
+
+translate exits 0 when everything was done, 2 when some messages failed or the
+run stopped early (what was written passed the checks), and 1 when nothing
+could run.
 """
 
 from __future__ import annotations
@@ -21,7 +28,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from l10n import check, record, status, translate  # noqa: E402
+from l10n import check, github, record, status, translate  # noqa: E402
+from l10n.git import GitError  # noqa: E402
 from l10n.providers import ProviderError  # noqa: E402
 from l10n.repo import load  # noqa: E402
 
@@ -34,13 +42,13 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("--base", help="also fail when files only the tool writes changed since this ref")
     s = sub.add_parser("status", help="show or write the status roll-up")
     s.add_argument("--write", action="store_true", help="write status.json and the README table")
-    r = sub.add_parser("record", help="update records, markers and status after a merge")
-    r.add_argument("--author", action="append", default=[], help="GitHub login to credit for human edits")
-    v = sub.add_parser("review", help="mark translations reviewed")
+    r = sub.add_parser("record", help="update records, markers and status after merges")
+    who = r.add_mutually_exclusive_group()
+    who.add_argument("--github", metavar="OWNER/REPO", help="replay merges and /reviewed comments from GitHub")
+    who.add_argument("--author", action="append", default=[], help="GitHub login to credit for human edits")
+    v = sub.add_parser("review", help="mark whole translation files reviewed")
     v.add_argument("--reviewer", required=True, help="GitHub login of a reviewer listed in locales.json")
-    group = v.add_mutually_exclusive_group(required=True)
-    group.add_argument("--file", action="append", help="a translation file under locales/ to mark whole")
-    group.add_argument("--base", help="mark the messages that changed since this ref")
+    v.add_argument("--file", action="append", required=True, help="a translation file under locales/")
     t = sub.add_parser("translate", help="run the model panel")
     t.add_argument("--locale", action="append", help="only this language (repeatable)")
     t.add_argument("--surface", action="append", help="only this surface (repeatable)")
@@ -71,48 +79,73 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     if args.command == "translate":
         try:
-            summaries, panel = translate.run(repo, args.locale, args.surface, args.dry_run,
-                                              transcript_dir=args.transcript, local=args.local)
-        except (ProviderError, translate.BudgetExceeded) as e:
+            result = translate.run(repo, args.locale, args.surface, args.dry_run,
+                                   transcript_dir=args.transcript, local=args.local)
+        except (ProviderError, translate.Refused) as e:
             print(f"l10n translate: {e}", file=sys.stderr)
             return 1
-        failed = 0
-        for s_ in summaries:
-            if s_["todo"]:
-                print(f"{s_['file']}: {s_['todo']} to do, {s_['reused']} reused, {s_['translated']} translated"
-                      + (f", failed: {', '.join(s_['failed'])}" if s_["failed"] else ""))
-                failed += len(s_["failed"])
-        if panel:
-            for m in panel.models:
+        print_summary(result)
+        if result.panel:
+            for m in result.panel.models:
                 print(f"{m.name}: {m.usage.input_tokens} in, {m.usage.output_tokens} out, ${m.cost_usd:.2f}")
-        return 1 if failed else 0
+        if result.stopped:
+            print(f"l10n translate: {result.stopped}", file=sys.stderr)
+            return 2 if result.changed else 1
+        return 2 if result.failed else 0
     if args.command == "record":
-        for path in record.run(repo, args.author):
+        try:
+            if args.github:
+                written, log = record.run_github(repo, github.Client(args.github))
+                for line in log:
+                    print(line)
+            else:
+                written = record.run(repo, args.author)
+        except (github.GitHubError, GitError) as e:
+            print(f"l10n record: {e}", file=sys.stderr)
+            return 1
+        for path in written:
             print(f"wrote {path.relative_to(root)}")
         return 0
     if args.command == "review":
-        if args.file:
-            targets = {f: None for f in args.file}
-        else:
-            names = subprocess.run(["git", "diff", "--name-only", f"{args.base}...HEAD", "--", "locales/"],
-                                   cwd=root, check=True, capture_output=True, text=True).stdout.split()
-            before = {}
-            for n in names:
-                shown = subprocess.run(["git", "show", f"{args.base}:{n}"], cwd=root, capture_output=True, text=True)
-                before[n] = shown.stdout if shown.returncode == 0 else ""
-            targets = record.changed_messages(repo, before)
-        written, refused = record.review(repo, args.reviewer, targets)
-        for path in written:
-            print(f"wrote {path.relative_to(root)}")
+        written, refused = record.review(repo, args.reviewer, args.file)
         for line in refused:
             print(f"refused: {line}", file=sys.stderr)
-        return 1 if refused and not written else 0
+        if refused:
+            print("Nothing was written.", file=sys.stderr)
+            return 1
+        for path in written:
+            print(f"wrote {path.relative_to(root)}")
+        return 0
     if args.write:
         for path in status.write(repo):
             print(f"wrote {path.relative_to(root)}")
         return 0
     print(status.render_table(repo, status.compute(repo)))
     return 0
+
+
+def print_summary(result) -> None:
+    printed = False
+    for s_ in result.summaries:
+        parts = []
+        if s_["todo"]:
+            parts.append(f"{s_['todo']} to do, {s_['reused']} reused, {s_['translated']} translated")
+        if s_["suggested"]:
+            parts.append(f"{s_['suggested']} suggestions written beside stale text")
+        labels = (("failed", "failed"), ("removed", "removed"), ("stale", "stale, a person decides"),
+                  ("guidance", "written before the glossary or instructions changed"),
+                  ("pending", "changed by a person since, so left alone"))
+        for key, label in labels:
+            if s_[key]:
+                parts.append(f"{label}: {', '.join(s_[key])}")
+        if s_["skipped"]:
+            parts.append(f"skipped: {s_['skipped']}")
+        parts += s_.get("notes", [])
+        if parts:
+            print(f"{s_['file']}: " + "; ".join(parts))
+            printed = True
+    if not printed:
+        print("Nothing to translate.")
 
 
 def _escape(text: str) -> str:
