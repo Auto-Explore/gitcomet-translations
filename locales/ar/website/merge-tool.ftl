@@ -83,7 +83,7 @@ merge-tool-controls-jump-what-unresolved = الانتقال إلى ما لم ي�
 # Merge tool page, Controls section: a card, its title and its text.
 # origin: ai
 merge-tool-controls-align-lines-by-hand = محاذاة الأسطر يدويًا
-    .body = عندما تخطئ المحاذاة التلقائية في قراءة نقل كبير، تُحدَّد الأسطر المتقابلة ثم يُضغط <kbd>Ctrl</kbd>+<kbd>Y</kbd>، وهي المساعدة اليدوية نفسها التي يقدّمها KDiff3. ويمسح <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Y</kbd> كل المحاذاات.
+    .body = عندما تخطئ المحاذاة التلقائية في قراءة نقل كبير، تُحدَّد الأسطر المتقابلة ثم يُضغط <kbd>Ctrl</kbd>+<kbd>Y</kbd>، وهي المساعدة اليدوية نفسها التي يقدّمها KDiff3. ويمسح <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Y</kbd> كل المحاذيات.
 
 # Merge tool page, Controls section: a card, its title and its text.
 # origin: ai

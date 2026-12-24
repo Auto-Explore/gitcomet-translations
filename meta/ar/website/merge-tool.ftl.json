@@ -1,6 +1,6 @@
 {
   "merge-tool-controls-align-lines-by-hand": {
-    "ai_hash": "bdc7e833b004",
+    "ai_hash": "9155044dcdf7",
     "edited_by": [],
     "guidance_hash": "7d5059abebb5",
     "origin": "ai",
@@ -10,7 +10,7 @@
     "source_hash": "c7b187d7a31e",
     "stale": false,
     "suggestion": null,
-    "text_hash": "bdc7e833b004"
+    "text_hash": "9155044dcdf7"
   },
   "merge-tool-controls-jump-what-unresolved": {
     "ai_hash": "cdb3241aa176",
