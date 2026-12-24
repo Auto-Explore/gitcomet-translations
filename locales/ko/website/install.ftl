@@ -23,7 +23,7 @@ install-portable-zip = 포터블 ZIP
 # $label: a kind of package, such as Portable ZIP.
 # $processor: x64 or ARM64.
 # origin: ai
-install-download-label = { $processor }용 { $label } 다운로드
+install-download-label = { $label } { $processor } 다운로드
 
 # Installation section: a link.
 # origin: ai

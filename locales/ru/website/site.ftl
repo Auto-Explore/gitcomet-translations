@@ -96,8 +96,8 @@ banner-headline = GitComet Pro уже доступен
 
 # The link after the headline, and its short form on phones.
 # origin: ai
-banner-link = Узнать о GitComet Pro
-    .short = Узнать больше
+banner-link = Подробнее о GitComet Pro
+    .short = Подробнее
 
 # The breadcrumb's name for screen readers.
 # origin: ai
