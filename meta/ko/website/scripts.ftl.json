@@ -1,8 +1,8 @@
 {
   "script-comment": {
-    "ai_hash": "031cffd03d02",
+    "ai_hash": "b66f9d36031f",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -10,12 +10,12 @@
     "source_hash": "71aed2321216",
     "stale": false,
     "suggestion": null,
-    "text_hash": "031cffd03d02"
+    "text_hash": "b66f9d36031f"
   },
   "script-copy": {
     "ai_hash": "81be75644dfb",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "script-image": {
     "ai_hash": "7417420f0d17",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "script-installers": {
     "ai_hash": "ff078223d689",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -52,9 +52,9 @@
     "text_hash": "ff078223d689"
   },
   "script-link": {
-    "ai_hash": "1ed49fa173d2",
+    "ai_hash": "3980752ee294",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -62,12 +62,12 @@
     "source_hash": "abcc71a89fc1",
     "stale": false,
     "suggestion": null,
-    "text_hash": "1ed49fa173d2"
+    "text_hash": "3980752ee294"
   },
   "script-menu": {
     "ai_hash": "454ecfe07e98",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -78,9 +78,9 @@
     "text_hash": "454ecfe07e98"
   },
   "script-newsletter": {
-    "ai_hash": "23b885b3ec6a",
+    "ai_hash": "1f647861042f",
     "edited_by": [],
-    "guidance_hash": "357e1d3fcb8a",
+    "guidance_hash": "6873f348fa91",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -88,12 +88,12 @@
     "source_hash": "6701b23d4900",
     "stale": false,
     "suggestion": null,
-    "text_hash": "23b885b3ec6a"
+    "text_hash": "1f647861042f"
   },
   "script-pictures": {
     "ai_hash": "c4bb03ead68d",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -104,9 +104,9 @@
     "text_hash": "c4bb03ead68d"
   },
   "script-stars": {
-    "ai_hash": "c4be8bf1ab72",
+    "ai_hash": "975a0daf1c22",
     "edited_by": [],
-    "guidance_hash": "1d9559b6929c",
+    "guidance_hash": "7b8944e44c78",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -114,12 +114,12 @@
     "source_hash": "791be4db8e5f",
     "stale": false,
     "suggestion": null,
-    "text_hash": "c4be8bf1ab72"
+    "text_hash": "975a0daf1c22"
   },
   "script-theme": {
     "ai_hash": "e7f21985675c",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "script-video-close": {
     "ai_hash": "27057d290f0d",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

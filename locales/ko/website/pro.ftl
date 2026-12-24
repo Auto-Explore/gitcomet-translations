@@ -1,18 +1,18 @@
 # GitComet Pro page: the browser title, the description for search engines, the title when the page is shared, the description when it is shared and the page's name in the breadcrumb.
 # origin: ai
 pro-page = GitComet Pro, 데스크톱에서 하는 풀 리퀘스트 리뷰 | GitComet
-    .description = 데스크톱 Git 클라이언트에서 GitHub, GitLab, Azure DevOps, Bitbucket, Gitea, Forgejo의 풀 리퀘스트를 리뷰하고 병합하세요. Pro 라이선스와 가격을 비교해 보세요.
+    .description = 데스크톱 Git 클라이언트에서 GitHub, GitLab, Azure DevOps, Bitbucket, Gitea, Forgejo의 풀 리퀘스트를 리뷰하고 병합하십시오. Pro 라이선스와 가격을 비교해 보십시오.
     .og-title = GitComet Pro
-    .og-description = 클라우드 또는 자체 호스팅 방식의 여섯 가지 Git 호스팅 서비스에서 풀 리퀘스트를 데스크톱으로 직접 리뷰하고 승인하고 병합하세요. AI는 선택 사항입니다.
+    .og-description = 클라우드 또는 자체 호스팅 방식의 여섯 가지 Git 호스팅 서비스에서 풀 리퀘스트를 데스크톱으로 직접 리뷰하고 승인하고 병합하십시오. AI는 선택 사항입니다.
     .breadcrumb = GitComet Pro
 
 # GitComet Pro page: the page heading.
 # origin: ai
-pro-heading = 모든 풀 리퀘스트를 데스크톱에서 리뷰하세요
+pro-heading = 모든 풀 리퀘스트를 데스크톱에서 리뷰
 
 # GitComet Pro page: the introduction under the heading.
 # origin: ai
-pro-intro = diff를 읽고, 의견을 남기고, 변경 사항을 병합하는 일을 하나의 Git 클라이언트에서 하세요. 데스크톱이 Git 호스팅 서비스에 직접 연결됩니다. AI는 선택 사항입니다.
+pro-intro = diff를 읽고, 의견을 남기고, 변경 사항을 병합하는 일을 하나의 Git 클라이언트에서 하십시오. 데스크톱이 Git 호스팅 서비스에 직접 연결됩니다. AI는 선택 사항입니다.
 
 # GitComet Pro page: a button.
 # origin: ai
@@ -57,7 +57,7 @@ pro-review-title = 리뷰 요청부터 병합까지, 브라우저를 열지 않�
 
 # GitComet Pro page, Review and approval section: the introduction.
 # origin: ai
-pro-review-lead = 풀 리퀘스트를 골라 GitComet의 diff로 읽고, 의견을 남기고, 승인하고 병합하세요. 리뷰는 한 번에 호스팅 서비스로 전송되고, 다음 푸시부터는 바뀐 부분만 보입니다.
+pro-review-lead = 풀 리퀘스트를 골라 GitComet의 diff로 읽고, 의견을 남기고, 승인하고 병합하십시오. 리뷰는 한 번에 호스팅 서비스로 전송되고, 다음 푸시부터는 바뀐 부분만 보입니다.
 
 # GitComet Pro page, Review and approval section: a heading.
 # origin: ai
@@ -73,7 +73,7 @@ pro-review-read = 읽기
 
 # GitComet Pro page, Review and approval section: text.
 # origin: ai
-pro-review-gitcomets-own-diff-difftastic = Difftastic이 포함된 GitComet 자체 diff로 파일을 하나씩 보거나 모든 파일을 한 화면에서 스크롤하며 볼 수 있습니다. 파일마다 검토 완료로 표시하세요. 작성자가 다시 푸시하면 내용이 바뀐 파일만 다시 나타납니다.
+pro-review-gitcomets-own-diff-difftastic = Difftastic이 포함된 GitComet 자체 diff로 파일을 하나씩 보거나 모든 파일을 한 화면에서 스크롤하며 볼 수 있습니다. 파일마다 검토 완료로 표시하십시오. 작성자가 다시 푸시하면 내용이 바뀐 파일만 다시 나타납니다.
 
 # GitComet Pro page, Review and approval section: a heading.
 # origin: ai
@@ -81,7 +81,7 @@ pro-review-comment = 의견 남기기
 
 # GitComet Pro page, Review and approval section: text.
 # origin: ai
-pro-review-comment-line-reply-threads = 줄에 의견을 남기고 스레드에서 답글을 다세요. 의견은 바로 게시하거나, 마지막에 보낼 리뷰의 초안으로 저장할 수 있습니다.
+pro-review-comment-line-reply-threads = 줄에 의견을 남기고 스레드에서 답글을 다십시오. 의견은 바로 게시하거나, 마지막에 보낼 리뷰의 초안으로 저장할 수 있습니다.
 
 # GitComet Pro page, Review and approval section: a heading.
 # origin: ai
@@ -89,7 +89,7 @@ pro-review-decide = 결정하기
 
 # GitComet Pro page, Review and approval section: text.
 # origin: ai
-pro-review-finish-review-comment-approve = 호스팅 서비스가 지원하는 범위에서 Comment, Approve 또는 Request changes로 리뷰를 마치세요. 제출해도 병합되지는 않습니다.
+pro-review-finish-review-comment-approve = 호스팅 서비스가 지원하는 범위에서 Comment, Approve 또는 Request changes로 리뷰를 마치십시오. 제출해도 병합되지는 않습니다.
 
 # GitComet Pro page, Review and approval section: a heading.
 # origin: ai
@@ -97,7 +97,7 @@ pro-review-merge = 병합하기
 
 # GitComet Pro page, Review and approval section: text.
 # origin: ai
-pro-review-checks-merge-method-auto = 검사, 병합 방식, 자동 병합, 병합 대기열을 지원합니다. 스택의 맨 아래를 병합하고 나머지를 리베이스하는 일을 한 번에 할 수 있습니다. 병합한 후에는 같은 대화 상자에서 남은 브랜치와 worktree를 삭제하세요.
+pro-review-checks-merge-method-auto = 검사, 병합 방식, 자동 병합, 병합 대기열을 지원합니다. 스택의 맨 아래를 병합하고 나머지를 리베이스하는 일을 한 번에 할 수 있습니다. 병합한 후에는 같은 대화 상자에서 남은 브랜치와 worktree를 삭제하십시오.
 
 # GitComet Pro page, Review and approval section: a link.
 # origin: ai
@@ -129,7 +129,7 @@ pro-agents-kicker = 코딩 에이전트와 AI
 
 # GitComet Pro page, Coding agents and AI section: the section heading.
 # origin: ai
-pro-agents-title = 에이전트가 써 내려가는 기록 속에서 에이전트를 만나세요
+pro-agents-title = 에이전트가 써 내려가는 기록 속의 에이전트
 
 # GitComet Pro page, Coding agents and AI section: the introduction.
 # origin: ai
@@ -143,7 +143,7 @@ pro-agents-coding-agents-history = History의 코딩 에이전트
 # GitComet Pro page, Coding agents and AI section: a card, its title and its text.
 # origin: ai
 pro-agents-ai-review-can-check = 확인할 수 있는 AI 리뷰
-    .body = 풀 리퀘스트에서 Code를 Report로 전환하고 어떤 코딩 에이전트가 리뷰할지 선택하세요. 각 에이전트는 풀 리퀘스트의 최신 커밋을 담은 worktree에서 따로 리뷰하고, 관리자 모델이 답변을 모아 코드 줄에 연결된 발견 사항으로 정리합니다. 보고서는 판정을 내리지 않으며 아무것도 게시하지 않습니다.
+    .body = 풀 리퀘스트에서 Code를 Report로 전환하고 어떤 코딩 에이전트가 리뷰할지 선택하십시오. 각 에이전트는 풀 리퀘스트의 최신 커밋을 담은 worktree에서 따로 리뷰하고, 관리자 모델이 답변을 모아 코드 줄에 연결된 발견 사항으로 정리합니다. 보고서는 판정을 내리지 않으며 아무것도 게시하지 않습니다.
 
 # GitComet Pro page, Coding agents and AI section: a card, its title and its text.
 # origin: ai
@@ -153,12 +153,12 @@ pro-agents-ai-when-ask = 요청할 때만 쓰는 AI
 # GitComet Pro page, Coding agents and AI section: a card, its title and its text.
 # origin: ai
 pro-agents-provider-none = 원하는 제공업체로, 또는 AI 없이
-    .body = 이미 사용 중인 Claude Code, Codex, OpenCode 또는 Copilot CLI, 본인의 Anthropic 키나 OpenAI 호환 키, 또는 아무것도 외부로 보내지 않는 로컬 모델을 사용하세요. 스위치 하나로 AI를 끌 수 있습니다.
+    .body = 이미 사용 중인 Claude Code, Codex, OpenCode 또는 Copilot CLI, 본인의 Anthropic 키나 OpenAI 호환 키, 또는 아무것도 외부로 보내지 않는 로컬 모델을 사용하십시오. 스위치 하나로 AI를 끌 수 있습니다.
 
 # GitComet Pro page, Coding agents and AI section: a card, its title and its text.
 # origin: ai
 pro-agents-projects-profiles = 프로젝트와 프로필
-    .body = 저장소를 프로젝트로 묶고 프로젝트마다 Git 사용자 정보를 바꿔 쓰세요. 업무용 커밋과 개인 커밋이 섞이지 않습니다.
+    .body = 저장소를 프로젝트로 묶고 프로젝트마다 Git 사용자 정보를 바꿔 쓰십시오. 업무용 커밋과 개인 커밋이 섞이지 않습니다.
 
 # GitComet Pro page, Local by design section: the small label above the section heading.
 # origin: ai
@@ -193,11 +193,11 @@ pro-faq-title = GitComet Pro에 관한 질문
 
 # GitComet Pro page: the section heading.
 # origin: ai
-pro-try-title = 다음 리뷰에서 사용해 보세요.
+pro-try-title = 다음 리뷰에서 사용해 보십시오.
 
 # GitComet Pro page: text.
 # origin: ai
-pro-try-buy-licence-download-gitcomet = 라이선스를 구매하고 GitComet Pro를 다운로드한 다음, 컴퓨터와 Git 호스팅 서비스를 연결하세요.
+pro-try-buy-licence-download-gitcomet = 라이선스를 구매하고 GitComet Pro를 다운로드한 다음, 컴퓨터와 Git 호스팅 서비스를 연결하십시오.
 
 # GitComet Pro page: a button.
 # origin: ai
@@ -205,27 +205,27 @@ pro-try-read-pro-docs = Pro 문서 읽기
 
 # GitComet Pro page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
-pro-question-does-gitcomet-pro-replace = GitComet Pro가 무료 버전을 대체하나요?
+pro-question-does-gitcomet-pro-replace = GitComet Pro가 무료 버전을 대체합니까?
     .answer = 아니요. GitComet Pro는 자체 설정을 가진 별도의 앱으로 무료 버전과 나란히 설치되므로 둘 다 계속 사용할 수 있습니다.
 
 # GitComet Pro page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
-pro-question-do-see-my-code = 제 코드나 호스팅 서비스 토큰을 볼 수 있나요?
+pro-question-do-see-my-code = 제 코드나 호스팅 서비스 토큰을 볼 수 있습니까?
     .answer = 아니요. 호스팅 서비스의 로그인 정보는 운영 체제의 키체인에 저장되고, 풀 리퀘스트, 의견, 병합은 데스크톱에서 호스팅 서비스로 직접 전송됩니다. GitComet Pro 서비스는 계정과 라이선스만 처리합니다. AI 요청은 선택한 제공업체로만 전송됩니다.
 
 # GitComet Pro page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
-pro-question-does-gitcomet-pro-work = GitComet Pro는 오프라인에서도 동작하나요?
+pro-question-does-gitcomet-pro-work = GitComet Pro는 오프라인에서도 동작합니까?
     .answer = 기기에 유효한 서명된 라이선스가 있으면 로컬 Git 작업은 오프라인에서도 할 수 있습니다. Pro는 주기적으로 계정 서비스에서 라이선스를 확인합니다. 리뷰를 불러오거나 제출하려면 호스팅 서비스에 연결되어 있어야 합니다.
 
 # GitComet Pro page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
-pro-question-can-i-use-self = 자체 호스팅 서비스를 사용할 수 있나요?
-    .answer = 네. GitComet Pro는 GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Azure DevOps Server, Gitea, Forgejo를 지원합니다. 사용할 수 있는 작업은 서버 버전, 구성, 권한에 따라 다릅니다.
+pro-question-can-i-use-self = 자체 호스팅 서비스를 사용할 수 있습니까?
+    .answer = 예. GitComet Pro는 GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Azure DevOps Server, Gitea, Forgejo를 지원합니다. 사용할 수 있는 작업은 서버 버전, 구성, 권한에 따라 다릅니다.
 
 # GitComet Pro page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
-pro-question-ai-required = AI가 꼭 필요한가요?
+pro-question-ai-required = AI가 꼭 필요합니까?
     .answer = 아니요. AI 기능은 선택 사항이며 제공업체를 선택할 때까지 꺼져 있습니다. 스위치 하나로 모두 다시 끌 수 있습니다.
 
 # GitComet Pro page, Pricing section: the small label above the section heading.
@@ -234,7 +234,7 @@ pro-pricing-kicker = 가격
 
 # GitComet Pro page, Pricing section: the section heading.
 # origin: ai
-pro-pricing-title = 라이선스를 선택하세요
+pro-pricing-title = 라이선스 선택
 
 # GitComet Pro page, Pricing section: the introduction.
 # origin: ai
@@ -274,7 +274,7 @@ pro-pricing-included-every-licence-label = 모든 라이선스에 포함
 
 # GitComet Pro page, Pricing section: a note.
 # origin: ai
-pro-pricing-note = 라이선스를 구매한 후 계정에서 <a class="feature-inline-link" href="#get-started">GitComet Pro 클라이언트를 다운로드해 설치</a>하고 시작하세요.
+pro-pricing-note = 라이선스를 구매한 후 계정에서 <a class="feature-inline-link" href="#get-started">GitComet Pro 클라이언트를 다운로드해 설치</a>하고 시작하십시오.
 
 # GitComet Pro page, Getting started section: the small label above the section heading.
 # origin: ai
@@ -282,7 +282,7 @@ pro-start-kicker = 시작하기
 
 # GitComet Pro page, Getting started section: the section heading.
 # origin: ai
-pro-start-title = 라이선스를 구매하셨나요? 이제 GitComet Pro를 다운로드하세요.
+pro-start-title = 라이선스를 구매하셨습니까? 이제 GitComet Pro를 다운로드하십시오.
 
 # GitComet Pro page, Getting started section: the introduction.
 # origin: ai
@@ -294,7 +294,7 @@ pro-start-buy-licence = 라이선스 구매
 
 # GitComet Pro page, Getting started section: text.
 # origin: ai
-pro-start-create-account-verify-email = 계정을 만들고, 이메일을 확인하고, <a class="feature-inline-link" href="#pricing">Pro 요금제</a>를 선택하세요.
+pro-start-create-account-verify-email = 계정을 만들고, 이메일을 확인하고, <a class="feature-inline-link" href="#pricing">Pro 요금제</a>를 선택하십시오.
 
 # GitComet Pro page, Getting started section: a heading.
 # origin: ai
@@ -303,7 +303,7 @@ pro-start-download-pro-client = Pro 클라이언트 다운로드
 # GitComet Pro page, Getting started section: text.
 # $url: the address of the downloads in the reader's account.
 # origin: ai
-pro-start-after-buying-open-downloads = 구매한 후 <a class="feature-inline-link" href="{ $url }">계정의 다운로드 페이지</a>를 열고, 운영 체제를 선택해 GitComet Pro를 설치하세요. 무료 버전과 나란히 설치됩니다.
+pro-start-after-buying-open-downloads = 구매한 후 <a class="feature-inline-link" href="{ $url }">계정의 다운로드 페이지</a>를 열고, 운영 체제를 선택해 GitComet Pro를 설치하십시오. 무료 버전과 나란히 설치됩니다.
 
 # GitComet Pro page, Getting started section: a heading.
 # origin: ai
@@ -311,7 +311,7 @@ pro-start-connect-computer = 컴퓨터 연결
 
 # GitComet Pro page, Getting started section: text.
 # origin: ai
-pro-start-open-gitcomet-pro-choose = GitComet Pro를 열고 <strong>Connect this machine</strong>을 선택한 다음, 표시된 코드를 브라우저에서 승인하세요. 앱으로 돌아오면 작업을 시작할 수 있습니다.
+pro-start-open-gitcomet-pro-choose = GitComet Pro를 열고 <strong>Connect this machine</strong>을 선택한 다음, 표시된 코드를 브라우저에서 승인하십시오. 앱으로 돌아오면 작업을 시작할 수 있습니다.
 
 # GitComet Pro page, Getting started section: a link.
 # origin: ai
@@ -320,7 +320,7 @@ pro-start-read-installation-activation-guide = 설치 및 활성화 안내 읽�
 # GitComet Pro page, Getting started section: a note.
 # $url: the address of the GitComet Pro account app.
 # origin: ai
-pro-start-note = 이미 고객이신가요? <a class="feature-inline-link" href="{ $url }">GitComet Pro 포털</a>에 로그인해 라이선스와 다운로드를 관리하세요.
+pro-start-note = 이미 고객이십니까? <a class="feature-inline-link" href="{ $url }">GitComet Pro 포털</a>에 로그인해 라이선스와 다운로드를 관리하십시오.
 
 # GitComet Pro page, Pricing section: the licence for one person, its description, its button and a link under the button.
 # origin: ai
@@ -334,7 +334,7 @@ pro-plan-personal = 개인 라이선스
 pro-plan-organisation = 조직 라이선스
     .note = 팀 관리와 SSO(Single Sign-On)를 지원합니다.
     .buy = 조직용 구매
-    .secondary = 질문이 있으신가요? gitcomet@gitcomet.dev로 이메일을 보내세요
+    .secondary = 질문이 있으십니까? gitcomet@gitcomet.dev로 이메일을 보내십시오
 
 # GitComet Pro page, Pricing section: what every licence includes, as a list.
 # origin: ai

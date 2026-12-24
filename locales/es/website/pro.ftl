@@ -57,7 +57,7 @@ pro-review-title = De la solicitud de revisión a la fusión, sin abrir un naveg
 
 # GitComet Pro page, Review and approval section: the introduction.
 # origin: ai
-pro-review-lead = Elige una pull request, léela en el diff de GitComet, comenta, aprueba y fusiona. Tu revisión llega a la plataforma de una sola vez, y tras el siguiente push solo verás lo que ha cambiado.
+pro-review-lead = Elige una pull request, léela en el diff de GitComet, comenta, aprueba y fusiona. Tu revisión llega a la plataforma de una sola vez, y tras el siguiente push solo verás lo que cambió.
 
 # GitComet Pro page, Review and approval section: a heading.
 # origin: ai
@@ -65,7 +65,7 @@ pro-review-pick-up = Elegir
 
 # GitComet Pro page, Review and approval section: text.
 # origin: ai
-pro-review-review-opens-inbox-pull = Review se abre con una bandeja de entrada: las pull requests que te esperan, las revisiones que has empezado y tus cambios locales, de todos los remotos que has aprobado.
+pro-review-review-opens-inbox-pull = Review se abre con una bandeja de entrada: las pull requests que te esperan, las revisiones que empezaste y tus cambios locales, de todos los remotos que aprobaste.
 
 # GitComet Pro page, Review and approval section: a heading.
 # origin: ai
@@ -73,7 +73,7 @@ pro-review-read = Leer
 
 # GitComet Pro page, Review and approval section: text.
 # origin: ai
-pro-review-gitcomets-own-diff-difftastic = El diff propio de GitComet, con Difftastic, archivo por archivo o con todos los archivos en una sola vista. Marca cada archivo como revisado; cuando el autor vuelva a enviar cambios, solo reaparecerán los archivos cuyo contenido haya cambiado.
+pro-review-gitcomets-own-diff-difftastic = El diff propio de GitComet, con Difftastic, archivo por archivo o con todos los archivos en una sola vista. Marca cada archivo como revisado; cuando el autor vuelva a enviar cambios, solo reaparecerán los archivos cuyo contenido cambió.
 
 # GitComet Pro page, Review and approval section: a heading.
 # origin: ai
@@ -210,7 +210,7 @@ pro-question-does-gitcomet-pro-replace = ¿GitComet Pro sustituye a la edición 
 
 # GitComet Pro page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
-pro-question-do-see-my-code = ¿Veis mi código o mis tokens de la plataforma?
+pro-question-do-see-my-code = ¿GitComet tiene acceso a mi código o a mis tokens de la plataforma?
     .answer = No. Los inicios de sesión de las plataformas se guardan en el llavero de tu sistema operativo, y las pull requests, los comentarios y las fusiones van de tu equipo directamente a la plataforma. El servicio de GitComet Pro solo gestiona tu cuenta y tu licencia. Las solicitudes de IA van únicamente al proveedor que elijas.
 
 # GitComet Pro page, Questions section: a question and its answer. Plain text, because search engines read it too.
@@ -353,12 +353,10 @@ pro-included =
 pro-offer =
     .yearly = { $plan } · anual · { $seats ->
         [one] un puesto
-        [many] { $seats } de puestos
        *[other] { $seats } puestos
     }
     .monthly = { $plan } · mensual · { $seats ->
         [one] un puesto
-        [many] { $seats } de puestos
        *[other] { $seats } puestos
     }
     .unit = licencias

@@ -1,6 +1,6 @@
 # Videos page: the browser title, the description for search engines and the page's name in the breadcrumb.
 # origin: ai
-videos-page = GitComet 동영상 | Git 워크플로를 직접 확인하세요
+videos-page = GitComet 동영상 | 실제 Git 워크플로 보기
     .description = 스테이징, 병합 충돌, 리베이스, 커밋 빼오기, worktree, diff와 GitComet Pro의 풀 리퀘스트 리뷰를 다루는 짧은 GitComet 데모와 안내 글입니다.
     .breadcrumb = 동영상
 
@@ -10,7 +10,7 @@ videos-kicker = 실제로 보는 GitComet
 
 # Videos page: the page heading.
 # origin: ai
-videos-heading = 워크플로를 보고 직접 해 보세요.
+videos-heading = 워크플로를 보고 직접 해 보십시오.
 
 # Videos page: the introduction under the heading.
 # origin: ai
@@ -35,7 +35,7 @@ videos-pro-gitcomet-pro-playlist-youtube = YouTube의 GitComet Pro 재생목록 
 # Video page: text.
 # $url: the address of the video file.
 # origin: ai
-videos-watch-browser-does-not-support = 이 브라우저는 페이지에 포함된 동영상을 지원하지 않습니다. <a href="{ $url }">동영상을 다운로드</a>하세요.
+videos-watch-browser-does-not-support = 이 브라우저는 페이지에 포함된 동영상을 지원하지 않습니다. <a href="{ $url }">동영상을 다운로드</a>하십시오.
 
 # Video page: a link.
 # origin: ai

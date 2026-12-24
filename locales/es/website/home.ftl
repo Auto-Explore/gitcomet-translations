@@ -26,7 +26,7 @@ home-demo-gitcomet-desktop-demo-label = Demostración de GitComet para escritori
 # Home page: text.
 # $url: the address of the video file.
 # origin: ai
-home-demo-browser-does-not-support = Tu navegador no admite vídeos incrustados. Puedes <a href="{ $url }">descargar el vídeo de demostración de GitComet</a>.
+home-demo-browser-does-not-support = Tu navegador no admite videos incrustados. Puedes <a href="{ $url }">descargar el video de demostración de GitComet</a>.
 
 # Home page: text.
 # origin: ai
@@ -38,7 +38,7 @@ home-demo-walkthrough = Guía escrita
 
 # Home page: a name for screen readers.
 # origin: ai
-home-demo-expanded-gitcomet-demo-video-label = Vídeo de demostración de GitComet ampliado
+home-demo-expanded-gitcomet-demo-video-label = Video de demostración de GitComet ampliado
 
 # Home page: the section heading.
 # origin: ai
@@ -57,7 +57,7 @@ home-resources-median-time-load-history = Tiempo mediano de carga del historial 
 
 # Home page: a heading.
 # origin: ai
-home-resources-review-code-changed = Revisa el código que ha cambiado
+home-resources-review-code-changed = Revisa el código que cambió
 
 # Home page: text.
 # $watch: the address of a video page.
@@ -106,7 +106,7 @@ home-structural-diffs-title = Compara el código, no las líneas
 
 # Home page, Difftastic section: the introduction.
 # origin: ai
-home-structural-diffs-lead = Un nuevo envoltorio o una función reformateada puede enterrar una pequeña edición en un muro de rojo y verde. El motor Difftastic integrado en GitComet compara la estructura del código y resalta los elementos que han cambiado. Revisa en vista dividida o en línea, sin instalar nada más.
+home-structural-diffs-lead = Un nuevo envoltorio o una función reformateada puede enterrar una pequeña edición en un muro de rojo y verde. El motor Difftastic integrado en GitComet compara la estructura del código y resalta los elementos que cambiaron. Revisa en vista dividida o en línea, sin instalar nada más.
 
 # Home page, Interactive rebase section: the small label above the section heading.
 # origin: ai

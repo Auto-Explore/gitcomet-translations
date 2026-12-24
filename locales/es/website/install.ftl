@@ -36,7 +36,7 @@ install-all-releases = Todas las versiones
 # Installation section: text.
 # $watch: the address of a video page.
 # origin: ai
-install-gitcomet-runs-desktop-save = GitComet funciona en ordenadores de escritorio y portátiles. Guarda esta página para más tarde o <a class="feature-inline-link" href="{ $watch }">mira la demo de 44 segundos</a>.
+install-gitcomet-runs-desktop-save = GitComet funciona en equipos de escritorio y portátiles. Guarda esta página para más tarde o <a class="feature-inline-link" href="{ $watch }">mira la demo de 44 segundos</a>.
 
 # Installation section: text.
 # $url: the address of the downloads in the reader's account.

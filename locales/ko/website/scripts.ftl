@@ -14,7 +14,7 @@ script-theme =
 # $goal: how many GitHub stars we hope for, such as 1,000.
 # origin: ai
 script-stars =
-    .open = GitHub 별 { $goal }개를 함께 채워 주세요
+    .open = GitHub 별 { $goal }개 달성을 도와주십시오
     .reached = 별 { $goal }개를 넘어 계속 늘고 있습니다. 감사합니다!
     .almost = 거의 다 왔습니다!
     .complete = 해냈습니다!
@@ -22,17 +22,17 @@ script-stars =
 # Newsletter form: what the form answers.
 # origin: ai
 script-newsletter =
-    .invalid = 구독하려면 올바른 이메일 주소를 입력하세요.
-    .failed = 지금은 제출할 수 없습니다. 다시 시도하세요.
+    .invalid = 구독하려면 올바른 이메일 주소를 입력하십시오.
+    .failed = 지금은 제출할 수 없습니다. 다시 시도하십시오.
     .subscribed = 구독했습니다. GitComet에 관심을 가져 주셔서 감사합니다!
 
 # Newsletter form: what it answers to a comment.
 # origin: ai
 script-comment =
-    .empty = 의견이나 질문을 입력한 후 보내세요.
+    .empty = 의견이나 질문을 입력한 후 보내십시오.
     .sending = 보내는 중…
     .sent = 의견을 보내 주셔서 감사합니다.
-    .failed = 지금은 피드백을 보낼 수 없습니다. 다시 시도하세요.
+    .failed = 지금은 피드백을 보낼 수 없습니다. 다시 시도하십시오.
 
 # Installation section on phones: the button that shows and hides the installers.
 # origin: ai
@@ -45,7 +45,7 @@ script-installers =
 script-link =
     .copy = 다운로드 링크 복사
     .copied = 링크를 복사했습니다
-    .failed = gitcomet.dev/download/ 주소를 직접 복사하세요
+    .failed = gitcomet.dev/download/ 주소를 직접 복사하십시오
 
 # The button that closes a large video, for screen readers.
 # origin: ai

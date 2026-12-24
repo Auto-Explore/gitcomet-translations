@@ -1,8 +1,8 @@
 # Videos page: the browser title, the description for search engines and the page's name in the breadcrumb.
 # origin: ai
-videos-page = Vídeos de GitComet | Flujos de trabajo de Git en acción
+videos-page = Videos de GitComet | Flujos de trabajo de Git en acción
     .description = Demos breves de GitComet sobre stage, conflictos de fusión, rebase, cherry-pick, worktrees y diffs, además de la revisión de pull requests en GitComet Pro, con guías escritas.
-    .breadcrumb = Vídeos
+    .breadcrumb = Videos
 
 # Videos page and video page: the small label above the heading.
 # origin: ai
@@ -35,7 +35,7 @@ videos-pro-gitcomet-pro-playlist-youtube = Lista de reproducción de GitComet Pr
 # Video page: text.
 # $url: the address of the video file.
 # origin: ai
-videos-watch-browser-does-not-support = Tu navegador no admite vídeos incrustados. <a href="{ $url }">Descarga el vídeo</a>.
+videos-watch-browser-does-not-support = Tu navegador no admite videos incrustados. <a href="{ $url }">Descarga el video</a>.
 
 # Video page: a link.
 # origin: ai
@@ -63,11 +63,11 @@ videos-watch-related = Sigue explorando
 
 # Video page: a link.
 # origin: ai
-videos-watch-browse-all-videos = Ver todos los vídeos
+videos-watch-browse-all-videos = Ver todos los videos
 
 # Video page: the title and the description of the picture when the page is shared.
 # $name: the name of the video.
 # origin: ai
 videos-watch-page =
-    .og-title = { $name } | Vídeo de GitComet
+    .og-title = { $name } | Video de GitComet
     .social-image = { $name }: demostración de GitComet

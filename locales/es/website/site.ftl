@@ -15,7 +15,7 @@ site-requirements = Git 2.53 o posterior
 
 # A note at the top of every translated page. English pages do not show it.
 # origin: ai
-site-translated = Esta página se ha traducido del inglés con IA y puede contener errores.
+site-translated = Esta página se tradujo del inglés con IA y puede contener errores.
 
 # In that note: a link to the same page in English.
 # origin: ai
@@ -60,7 +60,7 @@ site-features = Funciones
 
 # Main menu and footer.
 # origin: ai
-site-videos = Vídeos
+site-videos = Videos
 
 # Main menu and footer: the page about resolving merge conflicts.
 # origin: ai
@@ -72,7 +72,7 @@ site-compare = Comparativa
 
 # Main menu on phones: the installers for computers.
 # origin: ai
-site-desktop-downloads = Descargas para ordenador
+site-desktop-downloads = Descargas de escritorio
 
 # Main menu and footer.
 # origin: ai
@@ -157,16 +157,16 @@ site-watch-on-youtube = Ver en YouTube ↗
 # In place of a video, in a browser that cannot play it.
 # $url: the address of the video file.
 # origin: ai
-player-unsupported = Tu navegador no admite vídeos incrustados. <a href="{ $url }">Descarga este vídeo de GitComet</a>.
+player-unsupported = Tu navegador no admite videos incrustados. <a href="{ $url }">Descarga este video de GitComet</a>.
 
 # The button that starts a video.
 # origin: ai
-player-watch = Ver vídeo
+player-watch = Ver video
 
 # The same button for screen readers.
 # $name: the name of the video.
 # origin: ai
-player-watch-label = Ver vídeo: { $name }
+player-watch-label = Ver video: { $name }
 
 # A link under a video, to its own page.
 # origin: ai
@@ -174,7 +174,7 @@ player-walkthrough = Ver con la guía escrita
 
 # The title of the written steps under a video.
 # origin: ai
-player-steps = Pasos que muestra el vídeo
+player-steps = Pasos que muestra el video
 
 # The name of a row of pictures for screen readers.
 # $label: what the pictures show.
@@ -362,7 +362,7 @@ footer-newsletter = Boletín
 
 # A link to the video channel.
 # origin: ai
-footer-youtube = Vídeos de YouTube
+footer-youtube = Videos de YouTube
 
 # A link to the discussions on GitHub.
 # origin: ai

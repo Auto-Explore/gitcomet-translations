@@ -100,7 +100,7 @@ linux-question-which-git-gui-clients = ¿Qué clientes gráficos de Git funciona
 
 # Git GUIs on Linux page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
-linux-question-which-git-guis-opened = ¿Qué GUI de Git abrieron Chromium más rápido en vuestra comparativa de Linux?
+linux-question-which-git-guis-opened = ¿Qué GUI de Git abrieron Chromium más rápido en la comparativa de Linux?
     .answer = En la prueba de Linux de abril de 2026, GitComet v0.1.6 y GitFiend v0.45.3 abrieron el repositorio de Chromium en aproximadamente un segundo. SourceGit tardó unos tres segundos y medio. SmartGit, GitKraken, Megit y Gittyup tardaron dieciocho segundos o más, y gitg, ungit y guitar no terminaron.
 
 # Git GUIs on Linux page, Questions section: a question and its answer. Plain text, because search engines read it too.

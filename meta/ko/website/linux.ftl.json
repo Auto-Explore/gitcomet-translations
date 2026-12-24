@@ -2,7 +2,7 @@
   "linux-faq-title": {
     "ai_hash": "943276f42b54",
     "edited_by": [],
-    "guidance_hash": "110d6e7f9dee",
+    "guidance_hash": "365bfd0acc79",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "linux-heading": {
     "ai_hash": "c3f99a02467e",
     "edited_by": [],
-    "guidance_hash": "110d6e7f9dee",
+    "guidance_hash": "365bfd0acc79",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "linux-intro": {
     "ai_hash": "1e277af529c5",
     "edited_by": [],
-    "guidance_hash": "a42f45f0dc19",
+    "guidance_hash": "9a1329bb2a4b",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -39,9 +39,9 @@
     "text_hash": "1e277af529c5"
   },
   "linux-page": {
-    "ai_hash": "701967c9883f",
+    "ai_hash": "a51354f804a9",
     "edited_by": [],
-    "guidance_hash": "227e1edd588c",
+    "guidance_hash": "75f1dfd78168",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -49,12 +49,12 @@
     "source_hash": "b951853dcf4e",
     "stale": false,
     "suggestion": null,
-    "text_hash": "701967c9883f"
+    "text_hash": "a51354f804a9"
   },
   "linux-question-how-do-i-install": {
-    "ai_hash": "710d6757c26b",
+    "ai_hash": "a1458705ddad",
     "edited_by": [],
-    "guidance_hash": "a8e270b1bf4c",
+    "guidance_hash": "69d46672d733",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -62,12 +62,12 @@
     "source_hash": "eda92f71747e",
     "stale": false,
     "suggestion": null,
-    "text_hash": "710d6757c26b"
+    "text_hash": "a1458705ddad"
   },
   "linux-question-which-git-gui-clients": {
-    "ai_hash": "23d9c69730c4",
+    "ai_hash": "063b8e35c3d4",
     "edited_by": [],
-    "guidance_hash": "a8e270b1bf4c",
+    "guidance_hash": "69d46672d733",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -75,12 +75,12 @@
     "source_hash": "ae7cfe0cdb77",
     "stale": false,
     "suggestion": null,
-    "text_hash": "23d9c69730c4"
+    "text_hash": "063b8e35c3d4"
   },
   "linux-question-which-git-guis-opened": {
-    "ai_hash": "99e2d70b826c",
+    "ai_hash": "a8b5b3c84608",
     "edited_by": [],
-    "guidance_hash": "227e1edd588c",
+    "guidance_hash": "75f1dfd78168",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -88,12 +88,12 @@
     "source_hash": "4a6ab7153e78",
     "stale": false,
     "suggestion": null,
-    "text_hash": "99e2d70b826c"
+    "text_hash": "a8b5b3c84608"
   },
   "linux-reading-incomplete-runs": {
     "ai_hash": "8f878f5a927d",
     "edited_by": [],
-    "guidance_hash": "fcdba1763d99",
+    "guidance_hash": "4d021fef89d8",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "linux-reading-kicker": {
     "ai_hash": "adac0dbf7d2e",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -117,9 +117,9 @@
     "text_hash": "adac0dbf7d2e"
   },
   "linux-reading-memory": {
-    "ai_hash": "63b7bc1a9e68",
+    "ai_hash": "b546015ea74b",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -127,12 +127,12 @@
     "source_hash": "ed7da3e58383",
     "stale": false,
     "suggestion": null,
-    "text_hash": "63b7bc1a9e68"
+    "text_hash": "b546015ea74b"
   },
   "linux-reading-pull-requests-issues": {
     "ai_hash": "f32c3e46bcda",
     "edited_by": [],
-    "guidance_hash": "ef78c6418e0a",
+    "guidance_hash": "ed3d4190bebf",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "linux-reading-repository-size": {
     "ai_hash": "d5e03cf4ef9d",
     "edited_by": [],
-    "guidance_hash": "78bb4b515993",
+    "guidance_hash": "c2955fb7b43a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "linux-reading-title": {
     "ai_hash": "2feb6fe82363",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "linux-results-kicker": {
     "ai_hash": "109383e344db",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "linux-results-lead": {
     "ai_hash": "24aa5e0077f1",
     "edited_by": [],
-    "guidance_hash": "7d0ae9b5fd27",
+    "guidance_hash": "8e2085a34873",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -195,9 +195,9 @@
     "text_hash": "24aa5e0077f1"
   },
   "linux-results-note": {
-    "ai_hash": "e478b9d78149",
+    "ai_hash": "882a899293c6",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -205,12 +205,12 @@
     "source_hash": "4dbe284c9f51",
     "stale": false,
     "suggestion": null,
-    "text_hash": "e478b9d78149"
+    "text_hash": "882a899293c6"
   },
   "linux-results-title": {
     "ai_hash": "0d38419e9822",
     "edited_by": [],
-    "guidance_hash": "8dc32feff745",
+    "guidance_hash": "d8427d138395",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "linux-try-title": {
     "ai_hash": "7febadcf83f8",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "linux-try-x86-64-arm64-under": {
     "ai_hash": "71db2c24fe30",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "linux-why-fast-kicker": {
     "ai_hash": "6445cb23ec98",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -262,7 +262,7 @@
   "linux-why-fast-reads-git-directly": {
     "ai_hash": "260a7afe4274",
     "edited_by": [],
-    "guidance_hash": "a8e270b1bf4c",
+    "guidance_hash": "69d46672d733",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -275,7 +275,7 @@
   "linux-why-fast-renders-gpu": {
     "ai_hash": "9371481eb68f",
     "edited_by": [],
-    "guidance_hash": "357e1d3fcb8a",
+    "guidance_hash": "6873f348fa91",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -288,7 +288,7 @@
   "linux-why-fast-streams": {
     "ai_hash": "5adb03143234",
     "edited_by": [],
-    "guidance_hash": "8dc32feff745",
+    "guidance_hash": "d8427d138395",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -299,9 +299,9 @@
     "text_hash": "5adb03143234"
   },
   "linux-why-fast-title": {
-    "ai_hash": "b3b7cda8087c",
+    "ai_hash": "443699841b83",
     "edited_by": [],
-    "guidance_hash": "357e1d3fcb8a",
+    "guidance_hash": "6873f348fa91",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -309,6 +309,6 @@
     "source_hash": "07383932b634",
     "stale": false,
     "suggestion": null,
-    "text_hash": "b3b7cda8087c"
+    "text_hash": "443699841b83"
   }
 }

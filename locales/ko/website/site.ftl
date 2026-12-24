@@ -157,7 +157,7 @@ site-watch-on-youtube = YouTube에서 보기 ↗
 # In place of a video, in a browser that cannot play it.
 # $url: the address of the video file.
 # origin: ai
-player-unsupported = 이 브라우저는 페이지에 포함된 동영상을 지원하지 않습니다. <a href="{ $url }">GitComet 기능 동영상을 다운로드</a>하세요.
+player-unsupported = 이 브라우저는 페이지에 포함된 동영상을 지원하지 않습니다. <a href="{ $url }">GitComet 기능 동영상을 다운로드</a>하십시오.
 
 # The button that starts a video.
 # origin: ai
@@ -249,7 +249,7 @@ newsletter-title = GitComet 소식 받기
 
 # The introduction.
 # origin: ai
-newsletter-lead = GitComet 뉴스레터, 제품 업데이트, 가끔 진행하는 캠페인 소식을 이메일로 받아 보세요.
+newsletter-lead = GitComet 뉴스레터, 제품 업데이트, 가끔 진행하는 캠페인 소식을 이메일로 받아 보십시오.
 
 # The form's name for screen readers.
 # origin: ai
@@ -281,7 +281,7 @@ newsletter-by-subscribing-agree-receive = 구독하면 AutoExplore Oy가 보내�
 
 # In place of the form's answer when the browser runs no scripts.
 # origin: ai
-newsletter-enable-javascript-subscribe-using = 이 양식으로 구독하려면 JavaScript를 사용하도록 설정하세요.
+newsletter-enable-javascript-subscribe-using = 이 양식으로 구독하려면 JavaScript를 사용하도록 설정하십시오.
 
 # The prompt's name for screen readers.
 # origin: ai
@@ -289,7 +289,7 @@ cookies-label = 쿠키 기본 설정
 
 # The question.
 # origin: ai
-cookies-question = 분석 쿠키를 허용할까요?
+cookies-question = 분석 쿠키를 허용하시겠습니까?
 
 # A link after the question, to the part of the privacy policy about cookies.
 # origin: ai

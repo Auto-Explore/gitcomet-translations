@@ -1,8 +1,8 @@
 {
   "home-demo-browser-does-not-support": {
-    "ai_hash": "e433c6a5ecb0",
+    "ai_hash": "1ac46c3c181c",
     "edited_by": [],
-    "guidance_hash": "dd8f8c5f1049",
+    "guidance_hash": "a23537d16d64",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -10,12 +10,12 @@
     "source_hash": "096928fccc60",
     "stale": false,
     "suggestion": null,
-    "text_hash": "e433c6a5ecb0"
+    "text_hash": "1ac46c3c181c"
   },
   "home-demo-expanded-gitcomet-demo-video-label": {
-    "ai_hash": "f07563194151",
+    "ai_hash": "2af562c65dae",
     "edited_by": [],
-    "guidance_hash": "dd8f8c5f1049",
+    "guidance_hash": "a23537d16d64",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -23,12 +23,12 @@
     "source_hash": "fa14d4e6966c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "f07563194151"
+    "text_hash": "2af562c65dae"
   },
   "home-demo-gitcomet-desktop-demo-label": {
     "ai_hash": "474512c501ca",
     "edited_by": [],
-    "guidance_hash": "dd8f8c5f1049",
+    "guidance_hash": "a23537d16d64",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "home-demo-play-44-second-demo": {
     "ai_hash": "2fc696a686ac",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "home-demo-walkthrough": {
     "ai_hash": "a25a4fe5c334",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "home-editions-0-forever": {
     "ai_hash": "afc4209adb25",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "home-editions-2-way-3-way": {
     "ai_hash": "e09149ef7c03",
     "edited_by": [],
-    "guidance_hash": "4aed79ab4a99",
+    "guidance_hash": "48f8cc85ac91",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "home-editions-available-now": {
     "ai_hash": "1d0471fb0e1c",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "home-editions-coding-agents-history-ai": {
     "ai_hash": "638b81f2ff5a",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "home-editions-continue-open-source": {
     "ai_hash": "488b591dcb33",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "home-editions-everything-open-source": {
     "ai_hash": "b2e06792a590",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "home-editions-explore-gitcomet-pro": {
     "ai_hash": "04053e279814",
     "edited_by": [],
-    "guidance_hash": "fefc627ae565",
+    "guidance_hash": "3278f5e308fe",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "home-editions-free-personal-commercial-use": {
     "ai_hash": "be5f99dd31ae",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "home-editions-full-local-first-desktop": {
     "ai_hash": "b89cfa4d666f",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "home-editions-git-lfs-git-annex": {
     "ai_hash": "061eb8a55628",
     "edited_by": [],
-    "guidance_hash": "a44407a8806b",
+    "guidance_hash": "c88388748889",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "home-editions-git-remotes-pull-push": {
     "ai_hash": "3934cdb99d4d",
     "edited_by": [],
-    "guidance_hash": "b93bdacd9871",
+    "guidance_hash": "c2401b18aabb",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "home-editions-gitcomet-pro-out-now": {
     "ai_hash": "7fe17661128f",
     "edited_by": [],
-    "guidance_hash": "fefc627ae565",
+    "guidance_hash": "3278f5e308fe",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "home-editions-inline-side-by-side": {
     "ai_hash": "75c00d6c2c78",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "home-editions-install": {
     "ai_hash": "8e8a1dd48676",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "home-editions-kicker": {
     "ai_hash": "a30e2e3c47cb",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -262,7 +262,7 @@
   "home-editions-lead": {
     "ai_hash": "085c65bb3010",
     "edited_by": [],
-    "guidance_hash": "75589aa835df",
+    "guidance_hash": "5bdfc179f6c7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -275,7 +275,7 @@
   "home-editions-month": {
     "ai_hash": "d35751e0b259",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -288,7 +288,7 @@
   "home-editions-multi-repository-workspaces-windows": {
     "ai_hash": "82f989371c2a",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -301,7 +301,7 @@
   "home-editions-open-source": {
     "ai_hash": "624a20cc9488",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -314,7 +314,7 @@
   "home-editions-optional-ai-own-provider": {
     "ai_hash": "383fb5c46e88",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -327,7 +327,7 @@
   "home-editions-personal-licence-costs-billed": {
     "ai_hash": "e1ff6567f4a6",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -340,7 +340,7 @@
   "home-editions-projects-per-project-git": {
     "ai_hash": "66f3fbc82a09",
     "edited_by": [],
-    "guidance_hash": "a44407a8806b",
+    "guidance_hash": "c88388748889",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -353,7 +353,7 @@
   "home-editions-pull-request-review-approval": {
     "ai_hash": "b99155033f1e",
     "edited_by": [],
-    "guidance_hash": "eaa83e78357b",
+    "guidance_hash": "0cabe4aa1463",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -366,7 +366,7 @@
   "home-editions-sponsor": {
     "ai_hash": "6233586fec82",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -379,7 +379,7 @@
   "home-editions-title": {
     "ai_hash": "0e245d49057b",
     "edited_by": [],
-    "guidance_hash": "fefc627ae565",
+    "guidance_hash": "3278f5e308fe",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -392,7 +392,7 @@
   "home-editions-worktrees-branching-git-flow": {
     "ai_hash": "6e5243d2df4f",
     "edited_by": [],
-    "guidance_hash": "a44407a8806b",
+    "guidance_hash": "c88388748889",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -405,7 +405,7 @@
   "home-hero-explore-features": {
     "ai_hash": "a093cdc824a6",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -418,7 +418,7 @@
   "home-hero-heading": {
     "ai_hash": "42f3b16a50b9",
     "edited_by": [],
-    "guidance_hash": "a44407a8806b",
+    "guidance_hash": "c88388748889",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -431,7 +431,7 @@
   "home-hero-intro": {
     "ai_hash": "45dea793e487",
     "edited_by": [],
-    "guidance_hash": "3168cbbfdcba",
+    "guidance_hash": "43a716c823bc",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -444,7 +444,7 @@
   "home-hero-see-pull-request-review": {
     "ai_hash": "7fbb71cfc0e6",
     "edited_by": [],
-    "guidance_hash": "902095e093ba",
+    "guidance_hash": "6f9cfdc63796",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -457,7 +457,7 @@
   "home-page": {
     "ai_hash": "959f76d5717e",
     "edited_by": [],
-    "guidance_hash": "55811983a1db",
+    "guidance_hash": "04cb303ab537",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -470,7 +470,7 @@
   "home-pro-demo-explore-all-pro-features": {
     "ai_hash": "95cb9de8cc0b",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -483,7 +483,7 @@
   "home-pro-demo-kicker": {
     "ai_hash": "d6ad1f536b16",
     "edited_by": [],
-    "guidance_hash": "fefc627ae565",
+    "guidance_hash": "3278f5e308fe",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -496,7 +496,7 @@
   "home-pro-demo-lead": {
     "ai_hash": "dc1909615e9c",
     "edited_by": [],
-    "guidance_hash": "d0bc2f9f3da8",
+    "guidance_hash": "c03dea62bd14",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -509,7 +509,7 @@
   "home-pro-demo-lead-2": {
     "ai_hash": "39f1253b2200",
     "edited_by": [],
-    "guidance_hash": "97dd4853b129",
+    "guidance_hash": "6e65ff0c2f29",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -522,7 +522,7 @@
   "home-pro-demo-note": {
     "ai_hash": "175b96841fb8",
     "edited_by": [],
-    "guidance_hash": "fefc627ae565",
+    "guidance_hash": "3278f5e308fe",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -535,7 +535,7 @@
   "home-pro-demo-title": {
     "ai_hash": "d403863c4156",
     "edited_by": [],
-    "guidance_hash": "a49a8757c531",
+    "guidance_hash": "b193ffab562f",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -548,7 +548,7 @@
   "home-rebase-kicker": {
     "ai_hash": "d2d62ea872ba",
     "edited_by": [],
-    "guidance_hash": "e56644cd1adb",
+    "guidance_hash": "e549624596a7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -561,7 +561,7 @@
   "home-rebase-lead": {
     "ai_hash": "23724f9b0849",
     "edited_by": [],
-    "guidance_hash": "d0b4fb68e246",
+    "guidance_hash": "d1e08c139c4b",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -574,7 +574,7 @@
   "home-rebase-see-how-rebase-works": {
     "ai_hash": "d38a2761c34b",
     "edited_by": [],
-    "guidance_hash": "e56644cd1adb",
+    "guidance_hash": "e549624596a7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -587,7 +587,7 @@
   "home-rebase-title": {
     "ai_hash": "d9bf16125500",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -600,7 +600,7 @@
   "home-resources-chromium": {
     "ai_hash": "44190e9b50bc",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -613,7 +613,7 @@
   "home-resources-compare-base-local-remote": {
     "ai_hash": "e5e23cfeba6e",
     "edited_by": [],
-    "guidance_hash": "3bcc0622c8e9",
+    "guidance_hash": "d0b9c2ec920f",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -626,7 +626,7 @@
   "home-resources-median-time-load-history": {
     "ai_hash": "dce182db764d",
     "edited_by": [],
-    "guidance_hash": "dd8f8c5f1049",
+    "guidance_hash": "a23537d16d64",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -639,7 +639,7 @@
   "home-resources-resolve-conflicts-side-by": {
     "ai_hash": "695f8784b37b",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -650,9 +650,9 @@
     "text_hash": "695f8784b37b"
   },
   "home-resources-review-code-changed": {
-    "ai_hash": "183e25da43cd",
+    "ai_hash": "8328a60d5279",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -660,12 +660,12 @@
     "source_hash": "6cf7d10caf0a",
     "stale": false,
     "suggestion": null,
-    "text_hash": "183e25da43cd"
+    "text_hash": "8328a60d5279"
   },
   "home-resources-see-changes-code-structure": {
     "ai_hash": "f4ee4c216be5",
     "edited_by": [],
-    "guidance_hash": "a3f3b214bddc",
+    "guidance_hash": "00501f3da1c2",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -678,7 +678,7 @@
   "home-resources-title": {
     "ai_hash": "e25fceb12915",
     "edited_by": [],
-    "guidance_hash": "dd8f8c5f1049",
+    "guidance_hash": "a23537d16d64",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -691,7 +691,7 @@
   "home-staging-kicker": {
     "ai_hash": "af127f654975",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -704,7 +704,7 @@
   "home-staging-lead": {
     "ai_hash": "de176b2259f4",
     "edited_by": [],
-    "guidance_hash": "a3f3b214bddc",
+    "guidance_hash": "00501f3da1c2",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -717,7 +717,7 @@
   "home-staging-see-how-staging-works": {
     "ai_hash": "f187b2d70dba",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -730,7 +730,7 @@
   "home-staging-title": {
     "ai_hash": "8b7fbc4e46b9",
     "edited_by": [],
-    "guidance_hash": "22bc2e6ed2b1",
+    "guidance_hash": "c5f36249b6da",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -743,7 +743,7 @@
   "home-status-community-goal-label": {
     "ai_hash": "35039a424d4e",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -756,7 +756,7 @@
   "home-status-follow-gitcomet-product-hunt-label": {
     "ai_hash": "e4f08d69b32b",
     "edited_by": [],
-    "guidance_hash": "dd8f8c5f1049",
+    "guidance_hash": "a23537d16d64",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -769,7 +769,7 @@
   "home-status-github-stars": {
     "ai_hash": "43cffd799156",
     "edited_by": [],
-    "guidance_hash": "17ef95b1c0d2",
+    "guidance_hash": "d903cf89514c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -782,7 +782,7 @@
   "home-status-github-stars-progress-label": {
     "ai_hash": "dd15cff9a95e",
     "edited_by": [],
-    "guidance_hash": "17ef95b1c0d2",
+    "guidance_hash": "d903cf89514c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -795,7 +795,7 @@
   "home-status-lead": {
     "ai_hash": "c5e2d614aba8",
     "edited_by": [],
-    "guidance_hash": "17ef95b1c0d2",
+    "guidance_hash": "d903cf89514c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -808,7 +808,7 @@
   "home-status-star-github": {
     "ai_hash": "056496240fed",
     "edited_by": [],
-    "guidance_hash": "17ef95b1c0d2",
+    "guidance_hash": "d903cf89514c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -821,7 +821,7 @@
   "home-status-stars": {
     "ai_hash": "8d6466f9e1b8",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -834,7 +834,7 @@
   "home-structural-diffs-kicker": {
     "ai_hash": "5f2e86fe12cf",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -845,9 +845,9 @@
     "text_hash": "5f2e86fe12cf"
   },
   "home-structural-diffs-lead": {
-    "ai_hash": "958c2c21e985",
+    "ai_hash": "66c9e24682c3",
     "edited_by": [],
-    "guidance_hash": "dd8f8c5f1049",
+    "guidance_hash": "a23537d16d64",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -855,12 +855,12 @@
     "source_hash": "66299eb36753",
     "stale": false,
     "suggestion": null,
-    "text_hash": "958c2c21e985"
+    "text_hash": "66c9e24682c3"
   },
   "home-structural-diffs-title": {
     "ai_hash": "8c82d268725c",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -873,7 +873,7 @@
   "home-try-free-personal-commercial-use": {
     "ai_hash": "23bc3dd4fed6",
     "edited_by": [],
-    "guidance_hash": "d17890569724",
+    "guidance_hash": "db7401157fb6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -886,7 +886,7 @@
   "home-try-title": {
     "ai_hash": "d2d9ec93344e",
     "edited_by": [],
-    "guidance_hash": "b08e668e3c01",
+    "guidance_hash": "c38b06d5e9dc",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

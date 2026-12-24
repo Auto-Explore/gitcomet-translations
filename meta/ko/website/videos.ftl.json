@@ -2,7 +2,7 @@
   "videos-everyday-git-free-open": {
     "ai_hash": "a685d4c94897",
     "edited_by": [],
-    "guidance_hash": "110d6e7f9dee",
+    "guidance_hash": "365bfd0acc79",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -13,9 +13,9 @@
     "text_hash": "a685d4c94897"
   },
   "videos-heading": {
-    "ai_hash": "0983c1d74ecf",
+    "ai_hash": "5890b3bc9af8",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -23,12 +23,12 @@
     "source_hash": "1f30a2298633",
     "stale": false,
     "suggestion": null,
-    "text_hash": "0983c1d74ecf"
+    "text_hash": "5890b3bc9af8"
   },
   "videos-intro": {
     "ai_hash": "53c09767e7f7",
     "edited_by": [],
-    "guidance_hash": "babe08bb1a70",
+    "guidance_hash": "112903c07d71",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "videos-kicker": {
     "ai_hash": "6b314510255f",
     "edited_by": [],
-    "guidance_hash": "357e1d3fcb8a",
+    "guidance_hash": "6873f348fa91",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -52,9 +52,9 @@
     "text_hash": "6b314510255f"
   },
   "videos-page": {
-    "ai_hash": "f2dd6c916310",
+    "ai_hash": "6be04b42c6fe",
     "edited_by": [],
-    "guidance_hash": "277773dfc476",
+    "guidance_hash": "6590390503bd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -62,12 +62,12 @@
     "source_hash": "90f1d8e86d8c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "f2dd6c916310"
+    "text_hash": "6be04b42c6fe"
   },
   "videos-pro-gitcomet-pro-playlist-youtube": {
     "ai_hash": "606480c447df",
     "edited_by": [],
-    "guidance_hash": "80bf6bdbb348",
+    "guidance_hash": "8f47a24d87b2",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "videos-pro-pull-request-review-forges": {
     "ai_hash": "00d8b2903928",
     "edited_by": [],
-    "guidance_hash": "171d6c3dcdc8",
+    "guidance_hash": "63b37b1a4388",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "videos-start-44-second-tour": {
     "ai_hash": "04477897dabe",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "videos-watch-browse-all-videos": {
     "ai_hash": "8230ba3fb088",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -117,9 +117,9 @@
     "text_hash": "8230ba3fb088"
   },
   "videos-watch-browser-does-not-support": {
-    "ai_hash": "f13c13983b62",
+    "ai_hash": "0576607bbc85",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -127,12 +127,12 @@
     "source_hash": "cbe846ec17db",
     "stale": false,
     "suggestion": null,
-    "text_hash": "f13c13983b62"
+    "text_hash": "0576607bbc85"
   },
   "videos-watch-download-mp4": {
     "ai_hash": "346f05dcc58c",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "videos-watch-follow-along": {
     "ai_hash": "3a1fc02ef3f2",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "videos-watch-note": {
     "ai_hash": "4ddbf2159813",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "videos-watch-page": {
     "ai_hash": "9f20962f1325",
     "edited_by": [],
-    "guidance_hash": "357e1d3fcb8a",
+    "guidance_hash": "6873f348fa91",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "videos-watch-playlist-youtube": {
     "ai_hash": "7ae327f10f52",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "videos-watch-pro-playlist": {
     "ai_hash": "f2fce67e5937",
     "edited_by": [],
-    "guidance_hash": "80bf6bdbb348",
+    "guidance_hash": "8f47a24d87b2",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "videos-watch-related": {
     "ai_hash": "df8ef18802c5",
     "edited_by": [],
-    "guidance_hash": "00e871350b4f",
+    "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
