@@ -11,3 +11,4 @@ These notes apply to every surface. A change here needs approval from a Spanish 
 - **Buttons.** An infinitive: Guardar, Enviar cambios.
 - **Length.** Spanish runs about 25% longer than English. Prefer a shorter wording over an abbreviation.
 - **Names in the apps.** GitComet's menus, buttons and settings are in English until the apps are translated. Pages keep these names in English, in the same bold type.
+- **Worktrees.** *Árbol de trabajo* is the working tree. The linked worktrees of `git worktree` stay *worktree*, in roman type.

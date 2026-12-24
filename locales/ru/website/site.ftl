@@ -7,7 +7,7 @@ site-page = GitComet | Быстрый клиент Git с открытым ко�
 # origin: ai
 site-social-image =
     .free = История коммитов в GitComet 0.3.0 рядом с английской надписью «Every change. In clear view.»
-    .pro = Проверка пул-реквеста в GitComet Pro рядом с английской надписью «Review every pull request from your desktop» и золотым значком PRO.
+    .pro = Ревью пул-реквеста в GitComet Pro рядом с английской надписью «Review every pull request from your desktop» и золотым значком PRO.
 
 # For search engines: what GitComet needs.
 # origin: ai
