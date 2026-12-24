@@ -5,7 +5,7 @@ home-page = GitComet | Linux、macOS、Windows向けのオープンソースGit 
 
 # Home page: the page heading.
 # origin: ai
-home-hero-heading = <span>大規模なリポジトリ</span>のためのオープンソースGit GUI
+home-hero-heading = <span>大規模リポジトリ</span>向けオープンソースGit GUI
 
 # Home page: the introduction under the heading.
 # origin: ai

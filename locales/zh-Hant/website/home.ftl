@@ -5,7 +5,7 @@ home-page = GitComet | 適用於 Linux、macOS 和 Windows 的開源 Git GUI
 
 # Home page: the page heading.
 # origin: ai
-home-hero-heading = 為<span>大型版本庫</span>打造的開源 Git GUI
+home-hero-heading = <span>大型版本庫</span>的開源 Git GUI
 
 # Home page: the introduction under the heading.
 # origin: ai
