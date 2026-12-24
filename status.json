@@ -4,11 +4,31 @@
       "ai": 0,
       "edited": 0,
       "low_score": 0,
-      "messages": 704,
-      "missing": 704,
+      "messages": 963,
+      "missing": 963,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 60,
+          "missing": 60,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs-ui": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 199,
+          "missing": 199,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
         "website": {
           "ai": 0,
           "edited": 0,
@@ -26,11 +46,31 @@
       "ai": 0,
       "edited": 0,
       "low_score": 0,
-      "messages": 704,
-      "missing": 704,
+      "messages": 963,
+      "missing": 963,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 60,
+          "missing": 60,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs-ui": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 199,
+          "missing": 199,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
         "website": {
           "ai": 0,
           "edited": 0,
@@ -48,11 +88,31 @@
       "ai": 0,
       "edited": 0,
       "low_score": 0,
-      "messages": 704,
-      "missing": 704,
+      "messages": 963,
+      "missing": 963,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 60,
+          "missing": 60,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs-ui": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 199,
+          "missing": 199,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
         "website": {
           "ai": 0,
           "edited": 0,
@@ -70,11 +130,31 @@
       "ai": 0,
       "edited": 0,
       "low_score": 0,
-      "messages": 704,
-      "missing": 704,
+      "messages": 963,
+      "missing": 963,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 60,
+          "missing": 60,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs-ui": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 199,
+          "missing": 199,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
         "website": {
           "ai": 0,
           "edited": 0,
@@ -92,11 +172,31 @@
       "ai": 0,
       "edited": 0,
       "low_score": 0,
-      "messages": 704,
-      "missing": 704,
+      "messages": 963,
+      "missing": 963,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 60,
+          "missing": 60,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs-ui": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 199,
+          "missing": 199,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
         "website": {
           "ai": 0,
           "edited": 0,
@@ -114,11 +214,31 @@
       "ai": 0,
       "edited": 0,
       "low_score": 0,
-      "messages": 704,
-      "missing": 704,
+      "messages": 963,
+      "missing": 963,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 60,
+          "missing": 60,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs-ui": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 199,
+          "missing": 199,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
         "website": {
           "ai": 0,
           "edited": 0,
@@ -136,11 +256,31 @@
       "ai": 0,
       "edited": 0,
       "low_score": 0,
-      "messages": 704,
-      "missing": 704,
+      "messages": 963,
+      "missing": 963,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 60,
+          "missing": 60,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs-ui": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 199,
+          "missing": 199,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
         "website": {
           "ai": 0,
           "edited": 0,
@@ -158,11 +298,31 @@
       "ai": 0,
       "edited": 0,
       "low_score": 0,
-      "messages": 704,
-      "missing": 704,
+      "messages": 963,
+      "missing": 963,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
+        "docs": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 60,
+          "missing": 60,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
+        "docs-ui": {
+          "ai": 0,
+          "edited": 0,
+          "low_score": 0,
+          "messages": 199,
+          "missing": 199,
+          "reviewed": 0,
+          "stale": 0,
+          "tier": "ai"
+        },
         "website": {
           "ai": 0,
           "edited": 0,
