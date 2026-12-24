@@ -1,6 +1,6 @@
 # A screenshot.
 # origin: ai
-shot-merge-3way = محرر الدمج الثلاثي في GitComet يعرض أعمدة الأصل والمحلي والبعيد مع أجزاء حُلّت تلقائيًا
+shot-merge-3way = محرر merge الثلاثي في GitComet يعرض أعمدة الأصل والمحلي والبعيد مع أجزاء حُلّت تلقائيًا
 
 # A screenshot.
 # origin: ai
@@ -20,7 +20,7 @@ shot-command-palette = لوحة الأوامر في GitComet مفتوحة عبر
 
 # A screenshot.
 # origin: ai
-shot-history-graph = سجل commits في GitComet مع رسم الفروع البياني وتصفية مفعّلة حسب المؤلف
+shot-history-graph = سجل commits في GitComet مع الرسم البياني للـ branches وتصفية مفعّلة حسب المؤلف
 
 # A screenshot.
 # origin: ai
@@ -40,11 +40,11 @@ shot-commit-actions = GitComet مع تحديد commit من feature/smart-search 
 
 # A screenshot.
 # origin: ai
-shot-branch-actions = GitComet مع إبراز Compare with main للفرع feature/smart-search، إلى جانب إجراءات merge وsquash وrebase في قائمة النقر الأيمن
+shot-branch-actions = GitComet مع إبراز Compare with main للـ branch المسمّى feature/smart-search، إلى جانب إجراءات merge وsquash وrebase في قائمة النقر الأيمن
 
 # A screenshot.
 # origin: ai
-shot-history-overview = GitComet 0.3.0 يعرض المستودع التجريبي Orbit مع الفروع ومسارات الدمج وtags وworktree مرتبط
+shot-history-overview = GitComet 0.3.0 يعرض المستودع التجريبي Orbit مع branches ومسارات merge وtags وworktree مرتبط
 
 # A screenshot.
 # origin: ai
@@ -56,7 +56,7 @@ shot-markdown-mermaid = GitComet يعرض ملف README بصيغة Markdown يح
 
 # A screenshot.
 # origin: ai
-shot-theme-dark = GitComet بالمظهر المدمج GitComet Dark، مع الشريط الجانبي للفروع والرسم البياني والسجل
+shot-theme-dark = GitComet بالمظهر المدمج GitComet Dark، مع الشريط الجانبي للـ branches والرسم البياني والسجل
 
 # A screenshot.
 # origin: ai

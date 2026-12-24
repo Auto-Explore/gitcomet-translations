@@ -1,7 +1,7 @@
 # The browser title and the description for search engines of a page that has none of its own.
 # origin: ai
 site-page = GitComet | واجهة Git رسومية سريعة ومفتوحة المصدر لأنظمة Linux وmacOS وWindows
-    .description = GitComet واجهة رسومية سريعة ومفتوحة المصدر لنظام Git، مكتوبة بلغة Rust، مع أدوات قوية لعرض الفروق والدمج على Linux وmacOS وWindows.
+    .description = GitComet واجهة رسومية سريعة ومفتوحة المصدر لنظام Git، مكتوبة بلغة Rust، مع أدوات قوية لعرض الفروق وتنفيذ merge على Linux وmacOS وWindows.
 
 # The description of the picture shown when a page is shared, and of the one for GitComet Pro. The words in the picture are English.
 # origin: ai

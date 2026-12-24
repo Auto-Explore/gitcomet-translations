@@ -208,7 +208,7 @@
     "text_hash": "9347e38941e9"
   },
   "pro-forge-github": {
-    "ai_hash": "f6a4226daf48",
+    "ai_hash": "e250eef7daaf",
     "edited_by": [],
     "guidance_hash": "9cec22d5345d",
     "origin": "ai",
@@ -218,10 +218,10 @@
     "source_hash": "54e432242eae",
     "stale": false,
     "suggestion": null,
-    "text_hash": "f6a4226daf48"
+    "text_hash": "e250eef7daaf"
   },
   "pro-forge-gitlab": {
-    "ai_hash": "88f5c6d58896",
+    "ai_hash": "1739bf2fdeb3",
     "edited_by": [],
     "guidance_hash": "dbca3c237092",
     "origin": "ai",
@@ -231,7 +231,7 @@
     "source_hash": "7bbe816319a9",
     "stale": false,
     "suggestion": null,
-    "text_hash": "88f5c6d58896"
+    "text_hash": "1739bf2fdeb3"
   },
   "pro-forges-cloud": {
     "ai_hash": "5a2b16836188",
@@ -273,7 +273,7 @@
     "text_hash": "b850b557e3a6"
   },
   "pro-forges-lead": {
-    "ai_hash": "8e76a2436e3f",
+    "ai_hash": "b79445eea192",
     "edited_by": [],
     "guidance_hash": "a3da2b106534",
     "origin": "ai",
@@ -283,7 +283,7 @@
     "source_hash": "45f6fc3f31ae",
     "stale": false,
     "suggestion": null,
-    "text_hash": "8e76a2436e3f"
+    "text_hash": "b79445eea192"
   },
   "pro-forges-note": {
     "ai_hash": "2b497c0f9b20",
@@ -364,7 +364,7 @@
     "text_hash": "d114c72cda81"
   },
   "pro-intro": {
-    "ai_hash": "704518729114",
+    "ai_hash": "532992d83d4f",
     "edited_by": [],
     "guidance_hash": "d88e81d03857",
     "origin": "ai",
@@ -374,7 +374,7 @@
     "source_hash": "6b5a2a248d78",
     "stale": false,
     "suggestion": null,
-    "text_hash": "704518729114"
+    "text_hash": "532992d83d4f"
   },
   "pro-local-models": {
     "ai_hash": "11ee3a8e292c",
@@ -416,7 +416,7 @@
     "text_hash": "68e745441362"
   },
   "pro-page": {
-    "ai_hash": "77c35f273b52",
+    "ai_hash": "7e37172824d5",
     "edited_by": [],
     "guidance_hash": "339adb7add58",
     "origin": "ai",
@@ -426,7 +426,7 @@
     "source_hash": "65c1830b6993",
     "stale": false,
     "suggestion": null,
-    "text_hash": "77c35f273b52"
+    "text_hash": "7e37172824d5"
   },
   "pro-plan-organisation": {
     "ai_hash": "641270c3210f",
@@ -598,7 +598,7 @@
     "text_hash": "c9dfe06648a6"
   },
   "pro-privacy-straight-forge": {
-    "ai_hash": "29f17199682b",
+    "ai_hash": "00f2e251511b",
     "edited_by": [],
     "guidance_hash": "08786e120c30",
     "origin": "ai",
@@ -608,7 +608,7 @@
     "source_hash": "47a7fe10f450",
     "stale": false,
     "suggestion": null,
-    "text_hash": "29f17199682b"
+    "text_hash": "00f2e251511b"
   },
   "pro-privacy-title": {
     "ai_hash": "44c1c86734eb",
@@ -637,7 +637,7 @@
     "text_hash": "ffdb8689ef79"
   },
   "pro-product": {
-    "ai_hash": "7eb8979e72e3",
+    "ai_hash": "af77fb7ff99a",
     "edited_by": [],
     "guidance_hash": "cad4b84d8edf",
     "origin": "ai",
@@ -647,7 +647,7 @@
     "source_hash": "ae7d5bef6e3b",
     "stale": false,
     "suggestion": null,
-    "text_hash": "7eb8979e72e3"
+    "text_hash": "af77fb7ff99a"
   },
   "pro-question-ai-required": {
     "ai_hash": "225e90363ce3",
@@ -676,7 +676,7 @@
     "text_hash": "5c1917d7da91"
   },
   "pro-question-do-see-my-code": {
-    "ai_hash": "21611ca6ea5c",
+    "ai_hash": "802229071ddf",
     "edited_by": [],
     "guidance_hash": "b28891142e02",
     "origin": "ai",
@@ -686,7 +686,7 @@
     "source_hash": "21445fb179eb",
     "stale": false,
     "suggestion": null,
-    "text_hash": "21611ca6ea5c"
+    "text_hash": "802229071ddf"
   },
   "pro-question-does-gitcomet-pro-replace": {
     "ai_hash": "90d143aa5881",
@@ -715,7 +715,7 @@
     "text_hash": "b9d3d174f244"
   },
   "pro-review-checks-merge-method-auto": {
-    "ai_hash": "c6874b123889",
+    "ai_hash": "1707f3b9ea5c",
     "edited_by": [],
     "guidance_hash": "cca5fffb77cd",
     "origin": "ai",
@@ -725,7 +725,7 @@
     "source_hash": "759732d2d19f",
     "stale": false,
     "suggestion": null,
-    "text_hash": "c6874b123889"
+    "text_hash": "1707f3b9ea5c"
   },
   "pro-review-comment": {
     "ai_hash": "c17f4262e17f",
@@ -767,7 +767,7 @@
     "text_hash": "a881a87897ba"
   },
   "pro-review-finish-review-comment-approve": {
-    "ai_hash": "60ca01adaceb",
+    "ai_hash": "e4d96e56a10f",
     "edited_by": [],
     "guidance_hash": "7d5059abebb5",
     "origin": "ai",
@@ -777,7 +777,7 @@
     "source_hash": "13f027d2cae1",
     "stale": false,
     "suggestion": null,
-    "text_hash": "60ca01adaceb"
+    "text_hash": "e4d96e56a10f"
   },
   "pro-review-forges-agents": {
     "ai_hash": "2067b7da81e0",
@@ -819,7 +819,7 @@
     "text_hash": "f6b0d46c2ffb"
   },
   "pro-review-lead": {
-    "ai_hash": "9adfdf89943a",
+    "ai_hash": "aa733774e24b",
     "edited_by": [],
     "guidance_hash": "d418fc03e91c",
     "origin": "ai",
@@ -829,10 +829,10 @@
     "source_hash": "54ec0c96c6af",
     "stale": false,
     "suggestion": null,
-    "text_hash": "9adfdf89943a"
+    "text_hash": "aa733774e24b"
   },
   "pro-review-merge": {
-    "ai_hash": "c7ccf5e49581",
+    "ai_hash": "8851aaa7d08c",
     "edited_by": [],
     "guidance_hash": "9cdaa4cf40d4",
     "origin": "ai",
@@ -842,7 +842,7 @@
     "source_hash": "8851aaa7d08c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "c7ccf5e49581"
+    "text_hash": "8851aaa7d08c"
   },
   "pro-review-pick-up": {
     "ai_hash": "60fb16c5bc8b",
@@ -897,7 +897,7 @@
     "text_hash": "03240ee406a8"
   },
   "pro-review-title": {
-    "ai_hash": "79ca484f20d4",
+    "ai_hash": "4696c6e87365",
     "edited_by": [],
     "guidance_hash": "9cdaa4cf40d4",
     "origin": "ai",
@@ -907,7 +907,7 @@
     "source_hash": "932739309049",
     "stale": false,
     "suggestion": null,
-    "text_hash": "79ca484f20d4"
+    "text_hash": "4696c6e87365"
   },
   "pro-see-how-review-works": {
     "ai_hash": "772c28ecd9d3",

@@ -13,7 +13,7 @@
     "text_hash": "91ae356c800e"
   },
   "shot-branch-actions": {
-    "ai_hash": "f0ba357c9f48",
+    "ai_hash": "72f7072b0865",
     "edited_by": [],
     "guidance_hash": "75fd6811977d",
     "origin": "ai",
@@ -23,7 +23,7 @@
     "source_hash": "4a9f3400774c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "f0ba357c9f48"
+    "text_hash": "72f7072b0865"
   },
   "shot-command-palette": {
     "ai_hash": "0149ba1d0464",
@@ -65,7 +65,7 @@
     "text_hash": "3f4452faf963"
   },
   "shot-history-graph": {
-    "ai_hash": "ba71ff30b500",
+    "ai_hash": "49b086ccac04",
     "edited_by": [],
     "guidance_hash": "0d100ed64283",
     "origin": "ai",
@@ -75,10 +75,10 @@
     "source_hash": "11b400c01bd7",
     "stale": false,
     "suggestion": null,
-    "text_hash": "ba71ff30b500"
+    "text_hash": "49b086ccac04"
   },
   "shot-history-overview": {
-    "ai_hash": "acceb253103d",
+    "ai_hash": "ab7cc2038195",
     "edited_by": [],
     "guidance_hash": "d32f9d8660a5",
     "origin": "ai",
@@ -88,7 +88,7 @@
     "source_hash": "a5cdb2325733",
     "stale": false,
     "suggestion": null,
-    "text_hash": "acceb253103d"
+    "text_hash": "ab7cc2038195"
   },
   "shot-line-staging": {
     "ai_hash": "a2c8ec5ae395",
@@ -130,7 +130,7 @@
     "text_hash": "65d89c23c00c"
   },
   "shot-merge-3way": {
-    "ai_hash": "00380f840206",
+    "ai_hash": "03338a93f97c",
     "edited_by": [],
     "guidance_hash": "3e5b31418cc7",
     "origin": "ai",
@@ -140,7 +140,7 @@
     "source_hash": "fb4f7bca5730",
     "stale": false,
     "suggestion": null,
-    "text_hash": "00380f840206"
+    "text_hash": "03338a93f97c"
   },
   "shot-rebase-interactive": {
     "ai_hash": "f1a289e908a5",
@@ -169,7 +169,7 @@
     "text_hash": "d64aa2767d08"
   },
   "shot-theme-dark": {
-    "ai_hash": "06defe0b50a4",
+    "ai_hash": "173065033583",
     "edited_by": [],
     "guidance_hash": "a2b039e8b056",
     "origin": "ai",
@@ -179,7 +179,7 @@
     "source_hash": "8927289b813c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "06defe0b50a4"
+    "text_hash": "173065033583"
   },
   "shot-theme-light": {
     "ai_hash": "f1640cc5ac54",

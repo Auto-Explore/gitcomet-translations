@@ -1,9 +1,9 @@
 # GitComet Pro page: the browser title, the description for search engines, the title when the page is shared, the description when it is shared and the page's name in the breadcrumb.
 # origin: ai
 pro-page = GitComet Pro، مراجعة طلبات السحب من سطح المكتب | GitComet
-    .description = مراجعة طلبات السحب ودمجها في عميل Git لسطح المكتب يدعم GitHub وGitLab وAzure DevOps وBitbucket وGitea وForgejo. مقارنة تراخيص Pro وأسعارها.
+    .description = مراجعة طلبات السحب وتنفيذ merge لها في عميل Git لسطح المكتب يدعم GitHub وGitLab وAzure DevOps وBitbucket وGitea وForgejo. مقارنة تراخيص Pro وأسعارها.
     .og-title = GitComet Pro
-    .og-description = مراجعة طلبات السحب والموافقة عليها ودمجها مباشرة من سطح المكتب على ست منصات، سحابية أو مستضافة ذاتيًا. الذكاء الاصطناعي اختياري.
+    .og-description = مراجعة طلبات السحب والموافقة عليها وتنفيذ merge لها مباشرة من سطح المكتب على ست منصات، سحابية أو مستضافة ذاتيًا. الذكاء الاصطناعي اختياري.
     .breadcrumb = GitComet Pro
 
 # GitComet Pro page: the page heading.
@@ -12,7 +12,7 @@ pro-heading = مراجعة كل طلب سحب من سطح المكتب
 
 # GitComet Pro page: the introduction under the heading.
 # origin: ai
-pro-intro = قراءة الفروق وترك التعليقات ودمج التغييرات في عميل Git واحد. يتصل جهازك مباشرة بمنصة استضافة الشيفرة. الذكاء الاصطناعي اختياري.
+pro-intro = قراءة الفروق وترك التعليقات وتنفيذ merge للتغييرات في عميل Git واحد. يتصل جهازك مباشرة بمنصة استضافة الشيفرة. الذكاء الاصطناعي اختياري.
 
 # GitComet Pro page: a button.
 # origin: ai
@@ -53,11 +53,11 @@ pro-review-kicker = المراجعة والموافقة
 
 # GitComet Pro page, Review and approval section: the section heading.
 # origin: ai
-pro-review-title = من طلب المراجعة إلى الدمج، دون فتح المتصفح
+pro-review-title = من طلب المراجعة إلى merge، دون فتح المتصفح
 
 # GitComet Pro page, Review and approval section: the introduction.
 # origin: ai
-pro-review-lead = اختيار طلب سحب وقراءته في عرض الفروق في GitComet، ثم التعليق والموافقة والدمج. تصل المراجعة إلى المنصة دفعة واحدة، وبعد push التالي لا يظهر إلا ما تغيّر.
+pro-review-lead = اختيار طلب سحب وقراءته في عرض الفروق في GitComet، ثم التعليق والموافقة وتنفيذ merge. تصل المراجعة إلى المنصة دفعة واحدة، وبعد push التالي لا يظهر إلا ما تغيّر.
 
 # GitComet Pro page, Review and approval section: a heading.
 # origin: ai
@@ -89,15 +89,15 @@ pro-review-decide = القرار
 
 # GitComet Pro page, Review and approval section: text.
 # origin: ai
-pro-review-finish-review-comment-approve = إنهاء المراجعة بأحد الخيارات Comment أو Approve أو Request changes، بقدر ما تسمح به المنصة. إرسال المراجعة لا يؤدي أبدًا إلى الدمج.
+pro-review-finish-review-comment-approve = إنهاء المراجعة بأحد الخيارات Comment أو Approve أو Request changes، بقدر ما تسمح به المنصة. إرسال المراجعة لا يؤدي أبدًا إلى merge.
 
 # GitComet Pro page, Review and approval section: a heading.
 # origin: ai
-pro-review-merge = الدمج
+pro-review-merge = Merge
 
 # GitComet Pro page, Review and approval section: text.
 # origin: ai
-pro-review-checks-merge-method-auto = الفحوص وطريقة الدمج والدمج التلقائي وقائمة انتظار الدمج. يمكن دمج أسفل المكدّس وتنفيذ rebase للباقي في خطوة واحدة. وبعد الدمج، يمكن حذف الفروع المتبقية وworktree من مربع الحوار نفسه.
+pro-review-checks-merge-method-auto = الفحوص وطريقة merge وmerge التلقائي وقائمة انتظار merge. يمكن تنفيذ merge لأسفل المكدّس وrebase للباقي في خطوة واحدة. وبعد ذلك، يمكن حذف الـ branches المتبقية وworktree من مربع الحوار نفسه.
 
 # GitComet Pro page, Review and approval section: a link.
 # origin: ai
@@ -109,7 +109,7 @@ pro-forges-title = ست منصات، سحابية أو مستضافة ذاتيً
 
 # GitComet Pro page, Forges section: the introduction.
 # origin: ai
-pro-forges-lead = يمكن ربط عدة حسابات في الوقت نفسه. تعرض Explore طلبات السحب والمشكلات وعمليات CI من كل المستودعات البعيدة الموافَق عليها في نسختك المحلية، مع التصفية حسب المؤلف والتصنيف والمرحلة والمراجعات والمكلَّف. تعتمد إجراءات المراجعة والدمج المتاحة على المنصة وإصدار الخادم. <a class="feature-inline-link" href="/pro/self-hosted-pull-request-review/">إعداد المراجعة على خادمك الخاص</a>.
+pro-forges-lead = يمكن ربط عدة حسابات في الوقت نفسه. تعرض Explore طلبات السحب والمشكلات وعمليات CI من كل المستودعات البعيدة الموافَق عليها في نسختك المحلية، مع التصفية حسب المؤلف والتصنيف والمرحلة والمراجعات والمكلَّف. تعتمد إجراءات المراجعة وmerge المتاحة على المنصة وإصدار الخادم. <a class="feature-inline-link" href="/pro/self-hosted-pull-request-review/">إعداد المراجعة على خادمك الخاص</a>.
 
 # GitComet Pro page, Forges section: text.
 # origin: ai
@@ -176,7 +176,7 @@ pro-privacy-tokens-stay-keychain = تبقى الرموز المميزة في س�
 # GitComet Pro page, Local by design section: a card, its title and its text.
 # origin: ai
 pro-privacy-straight-forge = مباشرة إلى منصتك
-    .body = تنتقل طلبات السحب والتعليقات وعمليات الدمج من جهازك مباشرة إلى المنصة. لا تتعامل خدمتنا إلا مع حسابك وترخيصك.
+    .body = تنتقل طلبات السحب والتعليقات وعمليات merge من جهازك مباشرة إلى المنصة. لا تتعامل خدمتنا إلا مع حسابك وترخيصك.
 
 # GitComet Pro page, Local by design section: a card, its title and its text.
 # origin: ai
@@ -211,7 +211,7 @@ pro-question-does-gitcomet-pro-replace = هل يحل GitComet Pro محل الن�
 # GitComet Pro page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
 pro-question-do-see-my-code = هل تطّلعون على شيفرتي أو على الرموز المميزة للمنصة؟
-    .answer = لا. تُخزَّن بيانات تسجيل الدخول إلى المنصات في سلسلة مفاتيح نظام التشغيل، وتنتقل طلبات السحب والتعليقات وعمليات الدمج من جهازك مباشرة إلى المنصة. لا تتعامل خدمة GitComet Pro إلا مع حسابك وترخيصك. ولا تذهب طلبات الذكاء الاصطناعي إلا إلى المزوّد الذي تختاره.
+    .answer = لا. تُخزَّن بيانات تسجيل الدخول إلى المنصات في سلسلة مفاتيح نظام التشغيل، وتنتقل طلبات السحب والتعليقات وعمليات merge من جهازك مباشرة إلى المنصة. لا تتعامل خدمة GitComet Pro إلا مع حسابك وترخيصك. ولا تذهب طلبات الذكاء الاصطناعي إلا إلى المزوّد الذي تختاره.
 
 # GitComet Pro page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
@@ -371,7 +371,7 @@ pro-offer =
 
 # For search engines: what GitComet Pro is.
 # origin: ai
-pro-product = GitComet Pro عميل Git لسطح المكتب لمراجعة طلبات السحب ودمجها على ست منصات سحابية ومستضافة ذاتيًا، مع ذكاء اصطناعي اختياري وسجل لوكلاء البرمجة.
+pro-product = GitComet Pro عميل Git لسطح المكتب لمراجعة طلبات السحب وتنفيذ merge لها على ست منصات سحابية ومستضافة ذاتيًا، مع ذكاء اصطناعي اختياري وسجل لوكلاء البرمجة.
 
 # GitComet Pro page: one of the tiles around the logo, beside names of AI providers: models that run on the reader's own computer.
 # origin: ai
@@ -383,11 +383,11 @@ pro-openai-compatible = متوافق مع OpenAI
 
 # GitComet Pro page, Forges section: what GitComet Pro can do with GitHub.
 # origin: ai
-pro-forge-github = الموافقة وطلب التغييرات ومزامنة الملفات المعروضة مع GitHub وطلبات السحب المتراكبة وقائمة انتظار الدمج.
+pro-forge-github = الموافقة وطلب التغييرات ومزامنة الملفات المعروضة مع GitHub وطلبات السحب المتراكبة وقائمة انتظار merge.
 
 # GitComet Pro page, Forges section: what GitComet Pro can do with GitLab.
 # origin: ai
-pro-forge-gitlab = الموافقة، وطلب التغييرات على GitLab 18.11 وما بعده. تنتظر التعليقات كمسودات؛ مع الدمج التلقائي وmerge trains.
+pro-forge-gitlab = الموافقة، وطلب التغييرات على GitLab 18.11 وما بعده. تنتظر التعليقات كمسودات؛ مع merge التلقائي وmerge trains.
 
 # GitComet Pro page, Forges section: what GitComet Pro can do with Azure DevOps.
 # origin: ai

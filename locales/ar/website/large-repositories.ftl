@@ -10,7 +10,7 @@ large-repositories-heading = واجهة Git رسومية للمستودعات ا
 
 # Large repositories page: the introduction under the heading.
 # origin: ai
-large-repositories-intro = يحمّل GitComet السجل على صفحات، لذا يمكن البدء بتصفّح أحدث commits بينما يستمر العمل في الخلفية. يمكن تصفية الرسم البياني حسب فرع أو مؤلف أو ملف ومراجعة التغييرات المطلوبة فقط.
+large-repositories-intro = يحمّل GitComet السجل على صفحات، لذا يمكن البدء بتصفّح أحدث commits بينما يستمر العمل في الخلفية. يمكن تصفية الرسم البياني حسب branch أو مؤلف أو ملف ومراجعة التغييرات المطلوبة فقط.
 
 # Large repositories page: a button.
 # origin: ai
@@ -50,7 +50,7 @@ large-repositories-evaluate-title = اختبار أجزاء العمل التي 
 
 # Large repositories page, On your machine section: the introduction.
 # origin: ai
-large-repositories-evaluate-lead = يُستخدم المستودع المحلي نفسه والفرع نفسه في كل عميل Git. تكون البداية بشجرة عمل نظيفة، ثم يُكرَّر الاختبار مع التغييرات المحلية المعتادة. ويُسجَّل التشغيل الأول منفصلًا عن مرات التشغيل اللاحقة.
+large-repositories-evaluate-lead = يُستخدم المستودع المحلي نفسه والـ branch نفسه في كل عميل Git. تكون البداية بشجرة عمل نظيفة، ثم يُكرَّر الاختبار مع التغييرات المحلية المعتادة. ويُسجَّل التشغيل الأول منفصلًا عن مرات التشغيل اللاحقة.
 
 # Large repositories page, On your machine section: a card, its title and its text.
 # origin: ai
@@ -70,7 +70,7 @@ large-repositories-evaluate-review-large-diff = مراجعة فروق كبيرة
 # Large repositories page, On your machine section: a card, its title and its text.
 # origin: ai
 large-repositories-evaluate-separate-work-progress = فصل العمل الجاري
-    .body = فتح فرع ثانٍ في <a href="https://docs.gitcomet.dev/getting-started/git-concepts/worktree/#linked-worktrees">worktree مرتبط</a> لأجل المراجعة. تبقى التعديلات غير المكتملة في شجرة العمل الأولى.
+    .body = فتح branch ثانٍ في <a href="https://docs.gitcomet.dev/getting-started/git-concepts/worktree/#linked-worktrees">worktree مرتبط</a> لأجل المراجعة. تبقى التعديلات غير المكتملة في شجرة العمل الأولى.
 
 # Large repositories page, On your machine section: a card, its title and its text.
 # origin: ai
@@ -94,7 +94,7 @@ large-repositories-question-does-gitcomet-need-entire = هل يحتاج GitComet
 # Large repositories page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
 large-repositories-question-can-i-narrow-monorepo = هل يمكن حصر مستودع أحادي في تغييرات فريقي فقط؟
-    .answer = يمكن تصفية السجل حسب الفرع أو المؤلف أو الملف، أو البحث بالعنوان أو ببداية SHA. تغيّر المرشّحات العرض فقط ولا تمسّ شجرة العمل ولا سجل الفروع.
+    .answer = يمكن تصفية السجل حسب الـ branch أو المؤلف أو الملف، أو البحث بالعنوان أو ببداية SHA. تغيّر المرشّحات العرض فقط ولا تمسّ شجرة العمل ولا سجل الـ branches.
 
 # Large repositories page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai

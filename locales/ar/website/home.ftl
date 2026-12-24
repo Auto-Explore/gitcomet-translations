@@ -70,7 +70,7 @@ home-resources-resolve-conflicts-side-by = حل التعارضات جنبًا إ
 
 # Home page: text.
 # origin: ai
-home-resources-compare-base-local-remote = مقارنة تغييرات الأصل والنسخة المحلية والنسخة البعيدة في <a class="feature-inline-link" href="/merge-tool/">محرر الدمج الثلاثي</a>، مع إمكانية تعديل النتيجة قبل الحفظ.
+home-resources-compare-base-local-remote = مقارنة تغييرات الأصل والنسخة المحلية والنسخة البعيدة في <a class="feature-inline-link" href="/merge-tool/">محرر merge الثلاثي</a>، مع إمكانية تعديل النتيجة قبل الحفظ.
 
 # Home page, GitComet Pro section: the small label above the section heading.
 # origin: ai
@@ -82,7 +82,7 @@ home-pro-demo-title = مراجعة طلبات السحب والموافقة عل
 
 # Home page, GitComet Pro section: the introduction.
 # origin: ai
-home-pro-demo-lead = يمكن في GitComet Pro فتح طلب السحب وقراءة الفروق وترك التعليقات والموافقة والدمج. يتصل جهازك مباشرة بمنصة استضافة Git، وتبقى بيانات تسجيل الدخول في سلسلة مفاتيح نظام التشغيل.
+home-pro-demo-lead = يمكن في GitComet Pro فتح طلب السحب وقراءة الفروق وترك التعليقات والموافقة وتنفيذ merge. يتصل جهازك مباشرة بمنصة استضافة Git، وتبقى بيانات تسجيل الدخول في سلسلة مفاتيح نظام التشغيل.
 
 # Home page, GitComet Pro section: the introduction.
 # origin: ai
@@ -209,7 +209,7 @@ home-editions-git-remotes-pull-push = مستودعات Git البعيدة وpull
 
 # Home page, Editions section: a list item.
 # origin: ai
-home-editions-worktrees-branching-git-flow = worktrees والفروع وGit Flow والسجل الكامل
+home-editions-worktrees-branching-git-flow = worktrees وbranches وGit Flow والسجل الكامل
 
 # Home page, Editions section: a list item.
 # origin: ai
@@ -221,7 +221,7 @@ home-editions-inline-side-by-side = عرض الفروق ضمن السطور وج
 
 # Home page, Editions section: a list item.
 # origin: ai
-home-editions-2-way-3-way = أدوات دمج ثنائية وثلاثية
+home-editions-2-way-3-way = أدوات merge ثنائية وثلاثية
 
 # Home page, Editions section: a list item.
 # origin: ai

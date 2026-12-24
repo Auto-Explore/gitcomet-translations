@@ -28,7 +28,7 @@ linux-results-lead = استخدم كل عميل النسخة المحلية نف
 
 # Git GUIs on Linux page, Results section: a note.
 # origin: ai
-linux-results-note = تخص هذه الأزمنة الإصدارات المبيّنة. من المفيد اختبار العمل الأكثر تكرارًا لديك، ومنه تبديل الفروع و<a class="feature-inline-link" href="/git-gui-for-large-repositories/">مراجعة الفروق الكبيرة</a>.
+linux-results-note = تخص هذه الأزمنة الإصدارات المبيّنة. من المفيد اختبار العمل الأكثر تكرارًا لديك، ومنه تبديل الـ branches و<a class="feature-inline-link" href="/git-gui-for-large-repositories/">مراجعة الفروق الكبيرة</a>.
 
 # Git GUIs on Linux page, Reading it section: the small label above the section heading.
 # origin: ai

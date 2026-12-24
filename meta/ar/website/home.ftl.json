@@ -78,7 +78,7 @@
     "text_hash": "c0a3ff2ae9fa"
   },
   "home-editions-2-way-3-way": {
-    "ai_hash": "c395f22aa5a7",
+    "ai_hash": "59319d71f21f",
     "edited_by": [],
     "guidance_hash": "9cdaa4cf40d4",
     "origin": "ai",
@@ -88,7 +88,7 @@
     "source_hash": "92916d9bfdfb",
     "stale": false,
     "suggestion": null,
-    "text_hash": "c395f22aa5a7"
+    "text_hash": "59319d71f21f"
   },
   "home-editions-available-now": {
     "ai_hash": "3bd2c2840727",
@@ -390,7 +390,7 @@
     "text_hash": "223ab1bdd7d0"
   },
   "home-editions-worktrees-branching-git-flow": {
-    "ai_hash": "2d0b7ad4e452",
+    "ai_hash": "6712114ba977",
     "edited_by": [],
     "guidance_hash": "f632876a00a0",
     "origin": "ai",
@@ -400,7 +400,7 @@
     "source_hash": "129c9033bf0f",
     "stale": false,
     "suggestion": null,
-    "text_hash": "2d0b7ad4e452"
+    "text_hash": "6712114ba977"
   },
   "home-hero-explore-features": {
     "ai_hash": "e6f43b2f2c5d",
@@ -494,7 +494,7 @@
     "text_hash": "d6ad1f536b16"
   },
   "home-pro-demo-lead": {
-    "ai_hash": "eebf233f0131",
+    "ai_hash": "820de2e267a5",
     "edited_by": [],
     "guidance_hash": "b9d8a8edc0d3",
     "origin": "ai",
@@ -504,7 +504,7 @@
     "source_hash": "59dc98fa2adf",
     "stale": false,
     "suggestion": null,
-    "text_hash": "eebf233f0131"
+    "text_hash": "820de2e267a5"
   },
   "home-pro-demo-lead-2": {
     "ai_hash": "99245e4a345b",
@@ -611,7 +611,7 @@
     "text_hash": "8f78e77674cc"
   },
   "home-resources-compare-base-local-remote": {
-    "ai_hash": "6f36fc018723",
+    "ai_hash": "01cc9697e551",
     "edited_by": [],
     "guidance_hash": "6eae4a644dfc",
     "origin": "ai",
@@ -621,7 +621,7 @@
     "source_hash": "64f4fbfda8eb",
     "stale": false,
     "suggestion": null,
-    "text_hash": "6f36fc018723"
+    "text_hash": "01cc9697e551"
   },
   "home-resources-median-time-load-history": {
     "ai_hash": "df117c5121c6",

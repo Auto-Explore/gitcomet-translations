@@ -1,7 +1,7 @@
 # Videos page: the browser title, the description for search engines and the page's name in the breadcrumb.
 # origin: ai
 videos-page = فيديوهات GitComet | سير عمل Git على أرض الواقع
-    .description = عروض قصيرة من GitComet تشمل stage وتعارضات الدمج وrebase وcherry-pick وworktrees والفروق، إضافة إلى مراجعة طلبات السحب في GitComet Pro، مع شروح مكتوبة.
+    .description = عروض قصيرة من GitComet تشمل stage وتعارضات merge وrebase وcherry-pick وworktrees والفروق، إضافة إلى مراجعة طلبات السحب في GitComet Pro، مع شروح مكتوبة.
     .breadcrumb = الفيديو
 
 # Videos page and video page: the small label above the heading.
@@ -14,7 +14,7 @@ videos-heading = مشاهدة سير العمل ثم تجربته.
 
 # Videos page: the introduction under the heading.
 # origin: ai
-videos-intro = عروض قصيرة، من أول commit إلى سجل فروع أنظف. لكل عرض شرح مكتوب يتيح اتباع الخطوات بالسرعة المناسبة.
+videos-intro = عروض قصيرة، من أول commit إلى سجل branch أنظف. لكل عرض شرح مكتوب يتيح اتباع الخطوات بالسرعة المناسبة.
 
 # Videos page: a button.
 # origin: ai

@@ -16,7 +16,7 @@ features-intro = GitComet عميل Git لسطح المكتب مكتوب بلغة
 
 # Features page: a note.
 # origin: ai
-features-note = العمل يبدأ من التغيير الظاهر أمامك: النقر بزر الفأرة الأيمن على commit لتنفيذ cherry-pick، أو على فرع لمقارنته، أو على أسطر محددة في الفروق لعمل stage لها. وللملفات وstash وworktrees إجراءاتها الخاصة أيضًا.
+features-note = العمل يبدأ من التغيير الظاهر أمامك: النقر بزر الفأرة الأيمن على commit لتنفيذ cherry-pick، أو على branch لمقارنته، أو على أسطر محددة في الفروق لعمل stage لها. وللملفات وstash وworktrees إجراءاتها الخاصة أيضًا.
 
 # Features page: a button shown on phones instead of the download button.
 # origin: ai
@@ -120,17 +120,17 @@ features-history-lead = يرسم GitComet الصفحة الأولى من الس�
 # Features page, History section: a card, its title and its text.
 # origin: ai
 features-history-rendered-commit-graph = رسم بياني للـ commits
-    .body = رسم للفروع على لوحة مخصّصة، مضبوط لمستودعات تضم عشرات الآلاف من commits. تظهر commits التي لم يُنفَّذ لها push بعد بخطوط متقطعة ونقاط مفرغة. ويمكن اختيار الأعمدة المطلوبة وإبراز سلسلة commit المحدد.
+    .body = رسم للـ branches على لوحة مخصّصة، مضبوط لمستودعات تضم عشرات الآلاف من commits. تظهر commits التي لم يُنفَّذ لها push بعد بخطوط متقطعة ونقاط مفرغة. ويمكن اختيار الأعمدة المطلوبة وإبراز سلسلة commit المحدد.
 
 # Features page, History section: a card, its title and its text.
 # origin: ai
 features-history-filter-down-change-want = التصفية وصولًا إلى التغيير المطلوب
-    .body = البحث في السجل كله بعنوان commit أو المؤلف أو بداية SHA، مع خيارات حالة الأحرف والكلمة الكاملة والتعبيرات النمطية. ويمكن التركيز على فروع أو مستودعات بعيدة محددة، وإخفاء مستودعات بعيدة من الرسم البياني، والتصفية حسب المؤلف أو الملف. مراجع الأدوات والمراجع الداخلية مخفية افتراضيًا، ويمكن التحكم فيها من Settings. <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/history-and-head/#filter-and-inspect-history" target="_blank" rel="noreferrer noopener">كيفية تصفية السجل</a>.
+    .body = البحث في السجل كله بعنوان commit أو المؤلف أو بداية SHA، مع خيارات حالة الأحرف والكلمة الكاملة والتعبيرات النمطية. ويمكن التركيز على branches أو مستودعات بعيدة محددة، وإخفاء مستودعات بعيدة من الرسم البياني، والتصفية حسب المؤلف أو الملف. مراجع الأدوات والمراجع الداخلية مخفية افتراضيًا، ويمكن التحكم فيها من Settings. <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/history-and-head/#filter-and-inspect-history" target="_blank" rel="noreferrer noopener">كيفية تصفية السجل</a>.
 
 # Features page, History section: a card, its title and its text.
 # origin: ai
 features-history-compare-anything = مقارنة أي شيء
-    .body = يتيح النقر بزر الفأرة الأيمن على commit أو فرع أو tag مقارنته بشجرة العمل، أو تعليمه للمقارنة بمراجعة أخرى. تُحدَّث المقارنة بشجرة العمل أثناء التعديل. ويمكن تصفّح المستودع كله كما كان عند أي commit.
+    .body = يتيح النقر بزر الفأرة الأيمن على commit أو branch أو tag مقارنته بشجرة العمل، أو تعليمه للمقارنة بمراجعة أخرى. تُحدَّث المقارنة بشجرة العمل أثناء التعديل. ويمكن تصفّح المستودع كله كما كان عند أي commit.
 
 # Features page, Rewriting section: the small label above the section heading.
 # origin: ai
@@ -138,7 +138,7 @@ features-rewriting-kicker = إعادة كتابة السجل
 
 # Features page, Rewriting section: the section heading.
 # origin: ai
-features-rewriting-title = تنظيف فرع دون كتابة قائمة rebase يدويًا
+features-rewriting-title = تنظيف branch دون كتابة قائمة rebase يدويًا
 
 # Features page, Rewriting section: the introduction.
 # origin: ai
@@ -157,7 +157,7 @@ features-rewriting-edit-commit-message = تعديل رسالة commit
 # Features page, Rewriting section: a card, its title and its text.
 # origin: ai
 features-rewriting-cherry-pick-squash = cherry-pick وsquash
-    .body = نقل تغيير واحد إلى الفرع الحالي دون دمج الفرع كله: النقر بزر الفأرة الأيمن على commit واختيار Cherry-pick. ويمكن تحديد عدة commits لتنفيذ cherry-pick تفاعلي، أو ضم مجموعة متتالية عبر squash مع معاينة حية للرسالة.
+    .body = نقل تغيير واحد إلى الـ branch الحالي دون تنفيذ merge للـ branch كله: النقر بزر الفأرة الأيمن على commit واختيار Cherry-pick. ويمكن تحديد عدة commits لتنفيذ cherry-pick تفاعلي، أو ضم مجموعة متتالية عبر squash مع معاينة حية للرسالة.
 
 # Features page, Rewriting section: a card, its title and its text.
 # origin: ai
@@ -174,18 +174,18 @@ features-repository-title = بقية Git، لا الأجزاء التي يسهل
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
-features-repository-branches-remotes-tags = الفروع والمستودعات البعيدة وtags
-    .body = مقارنة الفرع قبل إدخاله في عملك. يتيح النقر عليه بزر الفأرة الأيمن في الشريط الجانبي المقارنة أو merge أو squash أو rebase. ويمكن تنفيذ fast-forward أو push لفرع دون الانتقال إليه. كما تتاح إدارة upstream وعناوين المستودعات البعيدة، وتنظيف الفروع المدموجة، وإنشاء tags خفيفة أو مشروحة.
+features-repository-branches-remotes-tags = الـ branches والمستودعات البعيدة وtags
+    .body = مقارنة الـ branch قبل إدخاله في عملك. يتيح النقر عليه بزر الفأرة الأيمن في الشريط الجانبي المقارنة أو merge أو squash أو rebase. ويمكن تنفيذ fast-forward أو push للـ branch دون الانتقال إليه. كما تتاح إدارة upstream وعناوين المستودعات البعيدة، وتنظيف الـ branches التي نُفّذ لها merge، وإنشاء tags خفيفة أو مشروحة.
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
 features-repository-git-flow = Git Flow
-    .body = بدء فروع feature وrelease وhotfix وإنهاؤها وتحديثها دون تثبيت أي شيء. يعمل GitComet مع المستودعات المُعدّة عبر git-flow AVH أو git-flow-next أو Sourcetree، ويعرض التعارضات قبل تشغيل الأمر، ويوفّر Undo بعد الإنهاء. راجع <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/branch/#git-flow" target="_blank" rel="noreferrer noopener">دليل Git Flow</a>.
+    .body = بدء branches من نوع feature وrelease وhotfix وإنهاؤها وتحديثها دون تثبيت أي شيء. يعمل GitComet مع المستودعات المُعدّة عبر git-flow AVH أو git-flow-next أو Sourcetree، ويعرض التعارضات قبل تشغيل الأمر، ويوفّر Undo بعد الإنهاء. راجع <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/branch/#git-flow" target="_blank" rel="noreferrer noopener">دليل Git Flow</a>.
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
 features-repository-worktrees = worktrees
-    .body = فتح فرع مباشرة في worktree جديد من قائمته السياقية. تتشارك worktrees المفتوحة لمستودع واحد مجموعة علامات تبويب، ويرتّبها الشريط الجانبي حسب النشاط أو الفرع أو المجلد. إزالة worktree تُبقي فرعه ما لم يُختَر حذفه. راجع <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/worktree/#linked-worktrees" target="_blank" rel="noreferrer noopener">دليل worktrees المرتبطة</a>.
+    .body = فتح branch مباشرة في worktree جديد من قائمته السياقية. تتشارك worktrees المفتوحة لمستودع واحد مجموعة علامات تبويب، ويرتّبها الشريط الجانبي حسب النشاط أو الـ branch أو المجلد. إزالة worktree تُبقي الـ branch الخاص به ما لم يُختَر حذفه. راجع <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/worktree/#linked-worktrees" target="_blank" rel="noreferrer noopener">دليل worktrees المرتبطة</a>.
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
@@ -200,7 +200,7 @@ features-repository-stashes-patches = stash والرقع
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
 features-repository-push-pull-way-want = push وpull بالطريقة المناسبة
-    .body = يمكن تنفيذ pull عبر merge أو rebase أو fast-forward فقط أو fast-forward إن أمكن، من upstream أو من فرع بعيد آخر. ويمكن تنفيذ push لجزء من الفرع فقط عبر Push up to here، وتنفيذ push إجباري مع lease، ومعرفة مدى التقدّم على upstream أو التأخر عنه.
+    .body = يمكن تنفيذ pull عبر merge أو rebase أو fast-forward فقط أو fast-forward إن أمكن، من upstream أو من branch بعيد آخر. ويمكن تنفيذ push لجزء من الـ branch فقط عبر Push up to here، وتنفيذ push إجباري مع lease، ومعرفة مدى التقدّم على upstream أو التأخر عنه.
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
@@ -210,7 +210,7 @@ features-repository-commit-amend-skip-hooks = commit وamend وتخطي hooks
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
 features-repository-automatic-fetch = fetch تلقائي
-    .body = يُبقي تفعيل fetch في الخلفية من Global Settings → Remotes المستودعات المفتوحة محدّثة. تعرض كل علامة تبويب عدد commits التي تنتظر pull أو push، وتعرض قائمة Pull حالة fetch. ويبقى قرار دمج التغييرات وتوقيته لك. راجع <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/fetch-pull-and-push/#automatic-fetch" target="_blank" rel="noreferrer noopener">إعدادات fetch التلقائي وحالته</a>.
+    .body = يُبقي تفعيل fetch في الخلفية من Global Settings → Remotes المستودعات المفتوحة محدّثة. تعرض كل علامة تبويب عدد commits التي تنتظر pull أو push، وتعرض قائمة Pull حالة fetch. ويبقى قرار إدخال التغييرات وتوقيته لك. راجع <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/fetch-pull-and-push/#automatic-fetch" target="_blank" rel="noreferrer noopener">إعدادات fetch التلقائي وحالته</a>.
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
@@ -262,7 +262,7 @@ features-workflow-command-palette = لوحة الأوامر
 # Features page, Workflow section: a card, its title and its text.
 # origin: ai
 features-workflow-keyboard-first = لوحة المفاتيح أولًا
-    .body = تنفيذ fetch وpush وpull وعمل stage للكل وتبديل الفرع وإظهار الشريط الجانبي والطرفية أو إخفاؤهما دون الفأرة، والتنقل بين الرسم البياني وقائمة الملفات والفروق عبر <kbd>F6</kbd>. يعرض <kbd>Ctrl</kbd>+<kbd>/</kbd> ورقة بكل الاختصارات. راجع <a class="feature-inline-link" href="https://docs.gitcomet.dev/keyboard-shortcuts/" target="_blank" rel="noreferrer noopener">مرجع اختصارات لوحة المفاتيح</a>.
+    .body = تنفيذ fetch وpush وpull وعمل stage للكل وتبديل الـ branch وإظهار الشريط الجانبي والطرفية أو إخفاؤهما دون الفأرة، والتنقل بين الرسم البياني وقائمة الملفات والفروق عبر <kbd>F6</kbd>. يعرض <kbd>Ctrl</kbd>+<kbd>/</kbd> ورقة بكل الاختصارات. راجع <a class="feature-inline-link" href="https://docs.gitcomet.dev/keyboard-shortcuts/" target="_blank" rel="noreferrer noopener">مرجع اختصارات لوحة المفاتيح</a>.
 
 # Features page, Workflow section: a card, its title and its text.
 # origin: ai

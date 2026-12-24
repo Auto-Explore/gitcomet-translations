@@ -104,7 +104,7 @@
     "text_hash": "ff135e768d22"
   },
   "features-history-compare-anything": {
-    "ai_hash": "ce3bb70e045f",
+    "ai_hash": "35c12402bbfe",
     "edited_by": [],
     "guidance_hash": "fb82921f1b47",
     "origin": "ai",
@@ -114,10 +114,10 @@
     "source_hash": "895bee85374a",
     "stale": false,
     "suggestion": null,
-    "text_hash": "ce3bb70e045f"
+    "text_hash": "35c12402bbfe"
   },
   "features-history-filter-down-change-want": {
-    "ai_hash": "e3f19bac40c5",
+    "ai_hash": "af2c2fb74379",
     "edited_by": [],
     "guidance_hash": "df790baff82c",
     "origin": "ai",
@@ -127,7 +127,7 @@
     "source_hash": "4dccafad3528",
     "stale": false,
     "suggestion": null,
-    "text_hash": "e3f19bac40c5"
+    "text_hash": "af2c2fb74379"
   },
   "features-history-kicker": {
     "ai_hash": "9dca2d96d1fb",
@@ -156,7 +156,7 @@
     "text_hash": "2795e297db1b"
   },
   "features-history-rendered-commit-graph": {
-    "ai_hash": "cb82a6b07acc",
+    "ai_hash": "285088da1103",
     "edited_by": [],
     "guidance_hash": "df790baff82c",
     "origin": "ai",
@@ -166,7 +166,7 @@
     "source_hash": "5ba1e05a7b9e",
     "stale": false,
     "suggestion": null,
-    "text_hash": "cb82a6b07acc"
+    "text_hash": "285088da1103"
   },
   "features-history-title": {
     "ai_hash": "7c4c431bd574",
@@ -195,7 +195,7 @@
     "text_hash": "a6688cb05382"
   },
   "features-note": {
-    "ai_hash": "74f38a253a71",
+    "ai_hash": "30ac3aa3bb6f",
     "edited_by": [],
     "guidance_hash": "3f78e4c01ef4",
     "origin": "ai",
@@ -205,7 +205,7 @@
     "source_hash": "e4596e4ebbaa",
     "stale": false,
     "suggestion": null,
-    "text_hash": "74f38a253a71"
+    "text_hash": "30ac3aa3bb6f"
   },
   "features-page": {
     "ai_hash": "1b41a1ed99fa",
@@ -299,7 +299,7 @@
     "text_hash": "08d10e39470a"
   },
   "features-repository-automatic-fetch": {
-    "ai_hash": "0d24376adb54",
+    "ai_hash": "31c4578003bb",
     "edited_by": [],
     "guidance_hash": "0a5057380341",
     "origin": "ai",
@@ -309,7 +309,7 @@
     "source_hash": "76f86b22bb2e",
     "stale": false,
     "suggestion": null,
-    "text_hash": "0d24376adb54"
+    "text_hash": "31c4578003bb"
   },
   "features-repository-bare-repositories": {
     "ai_hash": "d5d8aa48d629",
@@ -351,7 +351,7 @@
     "text_hash": "d4de50dd36b4"
   },
   "features-repository-branches-remotes-tags": {
-    "ai_hash": "4120dcc90491",
+    "ai_hash": "d65e034949ad",
     "edited_by": [],
     "guidance_hash": "2e6be5ea8018",
     "origin": "ai",
@@ -361,7 +361,7 @@
     "source_hash": "580a4c7ca50c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "4120dcc90491"
+    "text_hash": "d65e034949ad"
   },
   "features-repository-clone-progress-can-cancel": {
     "ai_hash": "a090326620be",
@@ -390,7 +390,7 @@
     "text_hash": "e52440b42fe9"
   },
   "features-repository-git-flow": {
-    "ai_hash": "6b30e7ea15ca",
+    "ai_hash": "f8a3b5aa656a",
     "edited_by": [],
     "guidance_hash": "beb5aa4d601f",
     "origin": "ai",
@@ -400,7 +400,7 @@
     "source_hash": "fd62a474e014",
     "stale": false,
     "suggestion": null,
-    "text_hash": "6b30e7ea15ca"
+    "text_hash": "f8a3b5aa656a"
   },
   "features-repository-git-lfs-git-annex": {
     "ai_hash": "75e12eed075e",
@@ -429,7 +429,7 @@
     "text_hash": "1a616ca76f93"
   },
   "features-repository-push-pull-way-want": {
-    "ai_hash": "1bf531339fa9",
+    "ai_hash": "ced7a6858fa3",
     "edited_by": [],
     "guidance_hash": "650596849bfb",
     "origin": "ai",
@@ -439,7 +439,7 @@
     "source_hash": "0e8fdfd0dff5",
     "stale": false,
     "suggestion": null,
-    "text_hash": "1bf531339fa9"
+    "text_hash": "ced7a6858fa3"
   },
   "features-repository-stashes-patches": {
     "ai_hash": "1cf958defc02",
@@ -481,7 +481,7 @@
     "text_hash": "16602035cd0c"
   },
   "features-repository-worktrees": {
-    "ai_hash": "5d65b81de120",
+    "ai_hash": "d1394cb4d8d1",
     "edited_by": [],
     "guidance_hash": "ec39463a4492",
     "origin": "ai",
@@ -491,7 +491,7 @@
     "source_hash": "9aac47f52032",
     "stale": false,
     "suggestion": null,
-    "text_hash": "5d65b81de120"
+    "text_hash": "d1394cb4d8d1"
   },
   "features-review-diff-beside-history": {
     "ai_hash": "0bfc6bf80c3d",
@@ -637,7 +637,7 @@
     "text_hash": "590a3d6783b9"
   },
   "features-rewriting-cherry-pick-squash": {
-    "ai_hash": "5a405435cf61",
+    "ai_hash": "b5719f4ecb67",
     "edited_by": [],
     "guidance_hash": "2cc9e38eb5b3",
     "origin": "ai",
@@ -647,7 +647,7 @@
     "source_hash": "98448cb8dbb1",
     "stale": false,
     "suggestion": null,
-    "text_hash": "5a405435cf61"
+    "text_hash": "b5719f4ecb67"
   },
   "features-rewriting-edit-commit-message": {
     "ai_hash": "9de4220a97d0",
@@ -715,7 +715,7 @@
     "text_hash": "cb8b6d969c4a"
   },
   "features-rewriting-title": {
-    "ai_hash": "a61df951b7b6",
+    "ai_hash": "9d43d4bdc78f",
     "edited_by": [],
     "guidance_hash": "7b55b4e6981c",
     "origin": "ai",
@@ -725,7 +725,7 @@
     "source_hash": "400aed9b141d",
     "stale": false,
     "suggestion": null,
-    "text_hash": "a61df951b7b6"
+    "text_hash": "9d43d4bdc78f"
   },
   "features-staging-commit-message-fits": {
     "ai_hash": "a67f754a0d21",
@@ -910,7 +910,7 @@
     "text_hash": "0502cf61b25c"
   },
   "features-workflow-keyboard-first": {
-    "ai_hash": "83e961305fdd",
+    "ai_hash": "08a81e9ce1c5",
     "edited_by": [],
     "guidance_hash": "9472001d9d47",
     "origin": "ai",
@@ -920,7 +920,7 @@
     "source_hash": "bb4421b9f441",
     "stale": false,
     "suggestion": null,
-    "text_hash": "83e961305fdd"
+    "text_hash": "08a81e9ce1c5"
   },
   "features-workflow-kicker": {
     "ai_hash": "5cc2f9b0fc15",

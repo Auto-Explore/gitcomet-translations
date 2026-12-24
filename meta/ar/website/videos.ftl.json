@@ -26,7 +26,7 @@
     "text_hash": "68367650c23b"
   },
   "videos-intro": {
-    "ai_hash": "8382e11132b3",
+    "ai_hash": "52f8b53928b1",
     "edited_by": [],
     "guidance_hash": "1710dbb1d7d1",
     "origin": "ai",
@@ -36,7 +36,7 @@
     "source_hash": "84ecbb09a512",
     "stale": false,
     "suggestion": null,
-    "text_hash": "8382e11132b3"
+    "text_hash": "52f8b53928b1"
   },
   "videos-kicker": {
     "ai_hash": "07e17e082c2b",
@@ -52,7 +52,7 @@
     "text_hash": "07e17e082c2b"
   },
   "videos-page": {
-    "ai_hash": "50ccd7125366",
+    "ai_hash": "d60ea071a94a",
     "edited_by": [],
     "guidance_hash": "1c63d5b71306",
     "origin": "ai",
@@ -62,7 +62,7 @@
     "source_hash": "90f1d8e86d8c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "50ccd7125366"
+    "text_hash": "d60ea071a94a"
   },
   "videos-pro-gitcomet-pro-playlist-youtube": {
     "ai_hash": "9a9185fe302a",
