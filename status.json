@@ -1,11 +1,11 @@
 {
   "locales": {
     "ar": {
-      "ai": 704,
+      "ai": 903,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 259,
+      "missing": 60,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
@@ -20,11 +20,11 @@
           "tier": "ai"
         },
         "docs-ui": {
-          "ai": 0,
+          "ai": 199,
           "edited": 0,
           "low_score": 0,
           "messages": 199,
-          "missing": 199,
+          "missing": 0,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -43,11 +43,11 @@
       "tier": "ai"
     },
     "es": {
-      "ai": 704,
+      "ai": 903,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 259,
+      "missing": 60,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
@@ -62,11 +62,11 @@
           "tier": "ai"
         },
         "docs-ui": {
-          "ai": 0,
+          "ai": 199,
           "edited": 0,
           "low_score": 0,
           "messages": 199,
-          "missing": 199,
+          "missing": 0,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -85,11 +85,11 @@
       "tier": "ai"
     },
     "hi": {
-      "ai": 704,
+      "ai": 903,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 259,
+      "missing": 60,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
@@ -104,11 +104,11 @@
           "tier": "ai"
         },
         "docs-ui": {
-          "ai": 0,
+          "ai": 199,
           "edited": 0,
           "low_score": 0,
           "messages": 199,
-          "missing": 199,
+          "missing": 0,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -127,11 +127,11 @@
       "tier": "ai"
     },
     "ja": {
-      "ai": 704,
+      "ai": 903,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 259,
+      "missing": 60,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
@@ -146,11 +146,11 @@
           "tier": "ai"
         },
         "docs-ui": {
-          "ai": 0,
+          "ai": 199,
           "edited": 0,
           "low_score": 0,
           "messages": 199,
-          "missing": 199,
+          "missing": 0,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -169,11 +169,11 @@
       "tier": "ai"
     },
     "ko": {
-      "ai": 704,
+      "ai": 903,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 259,
+      "missing": 60,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
@@ -188,11 +188,11 @@
           "tier": "ai"
         },
         "docs-ui": {
-          "ai": 0,
+          "ai": 199,
           "edited": 0,
           "low_score": 0,
           "messages": 199,
-          "missing": 199,
+          "missing": 0,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -211,11 +211,11 @@
       "tier": "ai"
     },
     "ru": {
-      "ai": 704,
+      "ai": 903,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 259,
+      "missing": 60,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
@@ -230,11 +230,11 @@
           "tier": "ai"
         },
         "docs-ui": {
-          "ai": 0,
+          "ai": 199,
           "edited": 0,
           "low_score": 0,
           "messages": 199,
-          "missing": 199,
+          "missing": 0,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -253,11 +253,11 @@
       "tier": "ai"
     },
     "zh-Hans": {
-      "ai": 704,
+      "ai": 903,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 259,
+      "missing": 60,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
@@ -272,11 +272,11 @@
           "tier": "ai"
         },
         "docs-ui": {
-          "ai": 0,
+          "ai": 199,
           "edited": 0,
           "low_score": 0,
           "messages": 199,
-          "missing": 199,
+          "missing": 0,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -295,11 +295,11 @@
       "tier": "ai"
     },
     "zh-Hant": {
-      "ai": 704,
+      "ai": 903,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 259,
+      "missing": 60,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
@@ -314,11 +314,11 @@
           "tier": "ai"
         },
         "docs-ui": {
-          "ai": 0,
+          "ai": 199,
           "edited": 0,
           "low_score": 0,
           "messages": 199,
-          "missing": 199,
+          "missing": 0,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
