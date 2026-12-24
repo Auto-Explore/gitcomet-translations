@@ -248,7 +248,7 @@ home-editions-month = { $price } € / mes
 # $yearly: an amount in euros, such as 48.
 # $monthly: an amount in euros, such as 5.
 # origin: ai
-home-editions-personal-licence-costs-billed = Una licencia Personal cuesta { $yearly } € con facturación anual o { $monthly } € con facturación mensual, sin IVA. Úsala para trabajo personal o comercial en un máximo de cinco equipos. Las licencias para organizaciones cuestan lo mismo por puesto, con un mínimo de dos puestos.
+home-editions-personal-licence-costs-billed = Una licencia personal cuesta { $yearly } € con facturación anual o { $monthly } € con facturación mensual, sin IVA. Úsala para trabajo personal o comercial en un máximo de cinco equipos. Las licencias para organizaciones cuestan lo mismo por puesto, con un mínimo de dos puestos.
 
 # Home page, Editions section: a list item.
 # origin: ai

@@ -9,3 +9,4 @@ These notes apply to every surface. A change here needs approval from an Arabic 
 - **Punctuation.** Use the Arabic comma ، , semicolon ؛ and question mark ؟ . Use «» for quotation marks.
 - **Digits.** Western digits (0 to 9), as numbers are formatted by the app.
 - **Direction.** Do not add direction marks by hand. The products set the direction, and isolate placeholders and Latin words themselves.
+- **Names in the apps.** GitComet's menus, buttons and settings are in English until the apps are translated. Pages keep these names in English, in the same bold type.

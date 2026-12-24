@@ -248,7 +248,7 @@ home-editions-month = €{ $price } / माह
 # $yearly: an amount in euros, such as 48.
 # $monthly: an amount in euros, such as 5.
 # origin: ai
-home-editions-personal-licence-costs-billed = Personal लाइसेंस की कीमत सालाना भुगतान पर €{ $yearly } या मासिक भुगतान पर €{ $monthly } है, VAT अलग से। इसे निजी या व्यावसायिक काम के लिए ज़्यादा से ज़्यादा पाँच कंप्यूटरों पर इस्तेमाल करें। संगठन के लाइसेंस की प्रति सीट कीमत भी यही है, कम से कम दो सीटों के साथ।
+home-editions-personal-licence-costs-billed = निजी लाइसेंस की कीमत सालाना भुगतान पर €{ $yearly } या मासिक भुगतान पर €{ $monthly } है, VAT अलग से। इसे निजी या व्यावसायिक काम के लिए ज़्यादा से ज़्यादा पाँच कंप्यूटरों पर इस्तेमाल करें। संगठन के लाइसेंस की प्रति सीट कीमत भी यही है, कम से कम दो सीटों के साथ।
 
 # Home page, Editions section: a list item.
 # origin: ai

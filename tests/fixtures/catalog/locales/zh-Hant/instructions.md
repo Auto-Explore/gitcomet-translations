@@ -9,3 +9,4 @@ These notes apply to every surface. A change here needs approval from a Traditio
 - **Punctuation.** Full-width punctuation: ，。：；？！（）. Use 「」 for quotation marks and 『』 inside them. Keep ASCII punctuation inside code, paths and commands.
 - **Spacing.** Put one space between Chinese characters and Latin letters or digits.
 - **Buttons and menu items.** A verb or a short verb phrase, with no full stop.
+- **Names in the apps.** GitComet's menus, buttons and settings are in English until the apps are translated. Pages keep these names in English, in the same bold type.

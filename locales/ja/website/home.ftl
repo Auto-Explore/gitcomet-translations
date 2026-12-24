@@ -248,7 +248,7 @@ home-editions-month = €{ $price } / 月
 # $yearly: an amount in euros, such as 48.
 # $monthly: an amount in euros, such as 5.
 # origin: ai
-home-editions-personal-licence-costs-billed = Personalライセンスは年払いで€{ $yearly }、月払いで€{ $monthly }です（VAT別）。個人の作業にも仕事にも、最大5台のコンピューターで使えます。Organisationライセンスの1シートあたりの価格も同じで、最少2シートから購入できます。
+home-editions-personal-licence-costs-billed = 個人ライセンスは年払いで€{ $yearly }、月払いで€{ $monthly }です（VAT別）。個人の作業にも仕事にも、最大5台のコンピューターで使えます。組織ライセンスの1シートあたりの価格も同じで、最少2シートから購入できます。
 
 # Home page, Editions section: a list item.
 # origin: ai

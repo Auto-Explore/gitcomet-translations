@@ -248,7 +248,7 @@ home-editions-month = €{ $price } в месяц
 # $yearly: an amount in euros, such as 48.
 # $monthly: an amount in euros, such as 5.
 # origin: ai
-home-editions-personal-licence-costs-billed = Лицензия Personal стоит €{ $yearly } при оплате за год или €{ $monthly } при оплате помесячно, без НДС. Её можно использовать для личной и коммерческой работы на пяти компьютерах. Лицензии для организаций стоят столько же за место, минимум два места.
+home-editions-personal-licence-costs-billed = Личная лицензия стоит €{ $yearly } при оплате за год или €{ $monthly } при оплате помесячно, без НДС. Её можно использовать для личной и коммерческой работы на пяти компьютерах. Лицензии для организаций стоят столько же за место, минимум два места.
 
 # Home page, Editions section: a list item.
 # origin: ai

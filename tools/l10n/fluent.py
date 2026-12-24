@@ -103,6 +103,7 @@ class Entry:
         out = PatternInfo()
         out.merge(self.info)
         for info in self.attribute_info.values():
+            out.text.append("\n")  # The last word of one pattern does not join the first of the next.
             out.merge(info)
         return out
 

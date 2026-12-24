@@ -1,7 +1,7 @@
 # Videos page: the browser title, the description for search engines and the page's name in the breadcrumb.
 # origin: ai
 videos-page = GitCometの動画 | Gitワークフローを実際に見る
-    .description = stage、merge conflict、rebase、cherry-pick、worktree、差分、そしてGitComet Proのプルリクエストレビューを紹介する、解説付きの短いデモ動画です。
+    .description = GitCometの短いデモ動画です。stage、merge conflict、rebase、cherry-pick、worktree、差分、そしてGitComet Proのプルリクエストレビューを、文章の解説付きで紹介します。
     .breadcrumb = 動画
 
 # Videos page and video page: the small label above the heading.

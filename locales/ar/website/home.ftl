@@ -248,7 +248,7 @@ home-editions-month = €{ $price } شهريًا
 # $yearly: an amount in euros, such as 48.
 # $monthly: an amount in euros, such as 5.
 # origin: ai
-home-editions-personal-licence-costs-billed = تكلفة ترخيص Personal هي €{ $yearly } عند الفوترة سنويًا أو €{ $monthly } عند الفوترة شهريًا، غير شاملة ضريبة القيمة المضافة. يصلح للعمل الشخصي أو التجاري على خمسة أجهزة كحد أقصى. تراخيص المؤسسات بالسعر نفسه لكل مقعد، وبحد أدنى مقعدين.
+home-editions-personal-licence-costs-billed = تكلفة الترخيص الشخصي هي €{ $yearly } عند الفوترة سنويًا أو €{ $monthly } عند الفوترة شهريًا، غير شاملة ضريبة القيمة المضافة. يصلح للعمل الشخصي أو التجاري على خمسة أجهزة كحد أقصى. تراخيص المؤسسات بالسعر نفسه لكل مقعد، وبحد أدنى مقعدين.
 
 # Home page, Editions section: a list item.
 # origin: ai

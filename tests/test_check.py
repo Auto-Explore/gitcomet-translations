@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
 from l10n import check, fluent, status  # noqa: E402
+from l10n.guidance import ascii_word  # noqa: E402
 from l10n.repo import load  # noqa: E402
 
 SOURCE_FTL = """\
@@ -261,6 +262,10 @@ class SeededMistakes(unittest.TestCase):
         self.assertEqual(self.c.problems(), [])
         self.c.edit("locales/ja/desktop/settings.ftl", "GitHubに", "ギットハブに")
         self.assertFails("keep 'GitHub' exactly as written")
+
+    def test_protected_word_at_the_start_of_an_attribute_is_found(self):
+        entry = fluent.parse("home-page = Git GUI\n    .description = Git क्लाइंट\n").entries[0]
+        self.assertEqual(ascii_word("Git").findall(entry.all_info().plain_text), ["Git", "Git"])
 
     def test_a_term_the_language_lacks_is_named(self):  # F14
         self.c.edit("locales/ar/desktop/settings.ftl", "-brand-name = GitComet\n", "")
