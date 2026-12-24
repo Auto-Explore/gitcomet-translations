@@ -273,7 +273,7 @@
     "text_hash": "78eb8718e5e3"
   },
   "pro-forges-lead": {
-    "ai_hash": "7bb42bf82119",
+    "ai_hash": "f09de14733f4",
     "edited_by": [],
     "guidance_hash": "3ca7c3fd4f8b",
     "origin": "ai",
@@ -283,7 +283,7 @@
     "source_hash": "45f6fc3f31ae",
     "stale": false,
     "suggestion": null,
-    "text_hash": "7bb42bf82119"
+    "text_hash": "f09de14733f4"
   },
   "pro-forges-note": {
     "ai_hash": "443357d5b906",
@@ -884,7 +884,7 @@
     "text_hash": "6d23916369cc"
   },
   "pro-review-review-opens-inbox-pull": {
-    "ai_hash": "d5c6f8280eb1",
+    "ai_hash": "354cd4196471",
     "edited_by": [],
     "guidance_hash": "ae4a9945c282",
     "origin": "ai",
@@ -894,7 +894,7 @@
     "source_hash": "0c26ccae37c0",
     "stale": false,
     "suggestion": null,
-    "text_hash": "d5c6f8280eb1"
+    "text_hash": "354cd4196471"
   },
   "pro-review-title": {
     "ai_hash": "b34d8efa9592",

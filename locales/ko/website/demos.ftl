@@ -26,14 +26,14 @@ video-worktrees = worktree, 파일, 브랜치
 
 # Video “Travel Through Your History”, on its page and wherever it is shown. The search title is followed by “ | GitComet”.
 # origin: ai
-video-history = 기록을 거슬러 여행하기
-    .search-title = Git 병합 되돌리기와 시각적인 기록 탐색
-    .search-description = GitComet에서 Git 기록 보기를 전환하고, 기록을 유지하면서 잘못된 병합을 되돌리고, 이전 릴리스에서 hotfix 브랜치를 만듭니다.
-    .description = 기록 보기를 고르고, 기록을 유지하면서 잘못된 병합을 되돌리고, 이전 릴리스에서 hotfix 브랜치를 만듭니다. GitComet은 다른 worktree의 변경 사항도 로그에 바로 보여 줍니다.
-    .feature = 기록과 비교 기능 살펴보기
-    .step-1 = 기록 모드를 First-parent로 바꾸면 주 흐름을 따라가고, Merges only로 바꾸면 병합만 살펴보고, All branches로 바꾸면 전체 그래프를 볼 수 있습니다.
+video-history = 히스토리를 거슬러 여행하기
+    .search-title = Git 병합 되돌리기와 시각적인 히스토리 탐색
+    .search-description = GitComet에서 Git 히스토리 보기를 전환하고, 히스토리를 유지하면서 잘못된 병합을 되돌리고, 이전 릴리스에서 hotfix 브랜치를 만듭니다.
+    .description = 히스토리 보기를 고르고, 히스토리를 유지하면서 잘못된 병합을 되돌리고, 이전 릴리스에서 hotfix 브랜치를 만듭니다. GitComet은 다른 worktree의 변경 사항도 로그에 바로 보여 줍니다.
+    .feature = 히스토리와 비교 기능 살펴보기
+    .step-1 = 히스토리 모드를 First-parent로 바꾸면 주 흐름을 따라가고, Merges only로 바꾸면 병합만 살펴보고, All branches로 바꾸면 전체 그래프를 볼 수 있습니다.
     .step-2 = 잘못된 병합을 선택하고 R을 눌러 되돌립니다. main에 속한 부모를 유지할 주 흐름으로 선택합니다.
-    .step-3 = 되돌리기를 확인합니다. GitComet은 이전 기록을 그대로 두고 병합의 변경 사항을 취소하는 새 커밋을 만듭니다.
+    .step-3 = 되돌리기를 확인합니다. GitComet은 이전 히스토리를 그대로 두고 병합의 변경 사항을 취소하는 새 커밋을 만듭니다.
     .step-4 = 이전 릴리스의 커밋을 마우스 오른쪽 버튼으로 클릭하고 Create branch from this commit을 선택합니다. hotfix 브랜치의 이름을 정하고 체크아웃합니다.
     .step-5 = 로그에서 다른 worktree의 변경 사항을 선택하면 탭을 바꾸지 않고도 진행 중인 작업을 살펴볼 수 있습니다.
 
@@ -52,16 +52,16 @@ video-merge = 깔끔하게 해결하는 병합 충돌
 
 # Video “Rewrite History, Cleanly”, on its page and wherever it is shown. The search title is followed by “ | GitComet”.
 # origin: ai
-video-rebase = 기록을 깔끔하게 다시 쓰기
+video-rebase = 히스토리를 깔끔하게 다시 쓰기
     .search-title = Git 대화형 리베이스: 스쿼시, 순서 변경, 메시지 수정
     .search-description = GitComet의 대화형 리베이스로 브랜치를 정리합니다. fixup 커밋을 자동으로 합치고, 커밋을 끌어서 순서를 바꾸고, 불분명한 메시지를 고칩니다.
     .description = GitComet의 대화형 리베이스 편집기로 브랜치를 정리합니다. fixup 커밋을 대상 커밋에 합치고, 나머지 커밋의 순서를 바꾸고, 불분명한 커밋 메시지를 바꾼 다음 리베이스를 마칩니다.
-    .feature = 기록 다시 쓰기 살펴보기
+    .feature = 히스토리 다시 쓰기 살펴보기
     .step-1 = 커밋 작업 메뉴에서 기능 브랜치의 대화형 리베이스를 엽니다.
     .step-2 = autosquash로 fixup 커밋을 수정 대상 커밋에 합칩니다. 편집기에서 결과 순서를 검토합니다.
-    .step-3 = 브랜치 기록에 나타나기를 원하는 순서대로 커밋을 끌어다 놓습니다.
+    .step-3 = 브랜치 히스토리에 나타나기를 원하는 순서대로 커밋을 끌어다 놓습니다.
     .step-4 = 모호한 커밋 메시지에는 Reword를 선택하고 리베이스를 계속합니다. 입력 요청이 나타나면 내용을 잘 설명하는 메시지를 입력하고 저장합니다.
-    .step-5 = 완성된 브랜치 기록을 검토해 커밋의 순서와 이름이 의도한 대로인지 확인합니다.
+    .step-5 = 완성된 브랜치 히스토리를 검토해 커밋의 순서와 이름이 의도한 대로인지 확인합니다.
 
 # Video “Stage Only What Matters”, on its page and wherever it is shown. The search title is followed by “ | GitComet”.
 # origin: ai
@@ -74,7 +74,7 @@ video-staging = 중요한 것만 스테이징
     .step-2 = 의도한 다른 수정은 그대로 두고 남아 있던 디버그 줄을 버립니다.
     .step-3 = 스테이징된 수정 사항의 메시지를 작성하고 Ctrl+Enter를 눌러 그것만 커밋합니다.
     .step-4 = Alt+E를 눌러 남은 오타를 그 자리에서 고칩니다. Ctrl+S를 눌러 파일을 저장하고 diff로 돌아갑니다.
-    .step-5 = Space를 눌러 남은 변경 사항을 스테이징한 다음 따로 커밋합니다. 이제 기록에 목적이 분명한 커밋 두 개가 있습니다.
+    .step-5 = Space를 눌러 남은 변경 사항을 스테이징한 다음 따로 커밋합니다. 이제 히스토리에 목적이 분명한 커밋 두 개가 있습니다.
 
 # Video “Pick the Fix, Leave the Rest”, on its page and wherever it is shown. The search title is followed by “ | GitComet”.
 # origin: ai
@@ -145,13 +145,13 @@ video-difftastic = 줄이 아니라 코드를 비교
 video-auto-fetch = 새 소식을 놓치지 않는 자동 가져오기
     .search-title = 열린 모든 저장소의 자동 git fetch
     .search-description = 자동 가져오기를 켜면 GitComet이 열린 모든 저장소를 백그라운드에서 가져오므로 새 커밋이 각 탭에 나타납니다.
-    .description = 자동 가져오기를 켜면 GitComet이 열린 모든 저장소를 백그라운드에서 가져오므로 새 커밋이 각 탭에 나타납니다. GitComet 0.3.3에서는 이전 커밋의 메시지를 고치고, 리모트를 숨기고, 특정 브랜치의 기록만 보고, 브랜치를 worktree에서 열 수도 있습니다.
+    .description = 자동 가져오기를 켜면 GitComet이 열린 모든 저장소를 백그라운드에서 가져오므로 새 커밋이 각 탭에 나타납니다. GitComet 0.3.3에서는 이전 커밋의 메시지를 고치고, 리모트를 숨기고, 특정 브랜치의 히스토리만 보고, 브랜치를 worktree에서 열 수도 있습니다.
     .feature = 저장소 작업 살펴보기
     .step-1 = Ctrl+,를 눌러 Settings를 열고 Remotes를 선택한 다음 Automatically fetch repositories를 켭니다. 가져오기 사이의 간격을 분 단위로 정합니다.
     .step-2 = GitComet은 열린 모든 저장소를 백그라운드에서 가져오며 pull은 하지 않습니다. 저장소 탭마다 들어올 커밋 수가 표시되고, 사이드바에는 main이 얼마나 뒤처지고 앞서 있는지 표시됩니다.
     .step-3 = 세 커밋 전의 커밋을 선택하고 Commit details의 연필을 클릭합니다. 메시지의 오타를 고치고 Ctrl+Enter를 눌러 커밋을 업데이트합니다.
-    .step-4 = 사이드바에서 리모트를 마우스 오른쪽 버튼으로 클릭하고 Hide from history graph를 선택합니다. 그 리모트의 브랜치가 더 이상 기록에 나타나지 않습니다.
-    .step-5 = 브랜치를 마우스 오른쪽 버튼으로 클릭하고 Focus를 선택하면 그 브랜치의 기록만 표시됩니다. Stop focus를 선택하면 전체 그래프로 돌아갑니다.
+    .step-4 = 사이드바에서 리모트를 마우스 오른쪽 버튼으로 클릭하고 Hide from history graph를 선택합니다. 그 리모트의 브랜치가 더 이상 히스토리에 나타나지 않습니다.
+    .step-5 = 브랜치를 마우스 오른쪽 버튼으로 클릭하고 Focus를 선택하면 그 브랜치의 히스토리만 표시됩니다. Stop focus를 선택하면 전체 그래프로 돌아갑니다.
     .step-6 = 브랜치를 마우스 오른쪽 버튼으로 클릭하고 Open in new worktree를 선택한 다음 Enter를 눌러 추가합니다. 이미 worktree에 체크아웃된 브랜치라면 Open worktree를 선택해 바로 그 탭으로 이동합니다.
 
 # Video “Keep Your Hands on the Keyboard”, on its page and wherever it is shown. The search title is followed by “ | GitComet”.

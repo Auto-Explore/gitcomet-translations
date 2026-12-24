@@ -20,7 +20,7 @@ shot-command-palette = Ctrl-P로 연 GitComet 명령 팔레트
 
 # A screenshot.
 # origin: ai
-shot-history-graph = 브랜치 그래프가 그려지고 작성자 필터가 켜진 GitComet 커밋 기록
+shot-history-graph = 브랜치 그래프가 그려지고 작성자 필터가 켜진 GitComet 커밋 히스토리
 
 # A screenshot.
 # origin: ai
@@ -56,7 +56,7 @@ shot-markdown-mermaid = Mermaid 워크플로 다이어그램과 표가 있는 Ma
 
 # A screenshot.
 # origin: ai
-shot-theme-dark = 내장 GitComet Dark 테마에서 브랜치 사이드바, 커밋 그래프, 기록을 보여 주는 GitComet
+shot-theme-dark = 내장 GitComet Dark 테마에서 브랜치 사이드바, 커밋 그래프, 히스토리를 보여 주는 GitComet
 
 # A screenshot.
 # origin: ai

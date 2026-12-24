@@ -91,17 +91,17 @@
     "text_hash": "635e3c963535"
   },
   "compare-benchmark-lead": {
-    "ai_hash": "ca4fbeb85661",
+    "ai_hash": "d226d863937b",
     "edited_by": [],
     "guidance_hash": "232465ee629e",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
     "reviewed_by": [],
-    "source_hash": "2a3216d57b52",
+    "source_hash": "59cf3fe3d9e5",
     "stale": false,
     "suggestion": null,
-    "text_hash": "ca4fbeb85661"
+    "text_hash": "d226d863937b"
   },
   "compare-benchmark-note": {
     "ai_hash": "053261c5a993",
@@ -221,17 +221,17 @@
     "text_hash": "b145e9648ba1"
   },
   "compare-benchmark-what-we-measured": {
-    "ai_hash": "215f2c8fb705",
+    "ai_hash": "42340db68dfe",
     "edited_by": [],
     "guidance_hash": "98619f93cf18",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
     "reviewed_by": [],
-    "source_hash": "66b418a7366e",
+    "source_hash": "626c64fc7118",
     "stale": false,
     "suggestion": null,
-    "text_hash": "215f2c8fb705"
+    "text_hash": "42340db68dfe"
   },
   "compare-benchmark-what-we-timed": {
     "ai_hash": "59f644585642",

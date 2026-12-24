@@ -26,7 +26,7 @@
     "text_hash": "c3f99a02467e"
   },
   "linux-intro": {
-    "ai_hash": "1e277af529c5",
+    "ai_hash": "44d28f795888",
     "edited_by": [],
     "guidance_hash": "9a1329bb2a4b",
     "origin": "ai",
@@ -36,7 +36,7 @@
     "source_hash": "fceb815b9753",
     "stale": false,
     "suggestion": null,
-    "text_hash": "1e277af529c5"
+    "text_hash": "44d28f795888"
   },
   "linux-page": {
     "ai_hash": "a51354f804a9",
@@ -143,7 +143,7 @@
     "text_hash": "f32c3e46bcda"
   },
   "linux-reading-repository-size": {
-    "ai_hash": "d5e03cf4ef9d",
+    "ai_hash": "f526124367b5",
     "edited_by": [],
     "guidance_hash": "c2955fb7b43a",
     "origin": "ai",
@@ -153,7 +153,7 @@
     "source_hash": "43239f39d74f",
     "stale": false,
     "suggestion": null,
-    "text_hash": "d5e03cf4ef9d"
+    "text_hash": "f526124367b5"
   },
   "linux-reading-title": {
     "ai_hash": "2feb6fe82363",
@@ -182,7 +182,7 @@
     "text_hash": "109383e344db"
   },
   "linux-results-lead": {
-    "ai_hash": "24aa5e0077f1",
+    "ai_hash": "0026eba50226",
     "edited_by": [],
     "guidance_hash": "8e2085a34873",
     "origin": "ai",
@@ -192,7 +192,7 @@
     "source_hash": "477007717350",
     "stale": false,
     "suggestion": null,
-    "text_hash": "24aa5e0077f1"
+    "text_hash": "0026eba50226"
   },
   "linux-results-note": {
     "ai_hash": "882a899293c6",
@@ -273,7 +273,7 @@
     "text_hash": "260a7afe4274"
   },
   "linux-why-fast-renders-gpu": {
-    "ai_hash": "9371481eb68f",
+    "ai_hash": "d0d9513c88f8",
     "edited_by": [],
     "guidance_hash": "6873f348fa91",
     "origin": "ai",
@@ -283,10 +283,10 @@
     "source_hash": "2ed3019c7f01",
     "stale": false,
     "suggestion": null,
-    "text_hash": "9371481eb68f"
+    "text_hash": "d0d9513c88f8"
   },
   "linux-why-fast-streams": {
-    "ai_hash": "5adb03143234",
+    "ai_hash": "535bc0a17b4a",
     "edited_by": [],
     "guidance_hash": "d8427d138395",
     "origin": "ai",
@@ -296,7 +296,7 @@
     "source_hash": "b6ee35db66a4",
     "stale": false,
     "suggestion": null,
-    "text_hash": "5adb03143234"
+    "text_hash": "535bc0a17b4a"
   },
   "linux-why-fast-title": {
     "ai_hash": "443699841b83",

@@ -12,7 +12,7 @@ linux-heading = 직접 측정한 최고의 Linux용 Git GUI
 
 # Git GUIs on Linux page: the introduction under the heading.
 # origin: ai
-linux-intro = 2026년 4월 측정에서 Chromium 저장소의 기록을 볼 수 있게 되기까지 걸린 시간은 GitComet과 GitFiend가 공동으로 가장 짧았습니다. 최신 GitComet 테스트는 <a class="feature-inline-link" href="/compare/#benchmark">측정 결과를 보고 벤치마크를 직접 재현</a>해 볼 수 있습니다.
+linux-intro = 2026년 4월 측정에서 Chromium 저장소의 히스토리를 볼 수 있게 되기까지 걸린 시간은 GitComet과 GitFiend가 공동으로 가장 짧았습니다. 최신 GitComet 테스트는 <a class="feature-inline-link" href="/compare/#benchmark">측정 결과를 보고 벤치마크를 직접 재현</a>해 볼 수 있습니다.
 
 # Git GUIs on Linux page, Results section: the small label above the section heading.
 # origin: ai
@@ -24,7 +24,7 @@ linux-results-title = 클라이언트 열 개, 저장소 하나
 
 # Git GUIs on Linux page, Results section: the introduction.
 # origin: ai
-linux-results-lead = 모든 클라이언트에 같은 컴퓨터의 같은 로컬 복제본을 주고, 실행한 시점부터 기록을 살펴볼 수 있을 때까지의 시간을 쟀습니다. 최대 메모리도 같은 구간에서 기록했습니다.
+linux-results-lead = 모든 클라이언트에 같은 컴퓨터의 같은 로컬 복제본을 주고, 실행한 시점부터 히스토리를 살펴볼 수 있을 때까지의 시간을 쟀습니다. 최대 메모리도 같은 구간에서 기록했습니다.
 
 # Git GUIs on Linux page, Results section: a note.
 # origin: ai
@@ -41,7 +41,7 @@ linux-reading-title = 워크플로에 맞는 Linux 클라이언트 고르기
 # Git GUIs on Linux page, Reading it section: a card, its title and its text.
 # origin: ai
 linux-reading-repository-size = 저장소 크기
-    .body = 커밋이 백만 개인 저장소는 기록 탐색 성능을 시험합니다. 추적하지 않는 파일이 많은 저장소에서는 상태 업데이트가 일상 작업에서 더 느린 부분일 수 있습니다.
+    .body = 커밋이 백만 개인 저장소는 히스토리 탐색 성능을 시험합니다. 추적하지 않는 파일이 많은 저장소에서는 상태 업데이트가 일상 작업에서 더 느린 부분일 수 있습니다.
 
 # Git GUIs on Linux page, Reading it section: a card, its title and its text.
 # origin: ai
@@ -74,12 +74,12 @@ linux-why-fast-reads-git-directly = Git을 직접 읽습니다
 # Git GUIs on Linux page, Why section: a card, its title and its text.
 # origin: ai
 linux-why-fast-renders-gpu = GPU로 그립니다
-    .body = 인터페이스는 GPU가 그립니다. GitComet은 스크롤할 때 기록 목록에서 보이는 행만 렌더링합니다.
+    .body = 인터페이스는 GPU가 그립니다. GitComet은 스크롤할 때 히스토리 목록에서 보이는 행만 렌더링합니다.
 
 # Git GUIs on Linux page, Why section: a card, its title and its text.
 # origin: ai
 linux-why-fast-streams = 스트리밍합니다
-    .body = 기록을 페이지 단위로 불러오고 탐색이 진행되는 동안에도 화면에 표시하므로, 저장소를 모두 읽기 전에도 창을 사용할 수 있습니다.
+    .body = 히스토리를 페이지 단위로 불러오고 탐색이 진행되는 동안에도 화면에 표시하므로, 저장소를 모두 읽기 전에도 창을 사용할 수 있습니다.
 
 # Git GUIs on Linux page, FAQ section: the section heading.
 # origin: ai

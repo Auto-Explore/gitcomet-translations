@@ -12,7 +12,7 @@ features-heading = Gitのワークフローのすべてを1か所に
 
 # Features page: the introduction under the heading.
 # origin: ai
-features-intro = GitCometは、Rustで書かれたデスクトップ向けGitクライアントです。<a class="feature-inline-link" href="https://github.com/GitoxideLabs/gitoxide" target="_blank" rel="noreferrer noopener">gitoxide</a>でリポジトリを直接読み、GPUで描画し、リポジトリの閲覧と編集はすべてお使いのマシン上で行います。fetch、pull、pushには、設定済みのremoteを使います。
+features-intro = GitCometは、Rustで書かれたデスクトップ向けGitクライアントです。<a class="feature-inline-link" href="https://github.com/GitoxideLabs/gitoxide" target="_blank" rel="noreferrer noopener">gitoxide</a>でリポジトリを直接読み、GPUで描画し、リポジトリの閲覧と編集はすべてお使いのマシン上で行います。fetch、pull、pushには、設定済みのリモートを使います。
 
 # Features page: a note.
 # origin: ai
@@ -125,7 +125,7 @@ features-history-rendered-commit-graph = commitグラフ
 # Features page, History section: a card, its title and its text.
 # origin: ai
 features-history-filter-down-change-want = 探している変更まで絞り込む
-    .body = 件名、作成者、SHAの先頭部分で履歴全体を検索でき、大文字と小文字の区別、単語単位、正規表現も使えます。選んだbranchやremoteだけに絞ったり、グラフからremoteを隠したり、作成者やファイルで絞り込んだりできます。ツール用や管理用のrefは標準では非表示で、Settingsで変更できます。<a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/history-and-head/#filter-and-inspect-history" target="_blank" rel="noreferrer noopener">履歴の絞り込み方</a>をご覧ください。
+    .body = 件名、作成者、SHAの先頭部分で履歴全体を検索でき、大文字と小文字の区別、単語単位、正規表現も使えます。選んだbranchやリモートだけに絞ったり、グラフからリモートを隠したり、作成者やファイルで絞り込んだりできます。ツール用や管理用のrefは標準では非表示で、Settingsで変更できます。<a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/history-and-head/#filter-and-inspect-history" target="_blank" rel="noreferrer noopener">履歴の絞り込み方</a>をご覧ください。
 
 # Features page, History section: a card, its title and its text.
 # origin: ai
@@ -174,8 +174,8 @@ features-repository-title = 描きやすい部分だけでなく、Gitのすべ�
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
-features-repository-branches-remotes-tags = branch、remote、tag
-    .body = 作業に取り込む前に、branchを比較できます。サイドバーで右クリックして、比較、merge、squash、rebaseを選びます。checkoutせずにbranchをfast-forwardしたりpushしたりもできます。upstreamとremoteのURLの管理、merge済みbranchの整理、軽量tagや注釈付きtagの作成にも対応しています。
+features-repository-branches-remotes-tags = branch、リモート、tag
+    .body = 作業に取り込む前に、branchを比較できます。サイドバーで右クリックして、比較、merge、squash、rebaseを選びます。checkoutせずにbranchをfast-forwardしたりpushしたりもできます。upstreamとリモートのURLの管理、merge済みbranchの整理、軽量tagや注釈付きtagの作成にも対応しています。
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
@@ -190,7 +190,7 @@ features-repository-worktrees = worktree
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
 features-repository-submodules = submodule
-    .body = submoduleには差分の概要とインライン差分が表示され、submoduleのコマンドは実行前に信頼するかどうかを確認します。checkout、pull、mergeの後、各submoduleは親が記録しているcommitに移動します。submoduleのremoteにないcommitを公開してしまうpushは止まります。GitCometが<a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/submodules/#keep-submodules-in-step-with-the-parent" target="_blank" rel="noreferrer noopener">submoduleを同期させる仕組み</a>をご覧ください。
+    .body = submoduleには差分の概要とインライン差分が表示され、submoduleのコマンドは実行前に信頼するかどうかを確認します。checkout、pull、mergeの後、各submoduleは親が記録しているcommitに移動します。submoduleのリモートにないcommitを公開してしまうpushは止まります。GitCometが<a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/submodules/#keep-submodules-in-step-with-the-parent" target="_blank" rel="noreferrer noopener">submoduleを同期させる仕組み</a>をご覧ください。
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai

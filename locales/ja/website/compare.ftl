@@ -25,12 +25,12 @@ compare-benchmark-title = GitCometがChromiumを開くのにかかる時間は�
 
 # Comparison page: the introduction.
 # $version: a version, such as v0.3.4.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # $count: how many runs were measured.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # origin: ai
-compare-benchmark-lead = Linuxでの{ $count }回の起動で、GitComet { $version }が履歴と作業ツリーのステータスを読み込む時間の中央値は<strong>{ $time }</strong>でした。リポジトリには{ $commits }件のcommitと{ $files }件の追跡対象エントリがあります。
+compare-benchmark-lead = Linuxでの{ $count }回の起動で、GitComet { $version }が履歴と作業ツリーのステータスを読み込む時間の中央値は<strong>{ $seconds }秒</strong>でした。リポジトリには{ $commits }件のcommitと{ $files }件の追跡対象エントリがあります。
 
 # Comparison page: a card, its title and its text.
 # origin: ai
@@ -39,10 +39,10 @@ compare-benchmark-what-we-timed = 計測した区間
 
 # Comparison page: a card, its title and its text.
 # $range: the shortest and longest time with its unit.
-# $memory: an amount of memory with its unit.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
 compare-benchmark-what-we-measured = 計測した内容
-    .body = 起動時間は{ $range }でした。準備完了時の常駐メモリの中央値は{ $memory }です。このLinuxのRSSの値には、常駐しているファイルマッピングと共有ページが含まれます。最大メモリや専有メモリの値は異なることがあります。
+    .body = 起動時間は{ $range }でした。準備完了時の常駐メモリの中央値は{ $residentGiB } GiBです。このLinuxのRSSの値には、常駐しているファイルマッピングと共有ページが含まれます。最大メモリや専有メモリの値は異なることがあります。
 
 # Comparison page: a card, its title and its text.
 # $cpu: the name of a processor.

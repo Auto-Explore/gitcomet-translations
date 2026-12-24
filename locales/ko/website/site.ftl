@@ -6,7 +6,7 @@ site-page = GitComet | Linux, macOS, Windows용 빠른 오픈 소스 Git GUI
 # The description of the picture shown when a page is shared, and of the one for GitComet Pro. The words in the picture are English.
 # origin: ai
 site-social-image =
-    .free = GitComet 0.3.0의 커밋 기록과 영어 문구 "Every change. In clear view."
+    .free = GitComet 0.3.0의 커밋 히스토리와 영어 문구 "Every change. In clear view."
     .pro = GitComet Pro의 풀 리퀘스트 리뷰 화면과 영어 문구 "Review every pull request from your desktop", 금색 PRO 배지
 
 # For search engines: what GitComet needs.

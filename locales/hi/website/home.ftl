@@ -45,9 +45,9 @@ home-demo-expanded-gitcomet-demo-video-label = बड़ा किया गय�
 home-resources-title = GitComet आपको क्या देता है
 
 # Home page: a heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-home-resources-chromium = Chromium सिर्फ़ { $time } में
+home-resources-chromium = Chromium सिर्फ़ { $seconds } सेकंड में
 
 # Home page: text.
 # $version: a version, such as v0.3.4.

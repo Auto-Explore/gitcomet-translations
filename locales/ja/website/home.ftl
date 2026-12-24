@@ -45,9 +45,9 @@ home-demo-expanded-gitcomet-demo-video-label = 拡大したGitCometのデモ動�
 home-resources-title = GitCometでできること
 
 # Home page: a heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-home-resources-chromium = Chromiumが{ $time }で開く
+home-resources-chromium = Chromiumが{ $seconds }秒で開く
 
 # Home page: text.
 # $version: a version, such as v0.3.4.
@@ -205,7 +205,7 @@ home-editions-full-local-first-desktop = ローカルファーストのデスク
 
 # Home page, Editions section: a list item.
 # origin: ai
-home-editions-git-remotes-pull-push = Gitのremote、pull/push、stage、commit
+home-editions-git-remotes-pull-push = Gitのリモート、pull/push、stage、commit
 
 # Home page, Editions section: a list item.
 # origin: ai

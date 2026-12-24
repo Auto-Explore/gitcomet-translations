@@ -22,11 +22,11 @@ compare-benchmark-title = How long does GitComet take to open Chromium?
 
 # Comparison page: the introduction.
 # $version: a version, such as v0.3.4.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # $count: how many runs were measured.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
-compare-benchmark-lead = GitComet { $version } loaded history and working tree status in a median <strong>{ $time }</strong> across { $count } launches on Linux. The checkout contained { $commits } commits and { $files } tracked entries.
+compare-benchmark-lead = GitComet { $version } loaded history and working tree status in a median <strong>{ $seconds } s</strong> across { $count } launches on Linux. The checkout contained { $commits } commits and { $files } tracked entries.
 
 # Comparison page: a card, its title and its text.
 compare-benchmark-what-we-timed = What we timed
@@ -34,9 +34,9 @@ compare-benchmark-what-we-timed = What we timed
 
 # Comparison page: a card, its title and its text.
 # $range: the shortest and longest time with its unit.
-# $memory: an amount of memory with its unit.
+# $residentGiB: an amount of memory, such as 1.05.
 compare-benchmark-what-we-measured = What we measured
-    .body = Launch times ranged from { $range }. Median resident memory at readiness was { $memory }. This Linux RSS reading includes resident file mappings and shared pages. Peak and private memory can differ.
+    .body = Launch times ranged from { $range }. Median resident memory at readiness was { $residentGiB } GiB. This Linux RSS reading includes resident file mappings and shared pages. Peak and private memory can differ.
 
 # Comparison page: a card, its title and its text.
 # $cpu: the name of a processor.

@@ -390,7 +390,7 @@
     "text_hash": "f90e095ff694"
   },
   "home-editions-worktrees-branching-git-flow": {
-    "ai_hash": "46cd6ad35561",
+    "ai_hash": "ba69305abc19",
     "edited_by": [],
     "guidance_hash": "365bfd0acc79",
     "origin": "ai",
@@ -400,7 +400,7 @@
     "source_hash": "129c9033bf0f",
     "stale": false,
     "suggestion": null,
-    "text_hash": "46cd6ad35561"
+    "text_hash": "ba69305abc19"
   },
   "home-hero-explore-features": {
     "ai_hash": "81d85923fc04",
@@ -455,7 +455,7 @@
     "text_hash": "b9043f5b224b"
   },
   "home-page": {
-    "ai_hash": "a0c2b5976538",
+    "ai_hash": "282a25abfdef",
     "edited_by": [],
     "guidance_hash": "e08e6380f180",
     "origin": "ai",
@@ -465,7 +465,7 @@
     "source_hash": "67c751719693",
     "stale": false,
     "suggestion": null,
-    "text_hash": "a0c2b5976538"
+    "text_hash": "282a25abfdef"
   },
   "home-pro-demo-explore-all-pro-features": {
     "ai_hash": "4f49f8a27f56",
@@ -585,7 +585,7 @@
     "text_hash": "304fa3dc68f8"
   },
   "home-rebase-title": {
-    "ai_hash": "dd5b303def77",
+    "ai_hash": "34227ffe54dc",
     "edited_by": [],
     "guidance_hash": "4cb0089496dd",
     "origin": "ai",
@@ -595,20 +595,20 @@
     "source_hash": "33459cbddecd",
     "stale": false,
     "suggestion": null,
-    "text_hash": "dd5b303def77"
+    "text_hash": "34227ffe54dc"
   },
   "home-resources-chromium": {
-    "ai_hash": "19a22efa25d7",
+    "ai_hash": "d25fce2a4674",
     "edited_by": [],
     "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
     "reviewed_by": [],
-    "source_hash": "0ded84c7dfcf",
+    "source_hash": "a4d45011e940",
     "stale": false,
     "suggestion": null,
-    "text_hash": "19a22efa25d7"
+    "text_hash": "d25fce2a4674"
   },
   "home-resources-compare-base-local-remote": {
     "ai_hash": "0b1b8877688e",
@@ -624,7 +624,7 @@
     "text_hash": "0b1b8877688e"
   },
   "home-resources-median-time-load-history": {
-    "ai_hash": "2f80a83e62e4",
+    "ai_hash": "c30ae1d0b8cb",
     "edited_by": [],
     "guidance_hash": "6873f348fa91",
     "origin": "ai",
@@ -634,7 +634,7 @@
     "source_hash": "513f79e6516c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "2f80a83e62e4"
+    "text_hash": "c30ae1d0b8cb"
   },
   "home-resources-resolve-conflicts-side-by": {
     "ai_hash": "b2188788fd6d",

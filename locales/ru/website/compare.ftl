@@ -25,12 +25,12 @@ compare-benchmark-title = Сколько времени GitComet открыва�
 
 # Comparison page: the introduction.
 # $version: a version, such as v0.3.4.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # $count: how many runs were measured.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # origin: ai
-compare-benchmark-lead = GitComet { $version } загружал историю и состояние рабочего каталога за <strong>{ $time }</strong> (медиана, число запусков в Linux: { $count }). В локальной копии было коммитов: { $commits }, отслеживаемых записей: { $files }.
+compare-benchmark-lead = GitComet { $version } загружал историю и состояние рабочего каталога за <strong>{ $seconds } с</strong> (медиана, число запусков в Linux: { $count }). В локальной копии было коммитов: { $commits }, отслеживаемых записей: { $files }.
 
 # Comparison page: a card, its title and its text.
 # origin: ai
@@ -39,10 +39,10 @@ compare-benchmark-what-we-timed = Что мы засекали
 
 # Comparison page: a card, its title and its text.
 # $range: the shortest and longest time with its unit.
-# $memory: an amount of memory with its unit.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
 compare-benchmark-what-we-measured = Что мы измеряли
-    .body = Время запуска: { $range }. Медиана резидентной памяти в момент готовности: { $memory }. Это значение RSS в Linux включает резидентные отображения файлов и общие страницы. Пиковая и частная память могут отличаться.
+    .body = Время запуска: { $range }. Медиана резидентной памяти в момент готовности: { $residentGiB } ГиБ. Это значение RSS в Linux включает резидентные отображения файлов и общие страницы. Пиковая и частная память могут отличаться.
 
 # Comparison page: a card, its title and its text.
 # $cpu: the name of a processor.

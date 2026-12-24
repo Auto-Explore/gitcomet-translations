@@ -22,19 +22,19 @@ large-repositories-watch-history-search = इतिहास में खोज
 large-repositories-chromium-kicker = Chromium · { $date }
 
 # Large repositories page: the section heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-large-repositories-chromium-title = Linux पर इतिहास और स्थिति दिखने तक { $time }
+large-repositories-chromium-title = Linux पर इतिहास और स्थिति दिखने तक { $seconds } सेकंड
 
 # Large repositories page: the introduction.
 # $version: a version, such as v0.3.4.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # $count: how many runs were measured.
-# $time: a measured time with its unit, such as 1.05 s.
-# $memory: an amount of memory with its unit.
+# $seconds: a measured time in seconds, such as 1.05.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
-large-repositories-chromium-lead = GitComet { $version } ने { $commits } commit और { $files } ट्रैक की गई एंट्री वाली Chromium repository खोली। वॉर्म कैश के साथ { $count } बार शुरू करने का मध्यिका समय { $time } था, और तैयार होने पर मध्यिका रेज़िडेंट मेमोरी { $memory } थी। <a class="feature-inline-link" href="/compare/#benchmark">हार्डवेयर, मूल नमूने और बेंचमार्क स्क्रिप्ट देखें</a>।
+large-repositories-chromium-lead = GitComet { $version } ने { $commits } commit और { $files } ट्रैक की गई एंट्री वाली Chromium repository खोली। वॉर्म कैश के साथ { $count } बार शुरू करने का मध्यिका समय { $seconds } सेकंड था, और तैयार होने पर मध्यिका रेज़िडेंट मेमोरी { $residentGiB } GiB थी। <a class="feature-inline-link" href="/compare/#benchmark">हार्डवेयर, मूल नमूने और बेंचमार्क स्क्रिप्ट देखें</a>।
 
 # Large repositories page: the caption of a screenshot.
 # origin: ai

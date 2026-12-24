@@ -22,19 +22,19 @@ large-repositories-watch-history-search = 觀看歷史搜尋
 large-repositories-chromium-kicker = Chromium · { $date }
 
 # Large repositories page: the section heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-large-repositories-chromium-title = 在 Linux 上 { $time } 即可顯示歷史和狀態
+large-repositories-chromium-title = 在 Linux 上 { $seconds } 秒即可顯示歷史和狀態
 
 # Large repositories page: the introduction.
 # $version: a version, such as v0.3.4.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # $count: how many runs were measured.
-# $time: a measured time with its unit, such as 1.05 s.
-# $memory: an amount of memory with its unit.
+# $seconds: a measured time in seconds, such as 1.05.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
-large-repositories-chromium-lead = GitComet { $version } 開啟了一個包含 { $commits } 個提交和 { $files } 個已追蹤項目的 Chromium 本機版本庫。在 { $count } 次熱快取啟動中，時間中位數為 { $time }，就緒時常駐記憶體的中位數為 { $memory }。<a class="feature-inline-link" href="/compare/#benchmark">查看硬體、原始樣本和效能測試指令碼</a>。
+large-repositories-chromium-lead = GitComet { $version } 開啟了一個包含 { $commits } 個提交和 { $files } 個已追蹤項目的 Chromium 本機版本庫。在 { $count } 次熱快取啟動中，時間中位數為 { $seconds } 秒，就緒時常駐記憶體的中位數為 { $residentGiB } GiB。<a class="feature-inline-link" href="/compare/#benchmark">查看硬體、原始樣本和效能測試指令碼</a>。
 
 # Large repositories page: the caption of a screenshot.
 # origin: ai

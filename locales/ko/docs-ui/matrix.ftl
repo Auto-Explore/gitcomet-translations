@@ -99,7 +99,7 @@ matrix-review-tools = 리뷰 도구
 
 # An area: merging a pull request and what happens to its branch.
 # origin: ai
-matrix-merge-and-history = 병합과 기록
+matrix-merge-and-history = 병합과 히스토리
 
 # An area: a stack is a chain of pull requests where each one builds on the one below. PR means pull request.
 # origin: ai

@@ -1,7 +1,7 @@
 # Home page: the browser title and the description for search engines.
 # origin: ai
 home-page = GitComet | Linux, macOS, Windows용 오픈 소스 Git GUI
-    .description = 방대한 Git 기록을 살펴보고, 줄 단위로 스테이징하고, 3방향 충돌을 로컬에서 해결하십시오. GitComet은 Linux, macOS, Windows용 무료 데스크톱 Git GUI입니다.
+    .description = 방대한 Git 히스토리를 살펴보고, 줄 단위로 스테이징하고, 3방향 충돌을 로컬에서 해결하십시오. GitComet은 Linux, macOS, Windows용 무료 데스크톱 Git GUI입니다.
 
 # Home page: the page heading.
 # origin: ai
@@ -45,15 +45,15 @@ home-demo-expanded-gitcomet-demo-video-label = 확대한 GitComet 데모 동영�
 home-resources-title = GitComet으로 할 수 있는 일
 
 # Home page: a heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-home-resources-chromium = Chromium을 { $time } 만에
+home-resources-chromium = Chromium을 { $seconds }초 만에
 
 # Home page: text.
 # $version: a version, such as v0.3.4.
 # $count: how many runs were measured.
 # origin: ai
-home-resources-median-time-load-history = Linux의 GitComet { $version }에서 기록과 상태를 불러오는 데 걸린 시간의 중앙값입니다. <a class="feature-inline-link" href="/compare/#benchmark">측정 { $count }회 결과 보기</a>.
+home-resources-median-time-load-history = Linux의 GitComet { $version }에서 히스토리와 상태를 불러오는 데 걸린 시간의 중앙값입니다. <a class="feature-inline-link" href="/compare/#benchmark">측정 { $count }회 결과 보기</a>.
 
 # Home page: a heading.
 # origin: ai
@@ -114,7 +114,7 @@ home-rebase-kicker = 대화형 리베이스
 
 # Home page, Interactive rebase section: the section heading.
 # origin: ai
-home-rebase-title = 드래그로 다시 쓰는 기록
+home-rebase-title = 드래그로 다시 쓰는 히스토리
 
 # Home page, Interactive rebase section: the introduction.
 # origin: ai
@@ -209,7 +209,7 @@ home-editions-git-remotes-pull-push = Git 리모트, pull/push, 스테이징, �
 
 # Home page, Editions section: a list item.
 # origin: ai
-home-editions-worktrees-branching-git-flow = worktree, 브랜치, Git Flow, 전체 기록
+home-editions-worktrees-branching-git-flow = worktree, 브랜치, Git Flow, 전체 히스토리
 
 # Home page, Editions section: a list item.
 # origin: ai

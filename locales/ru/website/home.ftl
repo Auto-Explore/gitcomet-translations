@@ -45,9 +45,9 @@ home-demo-expanded-gitcomet-demo-video-label = Увеличенное демон
 home-resources-title = Что даёт вам GitComet
 
 # Home page: a heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-home-resources-chromium = Chromium за { $time }
+home-resources-chromium = Chromium за { $seconds } с
 
 # Home page: text.
 # $version: a version, such as v0.3.4.

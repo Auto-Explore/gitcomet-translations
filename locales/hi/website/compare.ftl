@@ -25,12 +25,12 @@ compare-benchmark-title = GitComet को Chromium खोलने में क
 
 # Comparison page: the introduction.
 # $version: a version, such as v0.3.4.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # $count: how many runs were measured.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # origin: ai
-compare-benchmark-lead = Linux पर { $count } बार चलाने पर GitComet { $version } ने इतिहास और working tree की स्थिति लोड करने में <strong>{ $time }</strong> का median समय लिया। Repository में { $commits } commits और { $files } tracked entries थीं।
+compare-benchmark-lead = Linux पर { $count } बार चलाने पर GitComet { $version } ने इतिहास और working tree की स्थिति लोड करने में <strong>{ $seconds } सेकंड</strong> का median समय लिया। Repository में { $commits } commits और { $files } tracked entries थीं।
 
 # Comparison page: a card, its title and its text.
 # origin: ai
@@ -39,10 +39,10 @@ compare-benchmark-what-we-timed = हमने कौन-सा समय मा
 
 # Comparison page: a card, its title and its text.
 # $range: the shortest and longest time with its unit.
-# $memory: an amount of memory with its unit.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
 compare-benchmark-what-we-measured = हमने क्या मापा
-    .body = शुरू होने का समय { $range } के बीच रहा। तैयार होने पर resident memory का median { $memory } था। Linux के इस RSS आँकड़े में resident file mappings और साझा pages शामिल हैं। अधिकतम और निजी memory अलग हो सकती है।
+    .body = शुरू होने का समय { $range } के बीच रहा। तैयार होने पर resident memory का median { $residentGiB } GiB था। Linux के इस RSS आँकड़े में resident file mappings और साझा pages शामिल हैं। अधिकतम और निजी memory अलग हो सकती है।
 
 # Comparison page: a card, its title and its text.
 # $cpu: the name of a processor.

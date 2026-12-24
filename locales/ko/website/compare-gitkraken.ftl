@@ -28,7 +28,7 @@ compare-gitkraken-speed-title = Chromium 저장소에서 본 GitComet과 GitKrak
 
 # GitKraken comparison, Measured section: the introduction.
 # origin: ai
-compare-gitkraken-speed-lead = 2026년 4월 Linux 테스트에서 Chromium 기록을 살펴볼 수 있게 되기까지 GitComet v0.1.6은 약 1초, GitKraken v11.10.0은 25초가 걸렸습니다. GitFiend도 약 1초 만에 열렸습니다.
+compare-gitkraken-speed-lead = 2026년 4월 Linux 테스트에서 Chromium 히스토리를 살펴볼 수 있게 되기까지 GitComet v0.1.6은 약 1초, GitKraken v11.10.0은 25초가 걸렸습니다. GitFiend도 약 1초 만에 열렸습니다.
 
 # GitKraken comparison, Measured section: a note.
 # $version: a version, such as v0.3.4.
@@ -56,7 +56,7 @@ compare-gitkraken-differences-local-git-connected-features = 로컬 Git과 연�
 # GitKraken comparison, Differences section: a card, its title and its text.
 # origin: ai
 compare-gitkraken-differences-implementation = 구현
-    .body = GitComet은 Rust, gitoxide, GPU로 렌더링하는 인터페이스를 사용합니다. 성능을 평가하려면 <a href="/git-gui-for-large-repositories/">자신의 저장소에서 기록, 상태, diff</a>를 확인해 보십시오.
+    .body = GitComet은 Rust, gitoxide, GPU로 렌더링하는 인터페이스를 사용합니다. 성능을 평가하려면 <a href="/git-gui-for-large-repositories/">자신의 저장소에서 히스토리, 상태, diff</a>를 확인해 보십시오.
 
 # GitKraken comparison, Differences section: a card, its title and its text.
 # origin: ai
@@ -120,7 +120,7 @@ compare-gitkraken-question-gitcomet-free-alternative-gitkraken = GitComet은 Git
 # GitKraken comparison, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
 compare-gitkraken-question-gitcomet-faster-than-gitkraken = GitComet이 GitKraken보다 빠릅니까?
-    .answer = 2026년 4월 Linux 비교에서 Chromium 기록을 살펴볼 수 있게 되기까지 GitComet v0.1.6은 약 1초, GitKraken v11.10.0은 25초가 걸렸습니다. 이 결과는 해당 버전과 해당 저장소에만 적용됩니다.
+    .answer = 2026년 4월 Linux 비교에서 Chromium 히스토리를 살펴볼 수 있게 되기까지 GitComet v0.1.6은 약 1초, GitKraken v11.10.0은 25초가 걸렸습니다. 이 결과는 해당 버전과 해당 저장소에만 적용됩니다.
 
 # GitKraken comparison, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai

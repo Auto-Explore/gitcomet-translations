@@ -117,7 +117,7 @@
     "text_hash": "a19dc13bcfef"
   },
   "features-history-filter-down-change-want": {
-    "ai_hash": "b7ffd1f9be16",
+    "ai_hash": "dde82c3d51c6",
     "edited_by": [],
     "guidance_hash": "1937e806529e",
     "origin": "ai",
@@ -127,7 +127,7 @@
     "source_hash": "4dccafad3528",
     "stale": false,
     "suggestion": null,
-    "text_hash": "b7ffd1f9be16"
+    "text_hash": "dde82c3d51c6"
   },
   "features-history-kicker": {
     "ai_hash": "94b842360f3f",
@@ -182,7 +182,7 @@
     "text_hash": "f9f09f5afe8b"
   },
   "features-intro": {
-    "ai_hash": "7f86a3f7b185",
+    "ai_hash": "eb7f147cc9fe",
     "edited_by": [],
     "guidance_hash": "08d0bd671274",
     "origin": "ai",
@@ -192,7 +192,7 @@
     "source_hash": "6e18ea6fdd84",
     "stale": false,
     "suggestion": null,
-    "text_hash": "7f86a3f7b185"
+    "text_hash": "eb7f147cc9fe"
   },
   "features-note": {
     "ai_hash": "c98ebf96ecd9",
@@ -351,7 +351,7 @@
     "text_hash": "08b668c4d13c"
   },
   "features-repository-branches-remotes-tags": {
-    "ai_hash": "e0b848b4558a",
+    "ai_hash": "0bd2c545276b",
     "edited_by": [],
     "guidance_hash": "bce6a5d1a177",
     "origin": "ai",
@@ -361,7 +361,7 @@
     "source_hash": "580a4c7ca50c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "e0b848b4558a"
+    "text_hash": "0bd2c545276b"
   },
   "features-repository-clone-progress-can-cancel": {
     "ai_hash": "4a3170fe238c",
@@ -455,7 +455,7 @@
     "text_hash": "c5d2f22cc02a"
   },
   "features-repository-submodules": {
-    "ai_hash": "96f02d9874d4",
+    "ai_hash": "9503a54e616f",
     "edited_by": [],
     "guidance_hash": "f3a4912b675f",
     "origin": "ai",
@@ -465,7 +465,7 @@
     "source_hash": "72c33bb868f5",
     "stale": false,
     "suggestion": null,
-    "text_hash": "96f02d9874d4"
+    "text_hash": "9503a54e616f"
   },
   "features-repository-title": {
     "ai_hash": "915aee087910",

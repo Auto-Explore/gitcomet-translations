@@ -1,7 +1,7 @@
 ---
 title: "はじめに"
 navTitle: "はじめに"
-description: "GitCometをインストールし、リポジトリの閲覧、細かなステージ、履歴の操作、差分・mergeツール、ショートカット、テーマ、トラブルシューティングについて学びます。"
+description: "GitCometをインストールし、リポジトリの閲覧、細かい単位でのstage、履歴の操作、差分・mergeツール、ショートカット、テーマ、トラブルシューティングについて学びます。"
 section: Introduction
 sectionTitle: "はじめに"
 sectionOrder: 1
@@ -11,7 +11,7 @@ origin: ai
 
 GitCometは、Linux、macOS、Windows向けのオープンソースのデスクトップGitクライアントです。リポジトリの履歴の閲覧、変更の確認とstage、commitの作成、branchの管理、conflictの解決に使えます。
 
-デスクトップでの作業はローカルで行われ、GitCometのアカウントは必要ありません。fetch、pull、pushは、設定したGitのremoteに接続します。オープンソース版は個人利用でも商用利用でも無料です。
+デスクトップでの作業はローカルで行われ、GitCometのアカウントは必要ありません。fetch、pull、pushは、設定したGitのリモートに接続します。オープンソース版は個人利用でも商用利用でも無料です。
 
 ## ここから始める
 

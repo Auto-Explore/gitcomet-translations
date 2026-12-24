@@ -25,24 +25,24 @@ compare-benchmark-title = GitComet이 Chromium을 여는 데 얼마나 걸립니
 
 # Comparison page: the introduction.
 # $version: a version, such as v0.3.4.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # $count: how many runs were measured.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # origin: ai
-compare-benchmark-lead = Linux에서 { $count }회 실행했을 때 GitComet { $version }에서 기록과 작업 폴더 상태를 불러오는 시간의 중앙값은 <strong>{ $time }</strong>입니다. 저장소에는 커밋 { $commits }개와 추적 항목 { $files }개가 있습니다.
+compare-benchmark-lead = Linux에서 { $count }회 실행했을 때 GitComet { $version }에서 히스토리와 작업 폴더 상태를 불러오는 시간의 중앙값은 <strong>{ $seconds }초</strong>입니다. 저장소에는 커밋 { $commits }개와 추적 항목 { $files }개가 있습니다.
 
 # Comparison page: a card, its title and its text.
 # origin: ai
 compare-benchmark-what-we-timed = 측정한 구간
-    .body = GitComet 프로세스를 시작한 때부터 active_repo_ready 신호가 나올 때까지입니다. 저장소가 열리고, 상태와 기록의 첫 페이지가 준비되고, 포그라운드 작업이 끝난 시점입니다. 백그라운드 인덱싱은 계속될 수 있습니다.
+    .body = GitComet 프로세스를 시작한 때부터 active_repo_ready 신호가 나올 때까지입니다. 저장소가 열리고, 상태와 히스토리의 첫 페이지가 준비되고, 포그라운드 작업이 끝난 시점입니다. 백그라운드 인덱싱은 계속될 수 있습니다.
 
 # Comparison page: a card, its title and its text.
 # $range: the shortest and longest time with its unit.
-# $memory: an amount of memory with its unit.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
 compare-benchmark-what-we-measured = 측정한 내용
-    .body = 실행 시간의 범위는 { $range }입니다. 준비 완료 시점의 상주 메모리 중앙값은 { $memory }입니다. 이 Linux RSS 값에는 상주 파일 매핑과 공유 페이지가 포함됩니다. 최대 메모리와 전용 메모리 값은 다를 수 있습니다.
+    .body = 실행 시간의 범위는 { $range }입니다. 준비 완료 시점의 상주 메모리 중앙값은 { $residentGiB } GiB입니다. 이 Linux RSS 값에는 상주 파일 매핑과 공유 페이지가 포함됩니다. 최대 메모리와 전용 메모리 값은 다를 수 있습니다.
 
 # Comparison page: a card, its title and its text.
 # $cpu: the name of a processor.
@@ -111,7 +111,7 @@ compare-archive-title = 이전에 진행한 Linux Git 클라이언트 열 개의
 
 # Comparison page: the introduction.
 # origin: ai
-compare-archive-lead = 2026년 4월에 같은 Chromium 복제본에서 기록을 살펴볼 수 있게 되기까지 걸린 시간을 클라이언트마다 쟀습니다. GitComet과 GitFiend가 약 1초로 같았습니다. 클라이언트 세 개는 비정상 종료되었습니다. 이 측정은 위의 테스트와 버전, 종료 시점, 메모리 지표가 다릅니다.
+compare-archive-lead = 2026년 4월에 같은 Chromium 복제본에서 히스토리를 살펴볼 수 있게 되기까지 걸린 시간을 클라이언트마다 쟀습니다. GitComet과 GitFiend가 약 1초로 같았습니다. 클라이언트 세 개는 비정상 종료되었습니다. 이 측정은 위의 테스트와 버전, 종료 시점, 메모리 지표가 다릅니다.
 
 # Comparison page, Side by side section: the small label above the section heading.
 # origin: ai

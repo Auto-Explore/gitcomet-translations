@@ -22,19 +22,19 @@ large-repositories-watch-history-search = Ver la búsqueda en el historial
 large-repositories-chromium-kicker = Chromium · { $date }
 
 # Large repositories page: the section heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-large-repositories-chromium-title = { $time } hasta ver el historial y el estado en Linux
+large-repositories-chromium-title = { $seconds } s hasta ver el historial y el estado en Linux
 
 # Large repositories page: the introduction.
 # $version: a version, such as v0.3.4.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # $count: how many runs were measured.
-# $time: a measured time with its unit, such as 1.05 s.
-# $memory: an amount of memory with its unit.
+# $seconds: a measured time in seconds, such as 1.05.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
-large-repositories-chromium-lead = GitComet { $version } abrió una copia local de Chromium con { $commits } commits y { $files } entradas con seguimiento. La mediana de { $count } arranques con la caché caliente fue de { $time }, con una mediana de memoria residente de { $memory } al estar listo. <a class="feature-inline-link" href="/compare/#benchmark">Consulta el hardware, las muestras sin procesar y el script de medición</a>.
+large-repositories-chromium-lead = GitComet { $version } abrió una copia local de Chromium con { $commits } commits y { $files } entradas con seguimiento. La mediana de { $count } arranques con la caché caliente fue de { $seconds } s, con una mediana de memoria residente de { $residentGiB } GiB al estar listo. <a class="feature-inline-link" href="/compare/#benchmark">Consulta el hardware, las muestras sin procesar y el script de medición</a>.
 
 # Large repositories page: the caption of a screenshot.
 # origin: ai

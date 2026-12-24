@@ -1,6 +1,6 @@
 ---
 title: "最初の一歩"
-description: "GitCometでリポジトリを開く・cloneする、変更を確認する、最初のcommitのためにstageする、remoteと同期する方法を説明します。Git、ユーザー情報、ワークスペースを設定します。"
+description: "GitCometでリポジトリを開く・cloneする、変更を確認する、最初のcommitのためにstageする、リモートと同期する方法を説明します。Git、ユーザー情報、ワークスペースを設定します。"
 section: Getting Started
 sectionTitle: "最初の一歩"
 sectionOrder: 3
@@ -26,7 +26,7 @@ git config user.email "you@example.com"
 ## リポジトリを開く・cloneする
 
 - **既存のリポジトリを開く:** `Cmd+O`または`Ctrl+O`を押して、フォルダーを選びます。リポジトリのフォルダーをGitCometにドラッグすることもできます。
-- **リモートのリポジトリをcloneする:** **Clone repository**を選び、remoteのURLと保存先を入力します。cloneのダイアログには進行状況が表示され、途中でキャンセルできます。
+- **リモートのリポジトリをcloneする:** **Clone repository**を選び、リモートのURLと保存先を入力します。cloneのダイアログには進行状況が表示され、途中でキャンセルできます。
 - **新しいリポジトリを始める:** **Initialize repository**を選ぶか、[init](/getting-started/git-concepts/init/)の手順に従ってからGitCometでフォルダーを開きます。
 
 **Open repository**、**Clone repository**、**Initialize repository**は、アプリメニューと、リポジトリのタブの後ろにある**+**メニューにあります。コマンドパレット（`Cmd+P`または`Ctrl+P`）からも使えます。
@@ -63,14 +63,14 @@ GitCometは、リポジトリをタブで開きます。`Cmd+Shift+O`または`C
 
 GitCometは、リポジトリをフォルダー名で表示します。別の名前で表示するには、アプリメニューで**Repository Settings**を選ぶか、リポジトリのタブを右クリックして**Repository Settings**を選びます。**Repository name**を入力し、**Save**を選びます。欄を空にして保存すると、フォルダー名に戻ります。
 
-この名前は、Home、リポジトリの選択画面、タブグループの見出しに表示され、同じcloneのすべてのワークスペースとリンクされたworktreeで共有されます。GitCometは名前をお使いのコンピューターに保存します。フォルダー、Gitの設定、remoteは変わりません。[リポジトリ設定のガイド](https://github.com/Auto-Explore/GitComet/blob/main/docs/repository-settings.md)をご覧ください。
+この名前は、Home、リポジトリの選択画面、タブグループの見出しに表示され、同じcloneのすべてのワークスペースとリンクされたworktreeで共有されます。GitCometは名前をお使いのコンピューターに保存します。フォルダー、Gitの設定、リモートは変わりません。[リポジトリ設定のガイド](https://github.com/Auto-Explore/GitComet/blob/main/docs/repository-settings.md)をご覧ください。
 
 ## 画面の見方
 
 | 場所 | 用途 |
 | --- | --- |
 | リポジトリのタブ | 別のアプリを開かずに、プロジェクトを切り替えます。 |
-| サイドバー | branch、remote、tag、worktree、submodule、stash、ファイルを閲覧したり、1つのファイルの履歴を追ったりします。 |
+| サイドバー | branch、リモート、tag、worktree、submodule、stash、ファイルを閲覧したり、1つのファイルの履歴を追ったりします。 |
 | History | commitを選んで、メッセージと変更されたファイルを確認します。 |
 | 作業中のファイルとstage済みのファイル | 現在の編集を確認し、次のcommitに入れるものを選びます。 |
 | 差分パネル | 変更を読む、選んだ部分をstageする、ファイルを編集する、conflictを解決する。 |
@@ -105,20 +105,20 @@ commitの入力欄は、**Summary**と**Description**の2つです。Summaryで`
 
 commitメッセージの下にある2つのチェックボックスで、ボタンの動作が変わります。
 
-- **Amend previous commit**は、直前のcommitを、stage済みの変更と新しいメッセージで置き換えます。両方の欄に直前のcommitのメッセージが入り、amendをオフにすると、それまでに入力していた内容が戻ります。ボタンは**Amend**と**Amend & Push**に変わります。すでにremoteにあるcommitをamendした場合は、リース付きの強制pushを明示的に行う必要があります。
+- **Amend previous commit**は、直前のcommitを、stage済みの変更と新しいメッセージで置き換えます。両方の欄に直前のcommitのメッセージが入り、amendをオフにすると、それまでに入力していた内容が戻ります。ボタンは**Amend**と**Amend & Push**に変わります。すでにリモートにあるcommitをamendした場合は、リース付きの強制pushを明示的に行う必要があります。
 - **Skip hooks**は、`git commit --no-verify`と同じく、リポジトリの`pre-commit`フックと`commit-msg`フックを実行せずにcommitします。`prepare-commit-msg`や`post-commit`など、ほかのフックは実行されます。このとき**Commit & Push**は`pre-push`フックもスキップします。ボタンには、**Commit without Hooks**や**Amend & Push without Hooks**のように選択が表示されます。
 
 **Skip hooks**は、オフにするまで、同じウィンドウでのその後のcommitにも有効です。保存されることはないため、新しいウィンドウでは常にフックが実行されます。ツールバーの**Push**は、常にフックを実行します。
 
-Git LFSは、`pre-push`フックでファイルの内容をアップロードします。**Commit & Push**がこのフックをスキップし、公開するcommitにLFSのファイルが含まれる場合、GitCometはpushの前に自分で`git lfs push`を実行します。LFSの内容が足りない場合は、remoteが提供できないファイルを含むcommitを公開せずに、pushを中止します。
+Git LFSは、`pre-push`フックでファイルの内容をアップロードします。**Commit & Push**がこのフックをスキップし、公開するcommitにLFSのファイルが含まれる場合、GitCometはpushの前に自分で`git lfs push`を実行します。LFSの内容が足りない場合は、リモートが提供できないファイルを含むcommitを公開せずに、pushを中止します。
 
 部分的なstage、比較、プレビュー、blameについては、[変更の確認](/getting-started/reviewing-changes/)をご覧ください。
 
-## remoteと同期する
+## リモートと同期する
 
-**Fetch**は、リモートの履歴をダウンロードし、取り込む前の変更を確認できるようにします。**Pull**は、リモートの変更を現在のbranchに取り込みます。GitCometでは、merge、rebase、fast-forwardの方針を選べます。**Push**は、ローカルのcommitを設定済みのremoteに公開します。
+**Fetch**は、リモートの履歴をダウンロードし、取り込む前の変更を確認できるようにします。**Pull**は、リモートの変更を現在のbranchに取り込みます。GitCometでは、merge、rebase、fast-forwardの方針を選べます。**Push**は、ローカルのcommitを設定済みのリモートに公開します。
 
-GitCometは、お使いのGitの認証設定を使います。認証情報、SSHのパスフレーズ、ホストの検証は、アプリ内で入力・確認できます。SSHのremoteについては[SSH鍵](/getting-started/ssh-keys/)、これらの操作の違いについては[fetch、pull、push](/getting-started/git-concepts/fetch-pull-and-push/)をご覧ください。
+GitCometは、お使いのGitの認証設定を使います。認証情報、SSHのパスフレーズ、ホストの検証は、アプリ内で入力・確認できます。SSHのリモートについては[SSH鍵](/getting-started/ssh-keys/)、これらの操作の違いについては[fetch、pull、push](/getting-started/git-concepts/fetch-pull-and-push/)をご覧ください。
 
 ## このセクションの内容
 

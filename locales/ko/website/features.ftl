@@ -46,7 +46,7 @@ features-review-every-file-one-view = 모든 파일을 한 화면에서
 
 # Features page, Review section: a card, its title and its text.
 # origin: ai
-features-review-diff-beside-history = 기록 옆의 diff
+features-review-diff-beside-history = 히스토리 옆의 diff
     .body = diff를 커밋 그래프의 위, 아래, 옆이나 창의 양쪽 가장자리, 또는 두 번째 모니터의 별도 창에 배치하십시오. 작업 공간마다 레이아웃을 기억합니다.
 
 # Features page, Review section: a card, its title and its text.
@@ -107,15 +107,15 @@ features-staging-ignore-without-leaving = 창을 떠나지 않고 무시하기
 
 # Features page, History section: the small label above the section heading.
 # origin: ai
-features-history-kicker = 기록
+features-history-kicker = 히스토리
 
 # Features page, History section: the section heading.
 # origin: ai
-features-history-title = 저장소가 커도 빠른 기록
+features-history-title = 저장소가 커도 빠른 히스토리
 
 # Features page, History section: the introduction.
 # origin: ai
-features-history-lead = GitComet은 그래프를 계속 읽으면서 기록의 첫 페이지를 먼저 그립니다. <a class="feature-inline-link" href="/git-gui-for-large-repositories/">대규모 저장소에서 작업하는 방법</a>을 살펴보고 <a class="feature-inline-link" href="/compare/#benchmark">Chromium 벤치마크를 재현</a>해 보십시오.
+features-history-lead = GitComet은 그래프를 계속 읽으면서 히스토리의 첫 페이지를 먼저 그립니다. <a class="feature-inline-link" href="/git-gui-for-large-repositories/">대규모 저장소에서 작업하는 방법</a>을 살펴보고 <a class="feature-inline-link" href="/compare/#benchmark">Chromium 벤치마크를 재현</a>해 보십시오.
 
 # Features page, History section: a card, its title and its text.
 # origin: ai
@@ -125,7 +125,7 @@ features-history-rendered-commit-graph = 커밋 그래프
 # Features page, History section: a card, its title and its text.
 # origin: ai
 features-history-filter-down-change-want = 원하는 변경까지 좁히기
-    .body = 커밋 제목, 작성자, SHA 앞부분으로 기록 전체를 검색하고 대소문자 구분, 단어 단위, 정규식 옵션을 사용할 수 있습니다. 선택한 브랜치나 리모트에 집중하고, 그래프에서 리모트를 숨기고, 작성자나 파일로 필터링하십시오. 도구용 ref와 관리용 ref는 기본으로 숨겨지며 Settings에서 바꿀 수 있습니다. <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/history-and-head/#filter-and-inspect-history" target="_blank" rel="noreferrer noopener">기록을 필터링</a>하는 방법을 참고하십시오.
+    .body = 커밋 제목, 작성자, SHA 앞부분으로 히스토리 전체를 검색하고 대소문자 구분, 단어 단위, 정규식 옵션을 사용할 수 있습니다. 선택한 브랜치나 리모트에 집중하고, 그래프에서 리모트를 숨기고, 작성자나 파일로 필터링하십시오. 도구용 ref와 관리용 ref는 기본으로 숨겨지며 Settings에서 바꿀 수 있습니다. <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/history-and-head/#filter-and-inspect-history" target="_blank" rel="noreferrer noopener">히스토리를 필터링</a>하는 방법을 참고하십시오.
 
 # Features page, History section: a card, its title and its text.
 # origin: ai
@@ -134,7 +134,7 @@ features-history-compare-anything = 무엇이든 비교
 
 # Features page, Rewriting section: the small label above the section heading.
 # origin: ai
-features-rewriting-kicker = 기록 다시 쓰기
+features-rewriting-kicker = 히스토리 다시 쓰기
 
 # Features page, Rewriting section: the section heading.
 # origin: ai
@@ -142,7 +142,7 @@ features-rewriting-title = 리베이스 todo를 직접 쓰지 않고 브랜치 �
 
 # Features page, Rewriting section: the introduction.
 # origin: ai
-features-rewriting-lead = 기록 다시 쓰기야말로 GUI가 제 몫을 하는 영역입니다. 설명하기는 쉽지만 터미널에서는 실수하기 쉬운 작업이기 때문입니다.
+features-rewriting-lead = 히스토리 다시 쓰기야말로 GUI가 제 몫을 하는 영역입니다. 설명하기는 쉽지만 터미널에서는 실수하기 쉬운 작업이기 때문입니다.
 
 # Features page, Rewriting section: a card, its title and its text.
 # origin: ai
@@ -215,7 +215,7 @@ features-repository-automatic-fetch = 자동 가져오기
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
 features-repository-bare-repositories = bare 저장소
-    .body = bare 저장소에서 커밋된 파일과 기록을 살펴보고, 가져오기와 푸시를 하고, 연결된 worktree를 관리하십시오. Git Bare 배지는 작업 폴더가 필요한 작업을 설명합니다. <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/repository/#bare-repositories" target="_blank" rel="noreferrer noopener">bare 저장소 지원과 변환</a>을 읽어 보십시오.
+    .body = bare 저장소에서 커밋된 파일과 히스토리를 살펴보고, 가져오기와 푸시를 하고, 연결된 worktree를 관리하십시오. Git Bare 배지는 작업 폴더가 필요한 작업을 설명합니다. <a class="feature-inline-link" href="https://docs.gitcomet.dev/getting-started/git-concepts/repository/#bare-repositories" target="_blank" rel="noreferrer noopener">bare 저장소 지원과 변환</a>을 읽어 보십시오.
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
@@ -229,7 +229,7 @@ features-repository-git-lfs-git-annex = Git LFS와 git-annex
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
-features-repository-blame-reads-like-history = 기록처럼 읽히는 blame
+features-repository-blame-reads-like-history = 히스토리처럼 읽히는 blame
     .body = 어떤 리비전의 어떤 파일이든 줄마다 출처를 표시합니다. 줄은 최근에 바뀐 정도에 따라 음영으로 표시되고, 커밋하지 않은 줄은 스테이징 여부가 표시되며, 어떤 줄에서든 그 줄을 추가한 커밋으로 이동할 수 있습니다.
 
 # Features page, Repository section: the caption of a screenshot.

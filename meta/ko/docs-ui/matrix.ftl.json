@@ -1079,7 +1079,7 @@
     "text_hash": "c5f6f9cbafdf"
   },
   "matrix-merge-and-history": {
-    "ai_hash": "0d2ea93e07df",
+    "ai_hash": "2dc192c8b6e4",
     "edited_by": [],
     "guidance_hash": "abbcf9007feb",
     "origin": "ai",
@@ -1089,7 +1089,7 @@
     "source_hash": "2f7b06b294c2",
     "stale": false,
     "suggestion": null,
-    "text_hash": "0d2ea93e07df"
+    "text_hash": "2dc192c8b6e4"
   },
   "matrix-merge-the-bottom-pull-request-in-a-stack": {
     "ai_hash": "bc03d8194938",

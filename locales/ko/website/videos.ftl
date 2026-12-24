@@ -14,7 +14,7 @@ videos-heading = 워크플로를 보고 직접 해 보십시오.
 
 # Videos page: the introduction under the heading.
 # origin: ai
-videos-intro = 첫 커밋부터 더 깔끔한 브랜치 기록까지 짧은 데모로 보여 드립니다. 데모마다 글로 된 안내가 있어 원하는 속도로 따라 할 수 있습니다.
+videos-intro = 첫 커밋부터 더 깔끔한 브랜치 히스토리까지 짧은 데모로 보여 드립니다. 데모마다 글로 된 안내가 있어 원하는 속도로 따라 할 수 있습니다.
 
 # Videos page: a button.
 # origin: ai

@@ -78,7 +78,7 @@
     "text_hash": "eaee9cba4503"
   },
   "compare-gitkraken-differences-implementation": {
-    "ai_hash": "33d01c7f8256",
+    "ai_hash": "32eec3fdfa9f",
     "edited_by": [],
     "guidance_hash": "3f1cc8235add",
     "origin": "ai",
@@ -88,7 +88,7 @@
     "source_hash": "f58453e0cba1",
     "stale": false,
     "suggestion": null,
-    "text_hash": "33d01c7f8256"
+    "text_hash": "32eec3fdfa9f"
   },
   "compare-gitkraken-differences-kicker": {
     "ai_hash": "1c219583a3d4",
@@ -273,7 +273,7 @@
     "text_hash": "eb8b2da3b091"
   },
   "compare-gitkraken-question-gitcomet-faster-than-gitkraken": {
-    "ai_hash": "53c707787c0f",
+    "ai_hash": "31bb62af5f22",
     "edited_by": [],
     "guidance_hash": "9a1329bb2a4b",
     "origin": "ai",
@@ -283,7 +283,7 @@
     "source_hash": "f5fa733d934a",
     "stale": false,
     "suggestion": null,
-    "text_hash": "53c707787c0f"
+    "text_hash": "31bb62af5f22"
   },
   "compare-gitkraken-question-gitcomet-free-alternative-gitkraken": {
     "ai_hash": "d2e0e92aacc1",
@@ -312,7 +312,7 @@
     "text_hash": "3fbb7c493ca1"
   },
   "compare-gitkraken-speed-lead": {
-    "ai_hash": "b4c463e201b4",
+    "ai_hash": "51d5b933882e",
     "edited_by": [],
     "guidance_hash": "6873f348fa91",
     "origin": "ai",
@@ -322,7 +322,7 @@
     "source_hash": "8455788d059b",
     "stale": false,
     "suggestion": null,
-    "text_hash": "b4c463e201b4"
+    "text_hash": "51d5b933882e"
   },
   "compare-gitkraken-speed-note": {
     "ai_hash": "4bd894d0e45f",

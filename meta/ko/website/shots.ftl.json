@@ -65,7 +65,7 @@
     "text_hash": "d3ba938642b3"
   },
   "shot-history-graph": {
-    "ai_hash": "b6ef21a8291a",
+    "ai_hash": "9ae8673fbb95",
     "edited_by": [],
     "guidance_hash": "97cac5badf9d",
     "origin": "ai",
@@ -75,7 +75,7 @@
     "source_hash": "11b400c01bd7",
     "stale": false,
     "suggestion": null,
-    "text_hash": "b6ef21a8291a"
+    "text_hash": "9ae8673fbb95"
   },
   "shot-history-overview": {
     "ai_hash": "bcdaddddb766",
@@ -169,7 +169,7 @@
     "text_hash": "7263eaa93c45"
   },
   "shot-theme-dark": {
-    "ai_hash": "455a9d438906",
+    "ai_hash": "2ad82d2876d5",
     "edited_by": [],
     "guidance_hash": "9290c4b61070",
     "origin": "ai",
@@ -179,7 +179,7 @@
     "source_hash": "8927289b813c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "455a9d438906"
+    "text_hash": "2ad82d2876d5"
   },
   "shot-theme-light": {
     "ai_hash": "1df07d2efc1f",

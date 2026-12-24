@@ -25,12 +25,12 @@ compare-benchmark-title = كم يستغرق GitComet لفتح Chromium؟
 
 # Comparison page: the introduction.
 # $version: a version, such as v0.3.4.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # $count: how many runs were measured.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # origin: ai
-compare-benchmark-lead = حمّل GitComet { $version } السجل وحالة شجرة العمل في زمن وسيط قدره <strong>{ $time }</strong> (عدد مرات التشغيل على Linux: { $count }). احتوت النسخة المحلية على { $commits } من الـ commits و{ $files } من المدخلات المتتبَّعة.
+compare-benchmark-lead = حمّل GitComet { $version } السجل وحالة شجرة العمل في زمن وسيط قدره <strong>{ $seconds } ثانية</strong> (عدد مرات التشغيل على Linux: { $count }). احتوت النسخة المحلية على { $commits } من الـ commits و{ $files } من المدخلات المتتبَّعة.
 
 # Comparison page: a card, its title and its text.
 # origin: ai
@@ -39,10 +39,10 @@ compare-benchmark-what-we-timed = ما الذي قيس زمنه
 
 # Comparison page: a card, its title and its text.
 # $range: the shortest and longest time with its unit.
-# $memory: an amount of memory with its unit.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
 compare-benchmark-what-we-measured = ما الذي قيس
-    .body = تراوح زمن التشغيل بين { $range }. وكان وسيط الذاكرة المقيمة عند الجاهزية { $memory }. تشمل قراءة RSS هذه في Linux تعيينات الملفات المقيمة والصفحات المشتركة. وقد تختلف ذروة الذاكرة والذاكرة الخاصة.
+    .body = تراوح زمن التشغيل بين { $range }. وكان وسيط الذاكرة المقيمة عند الجاهزية { $residentGiB } GiB. تشمل قراءة RSS هذه في Linux تعيينات الملفات المقيمة والصفحات المشتركة. وقد تختلف ذروة الذاكرة والذاكرة الخاصة.
 
 # Comparison page: a card, its title and its text.
 # $cpu: the name of a processor.

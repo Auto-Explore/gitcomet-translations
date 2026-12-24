@@ -598,17 +598,17 @@
     "text_hash": "323a6d2ba9a8"
   },
   "home-resources-chromium": {
-    "ai_hash": "2527346b8ae2",
+    "ai_hash": "4928c56df5f4",
     "edited_by": [],
     "guidance_hash": "98619f93cf18",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
     "reviewed_by": [],
-    "source_hash": "0ded84c7dfcf",
+    "source_hash": "a4d45011e940",
     "stale": false,
     "suggestion": null,
-    "text_hash": "2527346b8ae2"
+    "text_hash": "4928c56df5f4"
   },
   "home-resources-compare-base-local-remote": {
     "ai_hash": "2065b0eaf71d",

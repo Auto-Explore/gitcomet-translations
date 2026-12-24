@@ -195,7 +195,7 @@
     "text_hash": "611350cd19b5"
   },
   "home-editions-git-remotes-pull-push": {
-    "ai_hash": "aa62f4654160",
+    "ai_hash": "335330b3b7b4",
     "edited_by": [],
     "guidance_hash": "50b09ced3136",
     "origin": "ai",
@@ -205,7 +205,7 @@
     "source_hash": "2786f4484eef",
     "stale": false,
     "suggestion": null,
-    "text_hash": "aa62f4654160"
+    "text_hash": "335330b3b7b4"
   },
   "home-editions-gitcomet-pro-out-now": {
     "ai_hash": "d00e407dee7a",
@@ -598,17 +598,17 @@
     "text_hash": "f1f9be749b4f"
   },
   "home-resources-chromium": {
-    "ai_hash": "920d76fba46f",
+    "ai_hash": "c794f83e9158",
     "edited_by": [],
     "guidance_hash": "f370e9f725d9",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
     "reviewed_by": [],
-    "source_hash": "0ded84c7dfcf",
+    "source_hash": "a4d45011e940",
     "stale": false,
     "suggestion": null,
-    "text_hash": "920d76fba46f"
+    "text_hash": "c794f83e9158"
   },
   "home-resources-compare-base-local-remote": {
     "ai_hash": "11672aeee0fb",

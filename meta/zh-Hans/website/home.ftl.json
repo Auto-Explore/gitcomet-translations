@@ -416,7 +416,7 @@
     "text_hash": "2b9f85204ab2"
   },
   "home-hero-heading": {
-    "ai_hash": "7b6e4aa2de69",
+    "ai_hash": "8c66d2ad8d22",
     "edited_by": [],
     "guidance_hash": "ce005e53f3b5",
     "origin": "ai",
@@ -426,7 +426,7 @@
     "source_hash": "920ada1c79b1",
     "stale": false,
     "suggestion": null,
-    "text_hash": "7b6e4aa2de69"
+    "text_hash": "8c66d2ad8d22"
   },
   "home-hero-intro": {
     "ai_hash": "4634fa0660a3",
@@ -598,17 +598,17 @@
     "text_hash": "026e5de9145f"
   },
   "home-resources-chromium": {
-    "ai_hash": "8b460c666687",
+    "ai_hash": "ef8512fe1ead",
     "edited_by": [],
     "guidance_hash": "792d264e05f4",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
     "reviewed_by": [],
-    "source_hash": "0ded84c7dfcf",
+    "source_hash": "a4d45011e940",
     "stale": false,
     "suggestion": null,
-    "text_hash": "8b460c666687"
+    "text_hash": "ef8512fe1ead"
   },
   "home-resources-compare-base-local-remote": {
     "ai_hash": "6b1d7c018780",

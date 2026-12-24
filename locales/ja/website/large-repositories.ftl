@@ -22,19 +22,19 @@ large-repositories-watch-history-search = 履歴検索の動画を見る
 large-repositories-chromium-kicker = Chromium · { $date }
 
 # Large repositories page: the section heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-large-repositories-chromium-title = Linuxで履歴とステータスの表示まで{ $time }
+large-repositories-chromium-title = Linuxで履歴とステータスの表示まで{ $seconds }秒
 
 # Large repositories page: the introduction.
 # $version: a version, such as v0.3.4.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # $count: how many runs were measured.
-# $time: a measured time with its unit, such as 1.05 s.
-# $memory: an amount of memory with its unit.
+# $seconds: a measured time in seconds, such as 1.05.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
-large-repositories-chromium-lead = GitComet { $version }で、{ $commits }件のcommitと{ $files }件の追跡対象エントリを持つChromiumのリポジトリを開きました。ウォームキャッシュでの{ $count }回の起動の中央値は{ $time }、準備完了時の常駐メモリの中央値は{ $memory }でした。<a class="feature-inline-link" href="/compare/#benchmark">ハードウェア、生データ、ベンチマークスクリプトを見る</a>。
+large-repositories-chromium-lead = GitComet { $version }で、{ $commits }件のcommitと{ $files }件の追跡対象エントリを持つChromiumのリポジトリを開きました。ウォームキャッシュでの{ $count }回の起動の中央値は{ $seconds }秒、準備完了時の常駐メモリの中央値は{ $residentGiB } GiBでした。<a class="feature-inline-link" href="/compare/#benchmark">ハードウェア、生データ、ベンチマークスクリプトを見る</a>。
 
 # Large repositories page: the caption of a screenshot.
 # origin: ai

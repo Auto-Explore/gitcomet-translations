@@ -1,6 +1,6 @@
 {
   "compare-kdiff3-added-full-git-client-behind": {
-    "ai_hash": "e1aea9bf5e46",
+    "ai_hash": "1ab26347dd12",
     "edited_by": [],
     "guidance_hash": "262b87d2ae1f",
     "origin": "ai",
@@ -10,7 +10,7 @@
     "source_hash": "7e3e4b7b1348",
     "stale": false,
     "suggestion": null,
-    "text_hash": "e1aea9bf5e46"
+    "text_hash": "1ab26347dd12"
   },
   "compare-kdiff3-added-kicker": {
     "ai_hash": "b73accca8a4a",

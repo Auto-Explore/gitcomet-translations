@@ -65,7 +65,7 @@ pro-review-pick-up = 選ぶ
 
 # GitComet Pro page, Review and approval section: text.
 # origin: ai
-pro-review-review-opens-inbox-pull = Reviewを開くと受信箱が表示されます。承認済みのすべてのremoteから、あなたを待っているプルリクエスト、始めたレビュー、ローカルの変更が集まります。
+pro-review-review-opens-inbox-pull = Reviewを開くと受信箱が表示されます。承認済みのすべてのリモートから、あなたを待っているプルリクエスト、始めたレビュー、ローカルの変更が集まります。
 
 # GitComet Pro page, Review and approval section: a heading.
 # origin: ai
@@ -109,7 +109,7 @@ pro-forges-title = クラウドでもセルフホストでも、6つのサービ
 
 # GitComet Pro page, Forges section: the introduction.
 # origin: ai
-pro-forges-lead = 複数のアカウントを同時に接続できます。Exploreには、作業中のリポジトリで承認済みのすべてのremoteについて、プルリクエスト、issue、CIの実行が一覧表示され、作成者、ラベル、マイルストーン、レビュー、担当者で絞り込めます。使えるレビュー操作とmerge操作は、ホスティングサービスとサーバーのバージョンによって異なります。<a class="feature-inline-link" href="/pro/self-hosted-pull-request-review/">自分のサーバーでレビューを設定する</a>。
+pro-forges-lead = 複数のアカウントを同時に接続できます。Exploreには、作業中のリポジトリで承認済みのすべてのリモートについて、プルリクエスト、issue、CIの実行が一覧表示され、作成者、ラベル、マイルストーン、レビュー、担当者で絞り込めます。使えるレビュー操作とmerge操作は、ホスティングサービスとサーバーのバージョンによって異なります。<a class="feature-inline-link" href="/pro/self-hosted-pull-request-review/">自分のサーバーでレビューを設定する</a>。
 
 # GitComet Pro page, Forges section: text.
 # origin: ai

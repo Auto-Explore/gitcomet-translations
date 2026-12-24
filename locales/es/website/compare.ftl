@@ -25,12 +25,12 @@ compare-benchmark-title = ¿Cuánto tarda GitComet en abrir Chromium?
 
 # Comparison page: the introduction.
 # $version: a version, such as v0.3.4.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # $count: how many runs were measured.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # origin: ai
-compare-benchmark-lead = GitComet { $version } cargó el historial y el estado del árbol de trabajo en una mediana de <strong>{ $time }</strong> en { $count } arranques en Linux. La copia local contenía { $commits } commits y { $files } entradas con seguimiento.
+compare-benchmark-lead = GitComet { $version } cargó el historial y el estado del árbol de trabajo en una mediana de <strong>{ $seconds } s</strong> en { $count } arranques en Linux. La copia local contenía { $commits } commits y { $files } entradas con seguimiento.
 
 # Comparison page: a card, its title and its text.
 # origin: ai
@@ -39,10 +39,10 @@ compare-benchmark-what-we-timed = Qué cronometramos
 
 # Comparison page: a card, its title and its text.
 # $range: the shortest and longest time with its unit.
-# $memory: an amount of memory with its unit.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
 compare-benchmark-what-we-measured = Qué medimos
-    .body = Los tiempos de arranque fueron de { $range }. La mediana de memoria residente al estar listo fue de { $memory }. Esta lectura de RSS en Linux incluye los archivos mapeados residentes y las páginas compartidas. La memoria máxima y la privada pueden ser distintas.
+    .body = Los tiempos de arranque fueron de { $range }. La mediana de memoria residente al estar listo fue de { $residentGiB } GiB. Esta lectura de RSS en Linux incluye los archivos mapeados residentes y las páginas compartidas. La memoria máxima y la privada pueden ser distintas.
 
 # Comparison page: a card, its title and its text.
 # $cpu: the name of a processor.

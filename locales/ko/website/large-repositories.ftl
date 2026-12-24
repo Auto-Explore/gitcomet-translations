@@ -1,7 +1,7 @@
 # Large repositories page: the browser title, the description for search engines and the page's name in the breadcrumb.
 # origin: ai
 large-repositories-page = 대규모 저장소와 모노레포를 위한 Git GUI | GitComet
-    .description = GitComet이 Chromium 기록을 불러오고, 커밋을 필터링하고, 큰 diff를 보여 주는 모습을 확인하십시오. 직접 사용하는 모노레포에서 시작 시간, 상태, 메모리를 비교해 보십시오.
+    .description = GitComet이 Chromium 히스토리를 불러오고, 커밋을 필터링하고, 큰 diff를 보여 주는 모습을 확인하십시오. 직접 사용하는 모노레포에서 시작 시간, 상태, 메모리를 비교해 보십시오.
     .breadcrumb = 대규모 저장소
 
 # Large repositories page: the page heading.
@@ -10,11 +10,11 @@ large-repositories-heading = 대규모 저장소와 모노레포를 위한 Git G
 
 # Large repositories page: the introduction under the heading.
 # origin: ai
-large-repositories-intro = GitComet은 기록을 페이지 단위로 불러오므로 백그라운드 작업이 진행되는 동안에도 최신 커밋을 살펴볼 수 있습니다. 그래프를 브랜치, 작성자 또는 파일 하나로 필터링하고 필요한 변경 사항만 리뷰하십시오.
+large-repositories-intro = GitComet은 히스토리를 페이지 단위로 불러오므로 백그라운드 작업이 진행되는 동안에도 최신 커밋을 살펴볼 수 있습니다. 그래프를 브랜치, 작성자 또는 파일 하나로 필터링하고 필요한 변경 사항만 리뷰하십시오.
 
 # Large repositories page: a button.
 # origin: ai
-large-repositories-watch-history-search = 기록 검색 동영상 보기
+large-repositories-watch-history-search = 히스토리 검색 동영상 보기
 
 # Large repositories page: the small label above the section heading.
 # $date: a date, such as 2026-11-30.
@@ -22,19 +22,19 @@ large-repositories-watch-history-search = 기록 검색 동영상 보기
 large-repositories-chromium-kicker = Chromium · { $date }
 
 # Large repositories page: the section heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-large-repositories-chromium-title = Linux에서 기록과 상태 표시까지 { $time }
+large-repositories-chromium-title = Linux에서 히스토리와 상태 표시까지 { $seconds }초
 
 # Large repositories page: the introduction.
 # $version: a version, such as v0.3.4.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # $count: how many runs were measured.
-# $time: a measured time with its unit, such as 1.05 s.
-# $memory: an amount of memory with its unit.
+# $seconds: a measured time in seconds, such as 1.05.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
-large-repositories-chromium-lead = GitComet { $version }(으)로 커밋 { $commits }개와 추적 항목 { $files }개가 있는 Chromium 저장소를 열었습니다. 웜 캐시 상태로 { $count }회 실행한 중앙값은 { $time }, 준비 완료 시점의 상주 메모리 중앙값은 { $memory }입니다. <a class="feature-inline-link" href="/compare/#benchmark">하드웨어, 원시 측정값, 벤치마크 스크립트 보기</a>.
+large-repositories-chromium-lead = GitComet { $version }(으)로 커밋 { $commits }개와 추적 항목 { $files }개가 있는 Chromium 저장소를 열었습니다. 웜 캐시 상태로 { $count }회 실행한 중앙값은 { $seconds }초, 준비 완료 시점의 상주 메모리 중앙값은 { $residentGiB } GiB입니다. <a class="feature-inline-link" href="/compare/#benchmark">하드웨어, 원시 측정값, 벤치마크 스크립트 보기</a>.
 
 # Large repositories page: the caption of a screenshot.
 # origin: ai
@@ -55,7 +55,7 @@ large-repositories-evaluate-lead = 각 Git 클라이언트에서 같은 저장�
 # Large repositories page, On your machine section: a card, its title and its text.
 # origin: ai
 large-repositories-evaluate-find-older-commit = 오래된 커밋 찾기
-    .body = 기억나는 변경 사항을 하나 고르고 제목이나 SHA 앞부분으로 검색하십시오. 그런 다음 <a href="https://docs.gitcomet.dev/getting-started/git-concepts/history-and-head/#filter-and-inspect-history">기록을 파일로 필터링</a>해 그 변경의 작성자까지 따라가 보십시오.
+    .body = 기억나는 변경 사항을 하나 고르고 제목이나 SHA 앞부분으로 검색하십시오. 그런 다음 <a href="https://docs.gitcomet.dev/getting-started/git-concepts/history-and-head/#filter-and-inspect-history">히스토리를 파일로 필터링</a>해 그 변경의 작성자까지 따라가 보십시오.
 
 # Large repositories page, On your machine section: a card, its title and its text.
 # origin: ai
@@ -65,7 +65,7 @@ large-repositories-evaluate-refresh-working-tree = 작업 폴더 새로 고침
 # Large repositories page, On your machine section: a card, its title and its text.
 # origin: ai
 large-repositories-evaluate-review-large-diff = 큰 diff 리뷰
-    .body = 각 클라이언트에서 여러 파일을 바꾼 같은 커밋을 선택하십시오. 그중 가장 큰 텍스트 파일을 열고 파일을 오가며 <a href="/features/#review">diff 보기</a>를 비교하십시오. 기록의 첫 페이지가 빠르다고 해서 이 단계도 빠르다고 볼 수는 없습니다.
+    .body = 각 클라이언트에서 여러 파일을 바꾼 같은 커밋을 선택하십시오. 그중 가장 큰 텍스트 파일을 열고 파일을 오가며 <a href="/features/#review">diff 보기</a>를 비교하십시오. 히스토리의 첫 페이지가 빠르다고 해서 이 단계도 빠르다고 볼 수는 없습니다.
 
 # Large repositories page, On your machine section: a card, its title and its text.
 # origin: ai
@@ -75,7 +75,7 @@ large-repositories-evaluate-separate-work-progress = 진행 중인 작업 분리
 # Large repositories page, On your machine section: a card, its title and its text.
 # origin: ai
 large-repositories-evaluate-check-memory-over-time = 시간에 따른 메모리 확인
-    .body = 기록이 처음 나타났을 때, 백그라운드 작업이 끝난 후, 큰 diff를 여러 개 연 후의 프로세스 메모리를 기록하십시오. 두 클라이언트에서 같은 메모리 지표를 사용하십시오.
+    .body = 히스토리가 처음 나타났을 때, 백그라운드 작업이 끝난 후, 큰 diff를 여러 개 연 후의 프로세스 메모리를 기록하십시오. 두 클라이언트에서 같은 메모리 지표를 사용하십시오.
 
 # Large repositories page, On your machine section: a card, its title and its text.
 # origin: ai
@@ -88,13 +88,13 @@ large-repositories-questions-title = 대규모 Git 저장소에 관한 질문
 
 # Large repositories page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
-large-repositories-question-does-gitcomet-need-entire = GitComet이 기록 전체를 불러와야 살펴보기 시작할 수 있습니까?
-    .answer = 아니요. GitComet은 기록을 페이지 단위로 불러옵니다. 백그라운드 작업이 진행되는 동안 첫 페이지가 준비될 수 있습니다. 오래된 커밋을 찾거나 큰 diff를 여는 것은 별도의 작업입니다.
+large-repositories-question-does-gitcomet-need-entire = GitComet이 히스토리 전체를 불러와야 살펴보기 시작할 수 있습니까?
+    .answer = 아니요. GitComet은 히스토리를 페이지 단위로 불러옵니다. 백그라운드 작업이 진행되는 동안 첫 페이지가 준비될 수 있습니다. 오래된 커밋을 찾거나 큰 diff를 여는 것은 별도의 작업입니다.
 
 # Large repositories page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
 large-repositories-question-can-i-narrow-monorepo = 모노레포를 우리 팀의 변경 사항으로만 좁힐 수 있습니까?
-    .answer = 기록을 브랜치, 작성자, 파일로 필터링하거나 제목 또는 SHA 앞부분으로 검색할 수 있습니다. 필터는 보기만 바꾸며 작업 폴더와 브랜치 기록은 그대로 둡니다.
+    .answer = 히스토리를 브랜치, 작성자, 파일로 필터링하거나 제목 또는 SHA 앞부분으로 검색할 수 있습니다. 필터는 보기만 바꾸며 작업 폴더와 브랜치 히스토리는 그대로 둡니다.
 
 # Large repositories page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai

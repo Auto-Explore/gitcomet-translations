@@ -45,9 +45,9 @@ home-demo-expanded-gitcomet-demo-video-label = 放大的 GitComet 示範影片
 home-resources-title = GitComet 能為你做什麼
 
 # Home page: a heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-home-resources-chromium = 開啟 Chromium 只需 { $time }
+home-resources-chromium = 開啟 Chromium 只需 { $seconds } 秒
 
 # Home page: text.
 # $version: a version, such as v0.3.4.

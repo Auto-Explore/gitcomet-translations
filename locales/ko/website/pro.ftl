@@ -129,7 +129,7 @@ pro-agents-kicker = 코딩 에이전트와 AI
 
 # GitComet Pro page, Coding agents and AI section: the section heading.
 # origin: ai
-pro-agents-title = 에이전트가 써 내려가는 기록 속의 에이전트
+pro-agents-title = 에이전트가 써 내려가는 히스토리 속의 에이전트
 
 # GitComet Pro page, Coding agents and AI section: the introduction.
 # origin: ai

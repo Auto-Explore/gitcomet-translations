@@ -5,7 +5,7 @@ home-page = GitComet | 适用于 Linux、macOS 和 Windows 的开源 Git GUI
 
 # Home page: the page heading.
 # origin: ai
-home-hero-heading = 为<span>大型仓库</span>打造的开源 Git GUI
+home-hero-heading = 面向<span>大型仓库</span>的开源 Git GUI
 
 # Home page: the introduction under the heading.
 # origin: ai
@@ -45,9 +45,9 @@ home-demo-expanded-gitcomet-demo-video-label = 放大的 GitComet 演示视频
 home-resources-title = GitComet 能为你做什么
 
 # Home page: a heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-home-resources-chromium = 打开 Chromium 只需 { $time }
+home-resources-chromium = 打开 Chromium 只需 { $seconds } 秒
 
 # Home page: text.
 # $version: a version, such as v0.3.4.

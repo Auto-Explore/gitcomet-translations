@@ -39,7 +39,7 @@ origin: ai
 | [branch](./branch/) | 名前の付いた開発の流れです。実際には、branchはその流れの最新のcommitを指す、動かせるラベルです。 |
 | [cherry-pick](./cherry-pick/) | `git cherry-pick`コマンドは、既存のcommit 1つの変更を、元のbranch全体をmergeせずに、現在のbranchに新しいcommitとして適用します。 |
 | [checkout](./history-and-head/) | 別のbranchやcommitに切り替えるためのGitのコマンドです。以前からのGitの使い方では、`git checkout`は新しいbranchを作って切り替えるのにも使われます。 |
-| [clone](./clone/) | `git clone`コマンドは、履歴とremoteの情報を含めて、既存のリポジトリの新しいローカルコピーを作ります。 |
+| [clone](./clone/) | `git clone`コマンドは、履歴とリモートの情報を含めて、既存のリポジトリの新しいローカルコピーを作ります。 |
 | [commit](./commit/) | commitは、stage済みの変更を、メッセージとメタデータとともにリポジトリの履歴に保存したスナップショットです。通常は`git commit`コマンドで作ります。 |
 | commitハッシュ | Gitがcommitに割り当てる一意の識別子です。プロジェクトの履歴の正確な1点を指し示せます。 |
 | 認証情報マネージャー | tokenやパスワードなどの認証情報を安全に保管し、Gitの操作のときに渡すツールです。 |

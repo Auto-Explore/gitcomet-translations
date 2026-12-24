@@ -22,19 +22,19 @@ large-repositories-watch-history-search = مشاهدة البحث في السج�
 large-repositories-chromium-kicker = Chromium · { $date }
 
 # Large repositories page: the section heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-large-repositories-chromium-title = { $time } حتى ظهور السجل والحالة على Linux
+large-repositories-chromium-title = { $seconds } ثانية حتى ظهور السجل والحالة على Linux
 
 # Large repositories page: the introduction.
 # $version: a version, such as v0.3.4.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # $count: how many runs were measured.
-# $time: a measured time with its unit, such as 1.05 s.
-# $memory: an amount of memory with its unit.
+# $seconds: a measured time in seconds, such as 1.05.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
-large-repositories-chromium-lead = فتح GitComet { $version } نسخة محلية من Chromium تضم { $commits } من commits و{ $files } من العناصر المتعقَّبة. بلغ الوسيط في عمليات التشغيل بذاكرة مؤقتة دافئة (العدد: { $count }) { $time }، وبلغ وسيط الذاكرة المقيمة عند الجاهزية { $memory }. <a class="feature-inline-link" href="/compare/#benchmark">عرض العتاد والعينات الخام وبرنامج القياس</a>.
+large-repositories-chromium-lead = فتح GitComet { $version } نسخة محلية من Chromium تضم { $commits } من commits و{ $files } من العناصر المتعقَّبة. بلغ الوسيط في عمليات التشغيل بذاكرة مؤقتة دافئة (العدد: { $count }) { $seconds } ثانية، وبلغ وسيط الذاكرة المقيمة عند الجاهزية { $residentGiB } GiB. <a class="feature-inline-link" href="/compare/#benchmark">عرض العتاد والعينات الخام وبرنامج القياس</a>.
 
 # Large repositories page: the caption of a screenshot.
 # origin: ai

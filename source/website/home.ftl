@@ -36,8 +36,8 @@ home-demo-expanded-gitcomet-demo-video-label = Expanded GitComet demo video
 home-resources-title = What GitComet gives you
 
 # Home page: a heading.
-# $time: a measured time with its unit, such as 1.05 s.
-home-resources-chromium = Chromium in { $time }
+# $seconds: a measured time in seconds, such as 1.05.
+home-resources-chromium = Chromium in { $seconds } s
 
 # Home page: text.
 # $version: a version, such as v0.3.4.

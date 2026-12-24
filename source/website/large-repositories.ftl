@@ -19,17 +19,17 @@ large-repositories-watch-history-search = Watch history search
 large-repositories-chromium-kicker = Chromium · { $date }
 
 # Large repositories page: the section heading.
-# $time: a measured time with its unit, such as 1.05 s.
-large-repositories-chromium-title = { $time } to history and status on Linux
+# $seconds: a measured time in seconds, such as 1.05.
+large-repositories-chromium-title = { $seconds } s to history and status on Linux
 
 # Large repositories page: the introduction.
 # $version: a version, such as v0.3.4.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # $count: how many runs were measured.
-# $time: a measured time with its unit, such as 1.05 s.
-# $memory: an amount of memory with its unit.
-large-repositories-chromium-lead = GitComet { $version } opened a Chromium checkout with { $commits } commits and { $files } tracked entries. The median across { $count } warm-cache launches was { $time }, with median resident memory of { $memory } at readiness. <a class="feature-inline-link" href="/compare/#benchmark">See the hardware, raw samples and benchmark script</a>.
+# $seconds: a measured time in seconds, such as 1.05.
+# $residentGiB: an amount of memory, such as 1.05.
+large-repositories-chromium-lead = GitComet { $version } opened a Chromium checkout with { $commits } commits and { $files } tracked entries. The median across { $count } warm-cache launches was { $seconds } s, with median resident memory of { $residentGiB } GiB at readiness. <a class="feature-inline-link" href="/compare/#benchmark">See the hardware, raw samples and benchmark script</a>.
 
 # Large repositories page: the caption of a screenshot.
 large-repositories-chromium-filtering-commit-graph-caption = Filtering the commit graph by author in a sample repository.

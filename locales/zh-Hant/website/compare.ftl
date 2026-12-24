@@ -25,12 +25,12 @@ compare-benchmark-title = GitComet 開啟 Chromium 需要多長時間？
 
 # Comparison page: the introduction.
 # $version: a version, such as v0.3.4.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # $count: how many runs were measured.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # origin: ai
-compare-benchmark-lead = 在 Linux 上的 { $count } 次啟動中，GitComet { $version } 載入歷史和工作區狀態的時間中位數為 <strong>{ $time }</strong>。該本機版本庫包含 { $commits } 個提交和 { $files } 個已追蹤項目。
+compare-benchmark-lead = 在 Linux 上的 { $count } 次啟動中，GitComet { $version } 載入歷史和工作區狀態的時間中位數為 <strong>{ $seconds } 秒</strong>。該本機版本庫包含 { $commits } 個提交和 { $files } 個已追蹤項目。
 
 # Comparison page: a card, its title and its text.
 # origin: ai
@@ -39,10 +39,10 @@ compare-benchmark-what-we-timed = 測量了哪段時間
 
 # Comparison page: a card, its title and its text.
 # $range: the shortest and longest time with its unit.
-# $memory: an amount of memory with its unit.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
 compare-benchmark-what-we-measured = 測量結果
-    .body = 啟動時間為 { $range }。就緒時常駐記憶體的中位數為 { $memory }。這個 Linux RSS 讀數包含常駐的檔案對應和共用頁面。記憶體峰值和私有記憶體可能有所不同。
+    .body = 啟動時間為 { $range }。就緒時常駐記憶體的中位數為 { $residentGiB } GiB。這個 Linux RSS 讀數包含常駐的檔案對應和共用頁面。記憶體峰值和私有記憶體可能有所不同。
 
 # Comparison page: a card, its title and its text.
 # $cpu: the name of a processor.

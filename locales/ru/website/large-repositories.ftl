@@ -22,19 +22,19 @@ large-repositories-watch-history-search = Видео о поиске по ист
 large-repositories-chromium-kicker = Chromium · { $date }
 
 # Large repositories page: the section heading.
-# $time: a measured time with its unit, such as 1.05 s.
+# $seconds: a measured time in seconds, such as 1.05.
 # origin: ai
-large-repositories-chromium-title = { $time } до истории и состояния в Linux
+large-repositories-chromium-title = { $seconds } с до истории и состояния в Linux
 
 # Large repositories page: the introduction.
 # $version: a version, such as v0.3.4.
 # $commits: how many commits, already formatted.
 # $files: how many files, already formatted.
 # $count: how many runs were measured.
-# $time: a measured time with its unit, such as 1.05 s.
-# $memory: an amount of memory with its unit.
+# $seconds: a measured time in seconds, such as 1.05.
+# $residentGiB: an amount of memory, such as 1.05.
 # origin: ai
-large-repositories-chromium-lead = GitComet { $version } открыл локальную копию Chromium: коммитов — { $commits }, отслеживаемых записей — { $files }. Медиана по запускам с прогретым кэшем ({ $count }) составила { $time }, а медиана резидентной памяти в момент готовности — { $memory }. <a class="feature-inline-link" href="/compare/#benchmark">Посмотреть оборудование, исходные замеры и скрипт</a>.
+large-repositories-chromium-lead = GitComet { $version } открыл локальную копию Chromium: коммитов — { $commits }, отслеживаемых записей — { $files }. Медиана по запускам с прогретым кэшем ({ $count }) составила { $seconds } с, а медиана резидентной памяти в момент готовности — { $residentGiB } ГиБ. <a class="feature-inline-link" href="/compare/#benchmark">Посмотреть оборудование, исходные замеры и скрипт</a>.
 
 # Large repositories page: the caption of a screenshot.
 # origin: ai

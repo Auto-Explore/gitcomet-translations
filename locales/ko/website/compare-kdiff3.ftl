@@ -105,7 +105,7 @@ compare-kdiff3-added-not-just-text-conflicts = 텍스트 충돌만이 아닌 지
 # KDiff3 comparison, Added section: a card, its title and its text.
 # origin: ai
 compare-kdiff3-added-full-git-client-behind = 뒤에는 완전한 Git 클라이언트
-    .body = 원한다면 기록, 스테이징, 리베이스, blame까지 갖춘 완전한 Git GUI로도 쓸 수 있습니다. <a href="/features/">할 수 있는 다른 일 보기</a>.
+    .body = 원한다면 히스토리, 스테이징, 리베이스, blame까지 갖춘 완전한 Git GUI로도 쓸 수 있습니다. <a href="/features/">할 수 있는 다른 일 보기</a>.
 
 # KDiff3 comparison, Added section: a card, its title and its text.
 # origin: ai

@@ -117,7 +117,7 @@
     "text_hash": "935e999c5686"
   },
   "features-history-filter-down-change-want": {
-    "ai_hash": "a47bb61f6b40",
+    "ai_hash": "3f0a41ebc021",
     "edited_by": [],
     "guidance_hash": "35ae079fa3ed",
     "origin": "ai",
@@ -127,10 +127,10 @@
     "source_hash": "4dccafad3528",
     "stale": false,
     "suggestion": null,
-    "text_hash": "a47bb61f6b40"
+    "text_hash": "3f0a41ebc021"
   },
   "features-history-kicker": {
-    "ai_hash": "6e8b375a38c1",
+    "ai_hash": "3180c154d1ea",
     "edited_by": [],
     "guidance_hash": "4cb0089496dd",
     "origin": "ai",
@@ -140,10 +140,10 @@
     "source_hash": "0e7696009337",
     "stale": false,
     "suggestion": null,
-    "text_hash": "6e8b375a38c1"
+    "text_hash": "3180c154d1ea"
   },
   "features-history-lead": {
-    "ai_hash": "ccce373d0e8f",
+    "ai_hash": "7218ed410e55",
     "edited_by": [],
     "guidance_hash": "6873f348fa91",
     "origin": "ai",
@@ -153,7 +153,7 @@
     "source_hash": "0ec6f5700fb5",
     "stale": false,
     "suggestion": null,
-    "text_hash": "ccce373d0e8f"
+    "text_hash": "7218ed410e55"
   },
   "features-history-rendered-commit-graph": {
     "ai_hash": "043f7c06599a",
@@ -169,7 +169,7 @@
     "text_hash": "043f7c06599a"
   },
   "features-history-title": {
-    "ai_hash": "5f489f70da4b",
+    "ai_hash": "420b89ec2c76",
     "edited_by": [],
     "guidance_hash": "d8427d138395",
     "origin": "ai",
@@ -179,7 +179,7 @@
     "source_hash": "cdd70618998f",
     "stale": false,
     "suggestion": null,
-    "text_hash": "5f489f70da4b"
+    "text_hash": "420b89ec2c76"
   },
   "features-intro": {
     "ai_hash": "2f1617d8fc6e",
@@ -312,7 +312,7 @@
     "text_hash": "3fcb087f0346"
   },
   "features-repository-bare-repositories": {
-    "ai_hash": "7c46cd0ba705",
+    "ai_hash": "f59ddfd99799",
     "edited_by": [],
     "guidance_hash": "2dc3165c510c",
     "origin": "ai",
@@ -322,10 +322,10 @@
     "source_hash": "84b3021b4f54",
     "stale": false,
     "suggestion": null,
-    "text_hash": "7c46cd0ba705"
+    "text_hash": "f59ddfd99799"
   },
   "features-repository-blame-reads-like-history": {
-    "ai_hash": "e8ea1c93375c",
+    "ai_hash": "d711220ac374",
     "edited_by": [],
     "guidance_hash": "35ae079fa3ed",
     "origin": "ai",
@@ -335,7 +335,7 @@
     "source_hash": "592dea12eaa1",
     "stale": false,
     "suggestion": null,
-    "text_hash": "e8ea1c93375c"
+    "text_hash": "d711220ac374"
   },
   "features-repository-blame-shaded-by-caption": {
     "ai_hash": "a6cd8773fade",
@@ -494,7 +494,7 @@
     "text_hash": "18aa8734a831"
   },
   "features-review-diff-beside-history": {
-    "ai_hash": "271b5717df9b",
+    "ai_hash": "5c3cc5db95fd",
     "edited_by": [],
     "guidance_hash": "35ae079fa3ed",
     "origin": "ai",
@@ -504,7 +504,7 @@
     "source_hash": "2c1125cb8058",
     "stale": false,
     "suggestion": null,
-    "text_hash": "271b5717df9b"
+    "text_hash": "5c3cc5db95fd"
   },
   "features-review-every-file-one-view": {
     "ai_hash": "a74eb39779fa",
@@ -689,7 +689,7 @@
     "text_hash": "734920224350"
   },
   "features-rewriting-kicker": {
-    "ai_hash": "a240988709f7",
+    "ai_hash": "88858f5c0a24",
     "edited_by": [],
     "guidance_hash": "4cb0089496dd",
     "origin": "ai",
@@ -699,10 +699,10 @@
     "source_hash": "5a78b1ebc34c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "a240988709f7"
+    "text_hash": "88858f5c0a24"
   },
   "features-rewriting-lead": {
-    "ai_hash": "c7ea891e06e6",
+    "ai_hash": "54d938fdf4e7",
     "edited_by": [],
     "guidance_hash": "4cb0089496dd",
     "origin": "ai",
@@ -712,7 +712,7 @@
     "source_hash": "78520aee0bb7",
     "stale": false,
     "suggestion": null,
-    "text_hash": "c7ea891e06e6"
+    "text_hash": "54d938fdf4e7"
   },
   "features-rewriting-title": {
     "ai_hash": "258824060a1c",

@@ -26,33 +26,33 @@
     "text_hash": "74c8f14f1dd9"
   },
   "large-repositories-chromium-lead": {
-    "ai_hash": "9f4a3430d3d9",
+    "ai_hash": "d8df9a70f44a",
     "edited_by": [],
     "guidance_hash": "9a1329bb2a4b",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
     "reviewed_by": [],
-    "source_hash": "f2032c39bfb7",
+    "source_hash": "e583fdde06c7",
     "stale": false,
     "suggestion": null,
-    "text_hash": "9f4a3430d3d9"
+    "text_hash": "d8df9a70f44a"
   },
   "large-repositories-chromium-title": {
-    "ai_hash": "cb3bca17f09a",
+    "ai_hash": "8c81835b1808",
     "edited_by": [],
     "guidance_hash": "4cb0089496dd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
     "reviewed_by": [],
-    "source_hash": "ad93687797d0",
+    "source_hash": "a8e8710c2eae",
     "stale": false,
     "suggestion": null,
-    "text_hash": "cb3bca17f09a"
+    "text_hash": "8c81835b1808"
   },
   "large-repositories-evaluate-check-memory-over-time": {
-    "ai_hash": "0329121527a7",
+    "ai_hash": "b10bcacc4bab",
     "edited_by": [],
     "guidance_hash": "4cb0089496dd",
     "origin": "ai",
@@ -62,10 +62,10 @@
     "source_hash": "118cae333013",
     "stale": false,
     "suggestion": null,
-    "text_hash": "0329121527a7"
+    "text_hash": "b10bcacc4bab"
   },
   "large-repositories-evaluate-find-older-commit": {
-    "ai_hash": "7601d41f1fe0",
+    "ai_hash": "29358b4d35bd",
     "edited_by": [],
     "guidance_hash": "35ae079fa3ed",
     "origin": "ai",
@@ -75,7 +75,7 @@
     "source_hash": "b93793112720",
     "stale": false,
     "suggestion": null,
-    "text_hash": "7601d41f1fe0"
+    "text_hash": "29358b4d35bd"
   },
   "large-repositories-evaluate-include-large-assets": {
     "ai_hash": "638e4a62f031",
@@ -130,7 +130,7 @@
     "text_hash": "33b0b3a938d6"
   },
   "large-repositories-evaluate-review-large-diff": {
-    "ai_hash": "9c6dfa42b6c4",
+    "ai_hash": "aec7860c4b37",
     "edited_by": [],
     "guidance_hash": "35ae079fa3ed",
     "origin": "ai",
@@ -140,7 +140,7 @@
     "source_hash": "91cbbcc9e3a1",
     "stale": false,
     "suggestion": null,
-    "text_hash": "9c6dfa42b6c4"
+    "text_hash": "aec7860c4b37"
   },
   "large-repositories-evaluate-separate-work-progress": {
     "ai_hash": "eff68e1e44d8",
@@ -182,7 +182,7 @@
     "text_hash": "8154ee2fa93f"
   },
   "large-repositories-intro": {
-    "ai_hash": "d3de5cab105a",
+    "ai_hash": "3a2d651e042f",
     "edited_by": [],
     "guidance_hash": "d2192b10825b",
     "origin": "ai",
@@ -192,10 +192,10 @@
     "source_hash": "2e98dcacd9b3",
     "stale": false,
     "suggestion": null,
-    "text_hash": "d3de5cab105a"
+    "text_hash": "3a2d651e042f"
   },
   "large-repositories-page": {
-    "ai_hash": "7fdb753e9a91",
+    "ai_hash": "0305235a1eed",
     "edited_by": [],
     "guidance_hash": "69d46672d733",
     "origin": "ai",
@@ -205,10 +205,10 @@
     "source_hash": "88fc56046876",
     "stale": false,
     "suggestion": null,
-    "text_hash": "7fdb753e9a91"
+    "text_hash": "0305235a1eed"
   },
   "large-repositories-question-can-i-narrow-monorepo": {
-    "ai_hash": "bbaf1eba8032",
+    "ai_hash": "b93ba74088c7",
     "edited_by": [],
     "guidance_hash": "013153710bb7",
     "origin": "ai",
@@ -218,7 +218,7 @@
     "source_hash": "807149c68bb6",
     "stale": false,
     "suggestion": null,
-    "text_hash": "bbaf1eba8032"
+    "text_hash": "b93ba74088c7"
   },
   "large-repositories-question-does-free-client-support": {
     "ai_hash": "1387de3f4469",
@@ -234,7 +234,7 @@
     "text_hash": "1387de3f4469"
   },
   "large-repositories-question-does-gitcomet-need-entire": {
-    "ai_hash": "de3bb6955f70",
+    "ai_hash": "0a44cdf23c62",
     "edited_by": [],
     "guidance_hash": "97cac5badf9d",
     "origin": "ai",
@@ -244,7 +244,7 @@
     "source_hash": "b6621db5abe3",
     "stale": false,
     "suggestion": null,
-    "text_hash": "de3bb6955f70"
+    "text_hash": "0a44cdf23c62"
   },
   "large-repositories-questions-title": {
     "ai_hash": "1f30928717a5",
@@ -260,7 +260,7 @@
     "text_hash": "1f30928717a5"
   },
   "large-repositories-watch-history-search": {
-    "ai_hash": "81497b06c1aa",
+    "ai_hash": "3ba907510335",
     "edited_by": [],
     "guidance_hash": "4cb0089496dd",
     "origin": "ai",
@@ -270,6 +270,6 @@
     "source_hash": "7d5eb99050dc",
     "stale": false,
     "suggestion": null,
-    "text_hash": "81497b06c1aa"
+    "text_hash": "3ba907510335"
   }
 }

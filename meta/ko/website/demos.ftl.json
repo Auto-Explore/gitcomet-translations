@@ -13,7 +13,7 @@
     "text_hash": "a315f0f5509d"
   },
   "video-auto-fetch": {
-    "ai_hash": "09ba7e06df88",
+    "ai_hash": "c052c88ff0ba",
     "edited_by": [],
     "guidance_hash": "28496eb6443f",
     "origin": "ai",
@@ -23,7 +23,7 @@
     "source_hash": "d9b9c68b0979",
     "stale": false,
     "suggestion": null,
-    "text_hash": "09ba7e06df88"
+    "text_hash": "c052c88ff0ba"
   },
   "video-cherry-pick": {
     "ai_hash": "308be585d6ff",
@@ -65,7 +65,7 @@
     "text_hash": "04501c79314b"
   },
   "video-history": {
-    "ai_hash": "ae7cb9f4d3ed",
+    "ai_hash": "ed18005c8ac7",
     "edited_by": [],
     "guidance_hash": "c19bc31446c6",
     "origin": "ai",
@@ -75,7 +75,7 @@
     "source_hash": "7c0c1134c3d0",
     "stale": false,
     "suggestion": null,
-    "text_hash": "ae7cb9f4d3ed"
+    "text_hash": "ed18005c8ac7"
   },
   "video-intro": {
     "ai_hash": "da1dc4f396f9",
@@ -143,7 +143,7 @@
     "text_hash": "d228feb545a4"
   },
   "video-rebase": {
-    "ai_hash": "f19f8a084f7b",
+    "ai_hash": "f31bc9aa1f1a",
     "edited_by": [],
     "guidance_hash": "497780a2582e",
     "origin": "ai",
@@ -153,10 +153,10 @@
     "source_hash": "7c8663920df2",
     "stale": false,
     "suggestion": null,
-    "text_hash": "f19f8a084f7b"
+    "text_hash": "f31bc9aa1f1a"
   },
   "video-staging": {
-    "ai_hash": "b644e5fe801e",
+    "ai_hash": "4ea298225089",
     "edited_by": [],
     "guidance_hash": "635226761cd4",
     "origin": "ai",
@@ -166,7 +166,7 @@
     "source_hash": "8d5826b192ba",
     "stale": false,
     "suggestion": null,
-    "text_hash": "b644e5fe801e"
+    "text_hash": "4ea298225089"
   },
   "video-themes": {
     "ai_hash": "aa6ec6541bb5",
