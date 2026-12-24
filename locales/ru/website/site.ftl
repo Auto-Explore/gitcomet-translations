@@ -56,7 +56,7 @@ site-menu = Главное меню
 
 # Main menu and footer.
 # origin: ai
-site-features = Возможности
+site-features = Функции
 
 # Main menu and footer.
 # origin: ai
@@ -76,7 +76,7 @@ site-desktop-downloads = Загрузки для компьютера
 
 # Main menu and footer.
 # origin: ai
-site-changelog = История версий
+site-changelog = Версии
 
 # Main menu: the documentation.
 # origin: ai

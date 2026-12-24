@@ -83,14 +83,14 @@ The products only read this repository. Each one pins a commit and reads the tex
 
 | Language | Tier | Messages | AI only | Edited | Reviewed | Stale | Not yet translated |
 |---|---|---:|---:|---:|---:|---:|---:|
-| Chinese (Simplified) (`zh-Hans`) | ai | 963 | 915 | 0 | 0 | 0 | 48 |
-| Chinese (Traditional) (`zh-Hant`) | ai | 963 | 915 | 0 | 0 | 0 | 48 |
-| Spanish (`es`) | ai | 963 | 915 | 0 | 0 | 0 | 48 |
-| Japanese (`ja`) | ai | 963 | 915 | 0 | 0 | 0 | 48 |
-| Korean (`ko`) | ai | 963 | 915 | 0 | 0 | 0 | 48 |
-| Russian (`ru`) | ai | 963 | 915 | 0 | 0 | 0 | 48 |
-| Arabic (`ar`) | ai | 963 | 915 | 0 | 0 | 0 | 48 |
-| Hindi (`hi`) | ai | 963 | 915 | 0 | 0 | 0 | 48 |
+| Chinese (Simplified) (`zh-Hans`) | ai | 963 | 918 | 0 | 0 | 0 | 45 |
+| Chinese (Traditional) (`zh-Hant`) | ai | 963 | 918 | 0 | 0 | 0 | 45 |
+| Spanish (`es`) | ai | 963 | 918 | 0 | 0 | 0 | 45 |
+| Japanese (`ja`) | ai | 963 | 918 | 0 | 0 | 0 | 45 |
+| Korean (`ko`) | ai | 963 | 918 | 0 | 0 | 0 | 45 |
+| Russian (`ru`) | ai | 963 | 918 | 0 | 0 | 0 | 45 |
+| Arabic (`ar`) | ai | 963 | 918 | 0 | 0 | 0 | 45 |
+| Hindi (`hi`) | ai | 963 | 918 | 0 | 0 | 0 | 45 |
 
 <!-- status:end -->
 

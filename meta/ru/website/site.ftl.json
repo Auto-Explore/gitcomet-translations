@@ -884,7 +884,7 @@
     "text_hash": "7cb4db76c2e3"
   },
   "site-changelog": {
-    "ai_hash": "d9e429145742",
+    "ai_hash": "bf92ee7c862e",
     "edited_by": [],
     "guidance_hash": "289f5001c5fc",
     "origin": "ai",
@@ -894,7 +894,7 @@
     "source_hash": "ead07c84baac",
     "stale": false,
     "suggestion": null,
-    "text_hash": "d9e429145742"
+    "text_hash": "bf92ee7c862e"
   },
   "site-compare": {
     "ai_hash": "c2a9007babf2",
@@ -988,7 +988,7 @@
     "text_hash": "a3ca1c94161e"
   },
   "site-features": {
-    "ai_hash": "04afc09e60bd",
+    "ai_hash": "01cd89a2084d",
     "edited_by": [],
     "guidance_hash": "289f5001c5fc",
     "origin": "ai",
@@ -998,7 +998,7 @@
     "source_hash": "5697d03daef4",
     "stale": false,
     "suggestion": null,
-    "text_hash": "04afc09e60bd"
+    "text_hash": "01cd89a2084d"
   },
   "site-get-pro": {
     "ai_hash": "9a8ce645b4d3",
