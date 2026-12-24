@@ -7,3 +7,4 @@ These notes apply to every surface. A change here needs approval from a Korean r
 - **Spacing.** Follow standard Korean word spacing. Put a space between Korean and Latin words where Korean spacing would.
 - **Particles.** A particle after a placeholder or an English word must not depend on how the word ends. Use forms that work either way, such as (으)로 and 을(를), or rephrase.
 - **Punctuation.** Use ASCII punctuation. No full stop on labels and buttons.
+- **Names in the apps.** GitComet's menus, buttons and settings are in English until the apps are translated. Pages keep these names in English, in the same bold type.

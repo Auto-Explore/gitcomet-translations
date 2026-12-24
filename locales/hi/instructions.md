@@ -8,3 +8,4 @@ These notes apply to every surface. A change here needs approval from a Hindi re
 - **Punctuation.** End sentences with the danda (।). Use ASCII question marks, commas and quotation marks. No danda on labels and buttons.
 - **Digits.** Western digits (0 to 9).
 - **Nuqta.** Write the nuqta in loanwords where it is standard: फ़ाइल, ज़िप.
+- **Names in the apps.** GitComet's menus, buttons and settings are in English until the apps are translated. Pages keep these names in English, in the same bold type.

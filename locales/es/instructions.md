@@ -10,3 +10,4 @@ These notes apply to every surface. A change here needs approval from a Spanish 
 - **Capitalisation.** Sentence case for titles, buttons and menu items. Do not capitalise each word as English does.
 - **Buttons.** An infinitive: Guardar, Enviar cambios.
 - **Length.** Spanish runs about 25% longer than English. Prefer a shorter wording over an abbreviation.
+- **Names in the apps.** GitComet's menus, buttons and settings are in English until the apps are translated. Pages keep these names in English, in the same bold type.

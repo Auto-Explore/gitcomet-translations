@@ -8,3 +8,4 @@ These notes apply to every surface. A change here needs approval from a Japanese
 - **Spacing.** No spaces between Japanese text and Latin words or digits, except where the English term itself contains a space.
 - **Katakana.** For loanwords that are not Git terms, use the standard katakana forms and keep the long vowel mark: ユーザー, サーバー, フォルダー.
 - **Numbers.** Half-width digits.
+- **Names in the apps.** GitComet's menus, buttons and settings are in English until the apps are translated. Pages keep these names in English, in the same bold type.
