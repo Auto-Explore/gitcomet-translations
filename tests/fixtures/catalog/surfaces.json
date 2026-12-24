@@ -13,12 +13,14 @@
     { "id": "docs", "format": "markdown", "owner": "Auto-Explore/gitcomet_docs", "path": "src/**/*.md",
       "consumers": ["Docs build"], "packages": ["npm"],
       "fields": ["title", "description", "navTitle", "sectionTitle"] },
+    { "id": "docs-ui", "format": "fluent", "owner": "Auto-Explore/gitcomet_docs", "path": "src/i18n/en/*.ftl",
+      "consumers": ["Docs build"], "packages": ["npm"] },
     { "id": "readme", "format": "markdown", "owner": "Auto-Explore/GitComet", "path": "README.md",
       "consumers": ["Readers on GitHub"], "packages": [] }
   ],
   "never": [
     "LICENSE*", "NOTICE", "CLA*.md", "AI_POLICY.md", "CONTRIBUTING.md", "TRANSLATIONS_POLICY.md",
-    "legal/**", "**/legal/**", "**/eula/**", "**/eula.md", "**/terms*.md", "**/privacy*.md",
+    "legal/**", "**/legal/**", "**/eula/**", "**/eula.md", "**/terms*.md", "**/privacy.md", "**/privacy-policy*.md",
     "**/subprocessors*.md", "**/security-overview*.md", "**/accessibility-statement*.md"
   ]
 }

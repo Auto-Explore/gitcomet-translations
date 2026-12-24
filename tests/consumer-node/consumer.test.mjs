@@ -54,6 +54,12 @@ test("the docs export lists only docs pages", async () => {
   assert.equal(typeof docs.files, "undefined");
 });
 
+test("the docs-ui export reads only the documentation site's own text", async () => {
+  const ui = await load("gitcomet-translations/docs-ui");
+  assert.deepEqual(ui.files("en").map((f) => f.path), ["ui.ftl"]);
+  assert.deepEqual(ui.files("ar"), []);
+});
+
 test("the website export reads only website text", async () => {
   const website = await load("gitcomet-translations/website");
   assert.deepEqual(website.files("en").map((f) => f.path), ["home.ftl"]);

@@ -33,7 +33,8 @@ The **surfaces** are:
 | `portal` | The GitComet Pro account portal | GitComet Pro |
 | `mail` | Emails from GitComet Pro | GitComet Pro |
 | `website` | gitcomet.dev | The website |
-| `docs` | The documentation | The documentation |
+| `docs` | The pages of docs.gitcomet.dev | The documentation |
+| `docs-ui` | The menus, search and notes around those pages | The documentation |
 | `readme` | The GitComet README | [GitComet](https://github.com/Auto-Explore/GitComet) |
 
 A file keeps its name across languages: `source/desktop/history.ftl` is translated in `locales/ar/desktop/history.ftl`, and `source/docs/getting-started/index.md` in `locales/ar/docs/getting-started/index.md`.
@@ -82,14 +83,14 @@ The products only read this repository. Each one pins a commit and reads the tex
 
 | Language | Tier | Messages | AI only | Edited | Reviewed | Stale | Not yet translated |
 |---|---|---:|---:|---:|---:|---:|---:|
-| Chinese (Simplified) (`zh-Hans`) | ai | 0 | 0 | 0 | 0 | 0 | 0 |
-| Chinese (Traditional) (`zh-Hant`) | ai | 0 | 0 | 0 | 0 | 0 | 0 |
-| Spanish (`es`) | ai | 0 | 0 | 0 | 0 | 0 | 0 |
-| Japanese (`ja`) | ai | 0 | 0 | 0 | 0 | 0 | 0 |
-| Korean (`ko`) | ai | 0 | 0 | 0 | 0 | 0 | 0 |
-| Russian (`ru`) | ai | 0 | 0 | 0 | 0 | 0 | 0 |
-| Arabic (`ar`) | ai | 0 | 0 | 0 | 0 | 0 | 0 |
-| Hindi (`hi`) | ai | 0 | 0 | 0 | 0 | 0 | 0 |
+| Chinese (Simplified) (`zh-Hans`) | ai | 704 | 0 | 0 | 0 | 0 | 704 |
+| Chinese (Traditional) (`zh-Hant`) | ai | 704 | 0 | 0 | 0 | 0 | 704 |
+| Spanish (`es`) | ai | 704 | 0 | 0 | 0 | 0 | 704 |
+| Japanese (`ja`) | ai | 704 | 0 | 0 | 0 | 0 | 704 |
+| Korean (`ko`) | ai | 704 | 0 | 0 | 0 | 0 | 704 |
+| Russian (`ru`) | ai | 704 | 0 | 0 | 0 | 0 | 704 |
+| Arabic (`ar`) | ai | 704 | 0 | 0 | 0 | 0 | 704 |
+| Hindi (`hi`) | ai | 704 | 0 | 0 | 0 | 0 | 704 |
 
 <!-- status:end -->
 
