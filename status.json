@@ -1,20 +1,20 @@
 {
   "locales": {
     "ar": {
-      "ai": 958,
+      "ai": 959,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 5,
+      "missing": 4,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
         "docs": {
-          "ai": 55,
+          "ai": 56,
           "edited": 0,
           "low_score": 0,
           "messages": 60,
-          "missing": 5,
+          "missing": 4,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -43,20 +43,20 @@
       "tier": "ai"
     },
     "es": {
-      "ai": 958,
+      "ai": 959,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 5,
+      "missing": 4,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
         "docs": {
-          "ai": 55,
+          "ai": 56,
           "edited": 0,
           "low_score": 0,
           "messages": 60,
-          "missing": 5,
+          "missing": 4,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -85,20 +85,20 @@
       "tier": "ai"
     },
     "hi": {
-      "ai": 958,
+      "ai": 959,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 5,
+      "missing": 4,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
         "docs": {
-          "ai": 55,
+          "ai": 56,
           "edited": 0,
           "low_score": 0,
           "messages": 60,
-          "missing": 5,
+          "missing": 4,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -127,20 +127,20 @@
       "tier": "ai"
     },
     "ja": {
-      "ai": 958,
+      "ai": 959,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 5,
+      "missing": 4,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
         "docs": {
-          "ai": 55,
+          "ai": 56,
           "edited": 0,
           "low_score": 0,
           "messages": 60,
-          "missing": 5,
+          "missing": 4,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -169,20 +169,20 @@
       "tier": "ai"
     },
     "ko": {
-      "ai": 958,
+      "ai": 959,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 5,
+      "missing": 4,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
         "docs": {
-          "ai": 55,
+          "ai": 56,
           "edited": 0,
           "low_score": 0,
           "messages": 60,
-          "missing": 5,
+          "missing": 4,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -211,20 +211,20 @@
       "tier": "ai"
     },
     "ru": {
-      "ai": 958,
+      "ai": 959,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 5,
+      "missing": 4,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
         "docs": {
-          "ai": 55,
+          "ai": 56,
           "edited": 0,
           "low_score": 0,
           "messages": 60,
-          "missing": 5,
+          "missing": 4,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -253,20 +253,20 @@
       "tier": "ai"
     },
     "zh-Hans": {
-      "ai": 958,
+      "ai": 959,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 5,
+      "missing": 4,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
         "docs": {
-          "ai": 55,
+          "ai": 56,
           "edited": 0,
           "low_score": 0,
           "messages": 60,
-          "missing": 5,
+          "missing": 4,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
@@ -295,20 +295,20 @@
       "tier": "ai"
     },
     "zh-Hant": {
-      "ai": 958,
+      "ai": 959,
       "edited": 0,
       "low_score": 0,
       "messages": 963,
-      "missing": 5,
+      "missing": 4,
       "reviewed": 0,
       "stale": 0,
       "surfaces": {
         "docs": {
-          "ai": 55,
+          "ai": 56,
           "edited": 0,
           "low_score": 0,
           "messages": 60,
-          "missing": 5,
+          "missing": 4,
           "reviewed": 0,
           "stale": 0,
           "tier": "ai"
