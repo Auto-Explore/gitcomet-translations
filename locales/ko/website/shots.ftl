@@ -32,15 +32,15 @@ shot-line-staging-control = 스테이징하지 않은 변경 사항 옆에 Stage
 
 # A screenshot.
 # origin: ai
-shot-staging-actions = 변경된 줄 두 개를 선택하고 오른쪽 클릭 메뉴에서 Stage lines (2)를 강조한 GitComet. 다른 수정은 스테이징하지 않은 상태
+shot-staging-actions = 변경된 줄 두 개를 선택하고 상황에 맞는 메뉴에서 Stage lines (2)를 강조한 GitComet. 다른 수정은 스테이징하지 않은 상태
 
 # A screenshot.
 # origin: ai
-shot-commit-actions = feature/smart-search의 커밋을 선택하고 오른쪽 클릭 메뉴에서 Cherry-pick을 강조한 GitComet. 변경 사항을 main에 적용하기 직전
+shot-commit-actions = feature/smart-search의 커밋을 선택하고 상황에 맞는 메뉴에서 Cherry-pick을 강조한 GitComet. 변경 사항을 main에 적용하기 직전
 
 # A screenshot.
 # origin: ai
-shot-branch-actions = feature/smart-search의 오른쪽 클릭 메뉴에서 Compare with main을 강조한 GitComet. 병합, 스쿼시, 리베이스 작업도 함께 보임
+shot-branch-actions = feature/smart-search의 상황에 맞는 메뉴에서 Compare with main을 강조한 GitComet. 병합, 스쿼시, 리베이스 작업도 함께 보임
 
 # A screenshot.
 # origin: ai

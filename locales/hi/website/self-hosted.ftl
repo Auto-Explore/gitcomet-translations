@@ -80,7 +80,7 @@ self-hosted-question-does-connecting-forge-give = क्या होस्ट�
 # Self-hosted review page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
 self-hosted-question-where-do-forge-tokens = होस्टिंग सेवा के token और समीक्षा की टिप्पणियाँ कहाँ जाती हैं?
-    .answer = होस्टिंग सेवा के credentials ऑपरेटिंग सिस्टम के keychain में रखे जाते हैं। प्रकाशित टिप्पणियाँ, मंज़ूरियाँ और merge सीधे होस्टिंग सेवा को जाते हैं। वैकल्पिक AI सुविधाएँ चालू करने पर उनके अनुरोध आपके चुने हुए प्रदाता को जाते हैं।
+    .answer = होस्टिंग सेवा के credentials ऑपरेटिंग सिस्टम के keychain में रखे जाते हैं। प्रकाशित टिप्पणियाँ, मंज़ूरियाँ और merge सीधे होस्टिंग सेवा को जाते हैं। वैकल्पिक AI सुविधाएँ चालू करने पर उनके अनुरोध आपके चुने हुए प्रोवाइडर को जाते हैं।
 
 # Self-hosted review page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai

@@ -37,4 +37,4 @@ GitComet Pro, GitComet का सशुल्क संस्करण है।
 
 हर संस्करण के release notes [GitComet Pro के changelog](https://gitcomet.dev/pro/changelog/) में हैं।
 
-[GitComet Pro का reference](/gitcomet-pro/) projects और profiles, single sign-on, गोपनीयता और सहायता, और [होस्टिंग सेवाओं की सुविधा तालिका](/gitcomet-pro/forge-support-matrix/) के बारे में है।
+[GitComet Pro का reference](/gitcomet-pro/) प्रोजेक्ट और प्रोफ़ाइल, single sign-on, गोपनीयता और सहायता, और [होस्टिंग सेवाओं की सुविधा तालिका](/gitcomet-pro/forge-support-matrix/) के बारे में है।

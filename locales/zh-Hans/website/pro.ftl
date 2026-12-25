@@ -157,7 +157,7 @@ pro-agents-provider-none = 用你自己的服务商，或者都不用
 
 # GitComet Pro page, Coding agents and AI section: a card, its title and its text.
 # origin: ai
-pro-agents-projects-profiles = 项目和配置
+pro-agents-projects-profiles = 项目与配置文件
     .body = 将仓库分组为项目，并为每个项目切换 Git 身份，工作提交和个人提交永远不会混在一起。
 
 # GitComet Pro page, Local by design section: the small label above the section heading.

@@ -676,7 +676,7 @@
     "text_hash": "e054caac4797"
   },
   "features-rewriting-interactive-rebase": {
-    "ai_hash": "734920224350",
+    "ai_hash": "63e5d84632b8",
     "edited_by": [],
     "guidance_hash": "89b9433a71e2",
     "origin": "ai",
@@ -686,7 +686,7 @@
     "source_hash": "0dff2807f6bb",
     "stale": false,
     "suggestion": null,
-    "text_hash": "734920224350"
+    "text_hash": "63e5d84632b8"
   },
   "features-rewriting-kicker": {
     "ai_hash": "88858f5c0a24",

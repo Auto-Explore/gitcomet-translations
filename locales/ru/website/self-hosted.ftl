@@ -80,7 +80,7 @@ self-hosted-question-does-connecting-forge-give = Даёт ли подключе
 # Self-hosted review page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
 self-hosted-question-where-do-forge-tokens = Куда попадают токены хостинга и комментарии ревью?
-    .answer = Учётные данные хостинга хранятся в связке ключей операционной системы. Опубликованные комментарии, одобрения и слияния отправляются напрямую на хостинг. Если включить дополнительные функции ИИ, их запросы уходят выбранному вами поставщику.
+    .answer = Учётные данные хостинга хранятся в связке ключей операционной системы. Опубликованные комментарии, одобрения и слияния отправляются напрямую на хостинг. Если включить дополнительные функции ИИ, их запросы уходят выбранному вами провайдеру.
 
 # Self-hosted review page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai

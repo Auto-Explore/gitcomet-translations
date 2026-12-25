@@ -13,7 +13,7 @@
     "text_hash": "eab08cca86e3"
   },
   "shot-branch-actions": {
-    "ai_hash": "fe680ef60dfe",
+    "ai_hash": "71f95935e31c",
     "edited_by": [],
     "guidance_hash": "7fa0395acc41",
     "origin": "ai",
@@ -23,7 +23,7 @@
     "source_hash": "4a9f3400774c",
     "stale": false,
     "suggestion": null,
-    "text_hash": "fe680ef60dfe"
+    "text_hash": "71f95935e31c"
   },
   "shot-command-palette": {
     "ai_hash": "4f7947267ead",
@@ -39,7 +39,7 @@
     "text_hash": "4f7947267ead"
   },
   "shot-commit-actions": {
-    "ai_hash": "5e0ed7fbfa9e",
+    "ai_hash": "d4ad730f00c2",
     "edited_by": [],
     "guidance_hash": "175a6bf30102",
     "origin": "ai",
@@ -49,7 +49,7 @@
     "source_hash": "a8b11d120629",
     "stale": false,
     "suggestion": null,
-    "text_hash": "5e0ed7fbfa9e"
+    "text_hash": "d4ad730f00c2"
   },
   "shot-diff-split": {
     "ai_hash": "d3ba938642b3",
@@ -156,7 +156,7 @@
     "text_hash": "9d6a38f9d5b2"
   },
   "shot-staging-actions": {
-    "ai_hash": "7263eaa93c45",
+    "ai_hash": "51cf7e010645",
     "edited_by": [],
     "guidance_hash": "7ef53ccce52a",
     "origin": "ai",
@@ -166,7 +166,7 @@
     "source_hash": "0afac66350b7",
     "stale": false,
     "suggestion": null,
-    "text_hash": "7263eaa93c45"
+    "text_hash": "51cf7e010645"
   },
   "shot-theme-dark": {
     "ai_hash": "2ad82d2876d5",

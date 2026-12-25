@@ -37,4 +37,4 @@ GitComet Pro 是 GitComet 的付费版。它是同一个桌面 Git 客户端，�
 
 各版本的发布说明见 [GitComet Pro 更新日志](https://gitcomet.dev/pro/changelog/)。
 
-[GitComet Pro 参考](/gitcomet-pro/)介绍项目与配置方案、单点登录、隐私与支持，以及[代码托管平台支持表](/gitcomet-pro/forge-support-matrix/)。
+[GitComet Pro 参考](/gitcomet-pro/)介绍项目与配置文件、单点登录、隐私与支持，以及[代码托管平台支持表](/gitcomet-pro/forge-support-matrix/)。

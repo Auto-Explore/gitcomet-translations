@@ -147,7 +147,7 @@ features-rewriting-lead = 히스토리 다시 쓰기야말로 GUI가 제 몫을 
 # Features page, Rewriting section: a card, its title and its text.
 # origin: ai
 features-rewriting-interactive-rebase = 대화형 리베이스
-    .body = 커밋의 오른쪽 클릭 메뉴에서 대화형 리베이스를 시작하십시오. 커밋을 드래그해 순서를 바꾼 다음 pick, reword, squash, fixup 또는 drop을 선택합니다. Autosquash는 Git과 같은 방식으로 <code>fixup!</code> 및 <code>squash!</code> 커밋을 묶습니다.
+    .body = 커밋의 상황에 맞는 메뉴에서 대화형 리베이스를 시작하십시오. 커밋을 드래그해 순서를 바꾼 다음 pick, reword, squash, fixup 또는 drop을 선택합니다. Autosquash는 Git과 같은 방식으로 <code>fixup!</code> 및 <code>squash!</code> 커밋을 묶습니다.
 
 # Features page, Rewriting section: a card, its title and its text.
 # origin: ai
