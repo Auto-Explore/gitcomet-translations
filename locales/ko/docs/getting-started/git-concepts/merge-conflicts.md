@@ -65,4 +65,4 @@ GitComet은 충돌이 난 파일에 대화형 해결 화면을 엽니다. 기준
 
 양방향 및 3방향 선택 키, 줄 수동 정렬, 저장과 스테이징의 차이는 [대화형 충돌 해결](/diff-and-merge-tools/#interactive-conflict-resolution)을 참고하십시오. 같은 안내서에서 명령줄에서 GitComet을 `git mergetool`로 사용하는 방법도 설명합니다.
 
-진행 중인 병합을 그만두려면 저장소 작업 표시줄의 **MERGING** 옆에 있는 **Abort merge**를 사용하고 확인합니다. 충돌 해결 작업은 모두 사라집니다. 자세한 내용과 이미 끝난 병합을 되돌리는 방법은 [병합 중단 또는 되돌리기](/getting-started/undoing-a-merge/)를 참고하십시오.
+진행 중인 병합을 그만두려면 저장소 작업 모음의 **MERGING** 옆에 있는 **Abort merge**를 사용하고 확인합니다. 충돌 해결 작업은 모두 사라집니다. 자세한 내용과 이미 끝난 병합을 되돌리는 방법은 [병합 중단 또는 되돌리기](/getting-started/undoing-a-merge/)를 참고하십시오.

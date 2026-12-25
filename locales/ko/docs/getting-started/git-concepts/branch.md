@@ -214,8 +214,8 @@ GitComet의 브랜치 정보는 몇 가지 중요한 질문에 빠르게 답해 
 GitComet은 Git Flow를 직접 실행하므로 따로 설치할 것이 없으며, git-flow AVH, git-flow-next, Sourcetree로 설정한 저장소에서도 동작합니다.
 
 1. **Repository Settings** → **Git Flow**를 열고 **Classic**, **GitHub flow**, **GitLab flow** 같은 프리셋을 고른 다음 브랜치를 확인하고 **Set up**을 선택합니다.
-2. 작업 표시줄의 **Git Flow** 배지로 브랜치를 시작하고, 완료하고, 업데이트합니다. 배지의 메뉴는 권장하는 다음 작업을 맨 위에 보여 줍니다. macOS에서는 `Cmd+Option+F`, Windows와 Linux에서는 `Shift+Alt+F`로 같은 메뉴를 엽니다.
+2. 작업 모음의 **Git Flow** 배지로 브랜치를 시작하고, 완료하고, 업데이트합니다. 배지의 메뉴는 권장하는 다음 작업을 맨 위에 보여 줍니다. macOS에서는 `Cmd+Option+F`, Windows와 Linux에서는 `Shift+Alt+F`로 같은 메뉴를 엽니다.
 
-모든 명령은 먼저 가져오기를 하고 실행 전에 충돌을 미리 보여 줍니다. 완료 작업은 브랜치의 병합, 태그 지정, 푸시, 삭제를 한 번에 처리할 수 있습니다. 충돌로 명령이 멈추면 작업 표시줄에 **Continue**와 **Abort**가 표시됩니다. 완료한 뒤에는 푸시한 것이 없고 제거한 worktree가 없는 동안 **Undo**를 사용할 수 있습니다.
+모든 명령은 먼저 가져오기를 하고 실행 전에 충돌을 미리 보여 줍니다. 완료 작업은 브랜치의 병합, 태그 지정, 푸시, 삭제를 한 번에 처리할 수 있습니다. 충돌로 명령이 멈추면 작업 모음에 **Continue**와 **Abort**가 표시됩니다. 완료한 뒤에는 푸시한 것이 없고 제거한 worktree가 없는 동안 **Undo**를 사용할 수 있습니다.
 
 프리셋, 브랜치 유형, 훅, 공유 `.gitflow` 파일은 [Git Flow 안내서](https://github.com/Auto-Explore/GitComet/blob/main/docs/git-flow.md)를 참고하십시오.

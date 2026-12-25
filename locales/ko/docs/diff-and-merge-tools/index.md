@@ -36,7 +36,7 @@ GitComet은 `git difftool`과 `git mergetool`이 호출하는 독립된 diff 및
 
 다른 병합 도구에서 파일을 해결하려면 충돌이 있는 파일을 마우스 오른쪽 버튼으로 클릭하고 **Open in external merge tool**을 선택합니다. GitComet이 도구를 고르는 방식은 [다른 도구에서 diff 열기](/getting-started/reviewing-changes/#open-a-diff-in-another-tool)를 참고하십시오.
 
-저장소 브라우저에서 병합을 포기하려면 저장소 작업 표시줄의 **MERGING** 옆에 있는 **Abort merge**를 선택하고 확인합니다. 그러면 해당 병합의 충돌 해결 작업이 버려집니다. 진행 중인 병합을 취소하거나 완료된 병합을 되돌리는 방법은 [병합 중단 또는 되돌리기](/getting-started/undoing-a-merge/)를 참고하십시오.
+저장소 브라우저에서 병합을 포기하려면 저장소 작업 모음의 **MERGING** 옆에 있는 **Abort merge**를 선택하고 확인합니다. 그러면 해당 병합의 충돌 해결 작업이 버려집니다. 진행 중인 병합을 취소하거나 완료된 병합을 되돌리는 방법은 [병합 중단 또는 되돌리기](/getting-started/undoing-a-merge/)를 참고하십시오.
 
 ## 설정 / 제거
 
