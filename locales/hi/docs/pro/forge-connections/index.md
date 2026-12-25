@@ -10,7 +10,7 @@ reviewedVersion: "1.0.0"
 origin: ai
 ---
 
-होस्टिंग सेवा से कनेक्शन बनाने पर GitComet Pro आपकी repositories की pull requests, issues और CI runs पढ़ सकता है और उन पर काम कर सकता है। कनेक्शन डिवाइस पर ही बनते हैं, और उनके credentials आपके ऑपरेटिंग सिस्टम के keychain में रहते हैं। कनेक्शन के बारे में कुछ भी आपके GitComet खाते में नहीं रखा जाता।
+होस्टिंग सेवा से कनेक्शन बनाने पर GitComet Pro आपकी repositories के pull requests, issues और CI runs पढ़ सकता है और उन पर काम कर सकता है। कनेक्शन डिवाइस पर ही बनते हैं, और उनके credentials आपके ऑपरेटिंग सिस्टम के keychain में रहते हैं। कनेक्शन के बारे में कुछ भी आपके GitComet खाते में नहीं रखा जाता।
 
 ## समर्थित होस्टिंग सेवाएँ
 

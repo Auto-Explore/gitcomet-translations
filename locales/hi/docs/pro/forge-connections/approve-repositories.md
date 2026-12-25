@@ -26,7 +26,7 @@ origin: ai
 
 ## जब repository मंज़ूर न हो
 
-कनेक्शन की repository सूची में, बिना मंज़ूरी वाली repository पर **Not approved on this device** दिखता है। उससे मेल खाने वाली लोकल repository के लिए Explore के Pull requests, Issues और Actions भी यही बात बताते हैं और कनेक्शन की settings का shortcut देते हैं, और Review उसकी कोई pull request नहीं दिखाता। जब तक आप मंज़ूरी नहीं देते, उस repository के बारे में होस्टिंग सेवा से कुछ नहीं माँगा जाता।
+कनेक्शन की repository सूची में, बिना मंज़ूरी वाली repository पर **Not approved on this device** दिखता है। उससे मेल खाने वाली लोकल repository के लिए Explore के Pull requests, Issues और Actions भी यही बात बताते हैं और कनेक्शन की settings का shortcut देते हैं, और Review उसका कोई pull request नहीं दिखाता। जब तक आप मंज़ूरी नहीं देते, उस repository के बारे में होस्टिंग सेवा से कुछ नहीं माँगा जाता।
 
 जब किसी लोकल repository के remotes एक से ज़्यादा खातों की मंज़ूर repositories से मेल खाते हैं, तो GitComet आपसे repository menu या **Choose repository** से एक चुनने को कहता है।
 
