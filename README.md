@@ -65,7 +65,7 @@ changes-file-count = { $count ->
 - **The origin line** says whether the text is `ai`, `edited` by a person, or `reviewed` by a listed reviewer, and `stale` when the English changed after a person touched it. The tool writes it after each merge; please leave it alone.
 - **Placeholders** such as `{ $count }` must stay, spelled exactly the same. Plural forms follow the language's own rules, so Arabic has six and Japanese one.
 
-Pages are Markdown. Code blocks, commands, inline code, links and heading ids stay byte-for-byte as in English; only the prose is translated.
+Pages are Markdown. Code blocks, commands, inline code, links and heading ids stay byte-for-byte as in English, and a page has the same headings in the same order; only the prose is translated.
 
 ## What stays English
 

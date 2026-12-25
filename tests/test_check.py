@@ -312,6 +312,17 @@ class SeededMistakes(unittest.TestCase):
         self.c.edit("locales/ar/docs/getting-started/index.md", " أو <https://gitcomet.dev>", "")
         self.assertFails("URLs and link targets must match English")
 
+    def test_heading_dropped_or_moved_to_another_level(self):
+        english = "## One\n\nText.\n\n### Two\n\n```sh\n# a comment\n```\n"
+        for name in ("source", "locales/ar"):
+            path = f"{name}/docs/getting-started/index.md"
+            self.c.write(path, (self.c.root / path).read_text(encoding="utf-8") + "\n" + english)
+        self.assertEqual(self.c.problems(), [])
+        self.c.edit("locales/ar/docs/getting-started/index.md", "### Two", "## Two")
+        self.assertFails("headings must match English in number, order and level: 3 in English, 3 here")
+        self.c.edit("locales/ar/docs/getting-started/index.md", "## Two", "Two")
+        self.assertFails("3 in English, 2 here")
+
     def test_heading_id_changed(self):
         self.c.edit("locales/ar/docs/getting-started/index.md", "{#getting-started}", "{#البدء}")
         self.assertFails("heading ids must match English")
