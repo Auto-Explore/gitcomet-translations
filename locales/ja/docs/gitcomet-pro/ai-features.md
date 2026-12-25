@@ -42,7 +42,7 @@ stage済みの変更があるときに、commitボックスの**Previous commit 
 
 Historyでファイルの変更を開き、コマンドパレットから**Explain this change**を実行するか、macOSでは`Cmd+Option+E`、WindowsとLinuxでは`Ctrl+Alt+E`を押します。説明は、サイドバーの**AI**タブに表示されます。
 
-**Annotate this change**は、選んだcommitまたは作業ツリーの変更の各ブロックについて、短いメモとリスクの度合いを求めます。メモを選ぶと、そのファイルが差分で開きます。メモは変更に対するモデルの読み取りであり、判定ではありません。
+**Annotate this change**は、選んだcommitまたは作業ツリーの変更の各hunkについて、短いメモとリスクの度合いを求めます。メモを選ぶと、そのファイルが差分で開きます。メモは変更に対するモデルの読み取りであり、判定ではありません。
 
 ## AIによるmergeのconflictの解決
 

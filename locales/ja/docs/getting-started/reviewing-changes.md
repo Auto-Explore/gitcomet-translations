@@ -1,7 +1,7 @@
 ---
 title: "変更の確認"
 reviewedVersion: "0.4.0"
-description: "GitCometで差分を確認し、行やブロックを個別にstageし、リビジョンを比較し、ファイルを編集し、blameで変更をたどる方法を説明します。"
+description: "GitCometで差分を確認し、行やhunkを個別にstageし、リビジョンを比較し、ファイルを編集し、blameで変更をたどる方法を説明します。"
 section: Getting Started
 sectionTitle: "最初の一歩"
 sectionOrder: 3
@@ -33,9 +33,9 @@ Global Settings → **Change tracking**で、変更されたファイルの既�
 
 `Option+W` / `Alt+W`で空白文字の表示を切り替えます。これは、内容を比較するときに空白を無視する設定とは別のものです。
 
-**Ignore case**(既定ではオフ)は、大文字・小文字だけが異なる行を変更なしとして表示します。それ以外の変更がない折りたたまれたブロックには**Only letter case differs.**と表示され、**Show changes**を選べます。このオプションはDifftasticの結果を表示している間は使えません。また、検索の**Match Case**とは別のものです。
+**Ignore case**（既定ではオフ）は、大文字・小文字だけが異なる行を変更なしとして表示します。それ以外の変更がない折りたたまれたhunkには**Only letter case differs.**と表示され、**Show changes**を選べます。このオプションはDifftasticの結果を表示している間は使えません。また、検索の**Match Case**とは別のものです。
 
-**Render comments as italic**(既定ではオフ)は、GitCometがコードを強調表示するすべての場所で、コードのコメントを斜体にします。
+**Render comments as italic**（既定ではオフ）は、GitCometがコードを強調表示するすべての場所で、コードのコメントを斜体にします。
 
 マーカーマップは、差分の横にある細い列です。ファイル全体のどこに変更があるかを示し、表示中の部分を枠で囲みます。クリックするとその位置に移動します。歯車メニューの**Show marker map**でオフにできます。
 
@@ -65,13 +65,13 @@ Global Settings → **Change tracking**で、変更されたファイルの既�
 | `Up` / `Down` | 前または次の変更ブロックを枠で囲みます。最初または最後のブロックを越えると、前または次のファイルが開きます。 |
 | `PageUp` / `PageDown` | 差分を1ページ分スクロールします。 |
 | `Home` / `End` | ファイル内の最初または最後の変更ブロックを枠で囲みます。 |
-| `Option+Up` / `Option+Down`(WindowsとLinuxでは`Alt+Up` / `Alt+Down`) | commit、比較、状態一覧など、差分の元になった一覧の前または次のファイルを開きます。 |
+| `Option+Up` / `Option+Down`（WindowsとLinuxでは`Alt+Up` / `Alt+Down`） | commit、比較、状態一覧など、差分の元になった一覧の前または次のファイルを開きます。 |
 | `F1` / `F4` | 作業中のファイルのうち、前または次のファイルを開きます。 |
 | `Escape` | ファイル一覧にフォーカスを戻します。その前に、検索を閉じるか、ファイルエディターを終了します。 |
 
 ファイル一覧にフォーカスがあるとき、`Up` / `Down`、`PageUp` / `PageDown`、`Home` / `End`はファイルを選択して1つずつ差分に開き、最初または最後のファイルで止まります。`Enter`は差分にフォーカスを移すか、フォルダーやグループを展開・折りたたみします。`Left`と`Right`でも折りたたみと展開ができます。`Cmd+F`または`Ctrl+F`はフォーカスのある一覧を絞り込み、`Shift+F10`は選択したファイルのメニューを開きます。`Escape`で履歴グラフに戻ります。
 
-履歴一覧では、`Enter`で選択したcommitのファイルにフォーカスが移ります。`F6`と`Shift+F6`は、サイドバー、メインペイン(履歴または差分)、表示中のファイル一覧の間でフォーカスを前後に移動します。conflict解決画面には独自の移動方法があります。[キーボードショートカット](/keyboard-shortcuts/#diff-conflict)をご覧ください。
+履歴一覧では、`Enter`で選択したcommitのファイルにフォーカスが移ります。`F6`と`Shift+F6`は、サイドバー、メインペイン（履歴または差分）、表示中のファイル一覧の間でフォーカスを前後に移動します。conflict解決画面には独自の移動方法があります。[キーボードショートカット](/keyboard-shortcuts/#diff-conflict)をご覧ください。
 
 追加または削除されたファイルは、画像のプレビューも含めて、存在する側のファイル全体を片側だけに表示します。このような変更では、反対側に空のペインは表示されません。
 
@@ -92,12 +92,12 @@ GitCometでは、3つの単位でstageとその取り消しができます。
 | 範囲 | 使い方 |
 | --- | --- |
 | ファイル全体 | ファイルのstageまたはstageの取り消しの操作を使うか、stageしていない差分で`Cmd+S` / `Ctrl+S`、stage済みの差分で`Cmd+U` / `Ctrl+U`を押します。作業ツリーの元の差分では、`Space`を押すと隣のファイルにも進みます。 |
-| ブロック | 差分の余白にある変更ブロックの操作を使うか、`Up` / `Down`でブロックを枠で囲み、`S`を押してstageします。 |
+| hunk | 差分の余白にある変更ブロックの操作を使うか、`Up` / `Down`でブロックを枠で囲み、`S`を押してstageします。 |
 | 個々の行 | 余白にある行のstageの操作を使うか、行を選択して`S`を押します。stage済みの差分では、`U`で選択部分のstageを取り消します。stageしていない差分では、`U`で選択部分を破棄します。 |
 
 一部だけをstageした後は、stage済みの差分を確認してください。同じファイルの変更のうち一部だけが次のcommitに選ばれているため、1つのファイルがstage済みとstageしていない一覧の両方に表示されることがあります。
 
-ブロックを破棄すると、作業ツリーからその編集が削除されます。stageを取り消すと、編集はディスクに残り、次のcommitからは外れます。conflictマーカーが残っている内容をstageする前には、GitCometが確認を求めます。stageしていない差分または一覧で`Cmd+U` / `Ctrl+U`を押すと、確認の後にファイル全体が破棄されます。フォーカスのあるファイル一覧では、`Delete`が`Cmd+U` / `Ctrl+U`と同じ働きをします。stage済みの一覧では選択したファイルのstageを取り消し、stageしていない一覧では破棄するかどうかを確認します。macOSでは`Backspace`も使えます。
+hunkを破棄すると、作業ツリーからその編集が削除されます。stageを取り消すと、編集はディスクに残り、次のcommitからは外れます。conflictマーカーが残っている内容をstageする前には、GitCometが確認を求めます。stageしていない差分または一覧で`Cmd+U` / `Ctrl+U`を押すと、確認の後にファイル全体が破棄されます。フォーカスのあるファイル一覧では、`Delete`が`Cmd+U` / `Ctrl+U`と同じ働きをします。stage済みの一覧では選択したファイルのstageを取り消し、stageしていない一覧では破棄するかどうかを確認します。macOSでは`Backspace`も使えます。
 
 変更されたファイルをディスクから削除するには、右クリックして**Delete file**を選び、続けて**Move to Trash**を選びます。そのファイルのstage済みの内容は、stage済みのまま残ります。
 
@@ -117,9 +117,9 @@ git-cryptやtranscryptで暗号化されたファイルなど、Gitが別の形�
 
 Git LFSとgit-annexのファイルには、変更されたファイルの一覧とcommitの詳細に状態のラベルが付きます。差分カードには、オブジェクトの情報と、実際の内容が手元で利用できるかどうかが表示されます。コマンドを使えるようにするには、`git-lfs`または`git-annex`をインストールします。GitCometがそれらを見つけられるかどうかは、Global Settings → **Executables**に表示されます。
 
-LFSファイルでは、差分カードの**Download content**で、作業ファイルを変更せずに表示中のリビジョンを取得します。変更されたファイルの行にあるダウンロード操作は、そのファイルをダウンロードしてcheckoutします。LFSファイルのstageとその取り消しはファイル全体で行います。Gitが保存しているのは内容全体を指すポインターなので、行やブロックの操作は使えません。追跡、ロック、転送については[LFSガイド](https://github.com/Auto-Explore/GitComet/blob/main/docs/git-lfs.md)で説明しています。
+LFSファイルでは、差分カードの**Download content**で、作業ファイルを変更せずに表示中のリビジョンを取得します。変更されたファイルの行にあるダウンロード操作は、そのファイルをダウンロードしてcheckoutします。LFSファイルのstageとその取り消しはファイル全体で行います。Gitが保存しているのは内容全体を指すポインターなので、行やhunkの操作は使えません。追跡、ロック、転送については[LFSガイド](https://github.com/Auto-Explore/GitComet/blob/main/docs/git-lfs.md)で説明しています。
 
-git-annexが管理するファイルでは、**Get content**で内容を取得し、**Where is it?**で記録されている場所を確認します。git-annexのサイドバーとファイルメニューには、コピー、移動、削除(drop)、special remoteの操作があります。コピー数の保護、adjusted branch、同期の設定については、[git-annexガイド](https://github.com/Auto-Explore/GitComet/blob/main/docs/git-annex.md)をご覧ください。
+git-annexが管理するファイルでは、**Get content**で内容を取得し、**Where is it?**で記録されている場所を確認します。git-annexのサイドバーとファイルメニューには、コピー、移動、削除（drop）、special remoteの操作があります。コピー数の保護、adjusted branch、同期の設定については、[git-annexガイド](https://github.com/Auto-Explore/GitComet/blob/main/docs/git-annex.md)をご覧ください。
 
 ## commit、branch、tagの比較
 
@@ -210,7 +210,7 @@ Markdownのプレビューにある図には、それぞれソースを表示す
 
 ## ファイル履歴
 
-**File history**は、左のサイドバーのBranchesとFilesの隣に**History**タブを開きます。開くには、差分で`Ctrl+H`を押す(macOSでも同じ)、差分またはファイルの右クリックメニューで**File history**を選ぶ、差分にある**Working tree**のリビジョンバッジを使う、またはコマンドパレットを使います。コマンドパレットでは、追跡対象のファイルを自由に選べます。
+**File history**は、左のサイドバーのBranchesとFilesの隣に**History**タブを開きます。開くには、差分で`Ctrl+H`を押す（macOSでも同じ）、差分またはファイルの右クリックメニューで**File history**を選ぶ、差分にある**Working tree**のリビジョンバッジを使う、またはコマンドパレットを使います。コマンドパレットでは、追跡対象のファイルを自由に選べます。
 
 このタブには、名前の変更をたどりながら、そのファイルを変更したcommitが一覧表示されます。commitを選択するか、タブの絞り込み欄で`Up` / `Down`を使うと、メインの差分に表示されます。タブの見出しにある**Diff / File**の切り替えで、そのcommitの変更か、そのcommitの時点のファイル全体かを選びます。SHA、要約、作成者で絞り込めます。`Escape`で絞り込みを解除し、**×**ボタンでタブを閉じます。行の右クリックメニューでは、そのリビジョンまたは親を開く、ファイルの変更を表示する、メインの履歴でcommitを表示する、SHAをコピーするといった操作ができます。名前が変更されたファイルは、そのcommitでの名前で開きます。
 

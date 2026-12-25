@@ -15,7 +15,7 @@
   "video-auto-fetch": {
     "ai_hash": "500e1e4d958e",
     "edited_by": [],
-    "guidance_hash": "2f2119dc12c7",
+    "guidance_hash": "78e8dc59c2d8",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "video-cherry-pick": {
     "ai_hash": "19e49bf8b839",
     "edited_by": [],
-    "guidance_hash": "067f18f2858f",
+    "guidance_hash": "b2b09f1ba990",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "video-keyboard": {
     "ai_hash": "2dc6dd97d83d",
     "edited_by": [],
-    "guidance_hash": "13f764d88b98",
+    "guidance_hash": "0f193a9da74b",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

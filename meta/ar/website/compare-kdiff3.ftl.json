@@ -54,7 +54,7 @@
   "compare-kdiff3-added-starts-partly-done": {
     "ai_hash": "bce106db5ce5",
     "edited_by": [],
-    "guidance_hash": "2805daa7c8b7",
+    "guidance_hash": "ffda12af0244",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "compare-kdiff3-kept-split-join-conflicts": {
     "ai_hash": "9e40ccb0cecf",
     "edited_by": [],
-    "guidance_hash": "1067db85def1",
+    "guidance_hash": "11e8700f9771",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "compare-kdiff3-kept-three-columns-overview": {
     "ai_hash": "6083961b5345",
     "edited_by": [],
-    "guidance_hash": "add9aa548097",
+    "guidance_hash": "c89b17e8015c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -275,7 +275,7 @@
   "compare-kdiff3-question-can-gitcomet-merge-without": {
     "ai_hash": "c2cdbdc238b3",
     "edited_by": [],
-    "guidance_hash": "806583e63904",
+    "guidance_hash": "d83a4465658a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

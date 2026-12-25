@@ -44,7 +44,7 @@ shot-branch-actions = GitComet con Compare with main resaltado para feature/smar
 
 # A screenshot.
 # origin: ai
-shot-history-overview = GitComet 0.3.0 mostrando el repositorio de ejemplo Orbit con ramas, líneas de fusión, tags y un worktree vinculado
+shot-history-overview = GitComet 0.3.0 mostrando el repositorio de ejemplo Orbit con ramas, líneas de fusión, etiquetas y un worktree vinculado
 
 # A screenshot.
 # origin: ai

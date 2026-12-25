@@ -184,7 +184,7 @@
   "features-intro": {
     "ai_hash": "09bca8051f1d",
     "edited_by": [],
-    "guidance_hash": "ff0a17b619c6",
+    "guidance_hash": "0f6268b12ff6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -301,7 +301,7 @@
   "features-repository-automatic-fetch": {
     "ai_hash": "4ee3ab5c4ab1",
     "edited_by": [],
-    "guidance_hash": "d91aab587f6b",
+    "guidance_hash": "ff5d416629d2",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -314,7 +314,7 @@
   "features-repository-bare-repositories": {
     "ai_hash": "1b2b64171e1a",
     "edited_by": [],
-    "guidance_hash": "b10caa309c65",
+    "guidance_hash": "ded99d8d73d4",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -353,7 +353,7 @@
   "features-repository-branches-remotes-tags": {
     "ai_hash": "862dc3f2ce36",
     "edited_by": [],
-    "guidance_hash": "01d3efc13f77",
+    "guidance_hash": "1e8d77613265",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -379,7 +379,7 @@
   "features-repository-commit-amend-skip-hooks": {
     "ai_hash": "077e0e9157be",
     "edited_by": [],
-    "guidance_hash": "dfc60ea79c38",
+    "guidance_hash": "a19ad625324e",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -431,7 +431,7 @@
   "features-repository-push-pull-way-want": {
     "ai_hash": "2d2b9cfefca2",
     "edited_by": [],
-    "guidance_hash": "b57b2de27b33",
+    "guidance_hash": "59c904da9554",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -457,7 +457,7 @@
   "features-repository-submodules": {
     "ai_hash": "8df4bd54d3c1",
     "edited_by": [],
-    "guidance_hash": "7a868da2c1c8",
+    "guidance_hash": "d53bd477f635",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -912,7 +912,7 @@
   "features-workflow-keyboard-first": {
     "ai_hash": "a7615bcb1c47",
     "edited_by": [],
-    "guidance_hash": "5f271ac327da",
+    "guidance_hash": "73c4916bf319",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

@@ -106,7 +106,7 @@
   "features-history-compare-anything": {
     "ai_hash": "a19dc13bcfef",
     "edited_by": [],
-    "guidance_hash": "e7c506a19bde",
+    "guidance_hash": "7b06deda74d3",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "features-history-title": {
     "ai_hash": "f9f09f5afe8b",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "features-intro": {
     "ai_hash": "eb7f147cc9fe",
     "edited_by": [],
-    "guidance_hash": "33940d22c7f5",
+    "guidance_hash": "bb61522f6ee0",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -301,7 +301,7 @@
   "features-repository-automatic-fetch": {
     "ai_hash": "5852628a4c02",
     "edited_by": [],
-    "guidance_hash": "8d2bd22c957f",
+    "guidance_hash": "7145986ef044",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -314,7 +314,7 @@
   "features-repository-bare-repositories": {
     "ai_hash": "5e661e358f47",
     "edited_by": [],
-    "guidance_hash": "218a699a7d62",
+    "guidance_hash": "8bae6dc95ca0",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -353,7 +353,7 @@
   "features-repository-branches-remotes-tags": {
     "ai_hash": "0bd2c545276b",
     "edited_by": [],
-    "guidance_hash": "3929b8119df0",
+    "guidance_hash": "41bfb1640c7b",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -379,7 +379,7 @@
   "features-repository-commit-amend-skip-hooks": {
     "ai_hash": "606d32d665af",
     "edited_by": [],
-    "guidance_hash": "163f3a945507",
+    "guidance_hash": "37787beed704",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -418,7 +418,7 @@
   "features-repository-kicker": {
     "ai_hash": "2e3a1f472254",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -431,7 +431,7 @@
   "features-repository-push-pull-way-want": {
     "ai_hash": "a9caad775bfb",
     "edited_by": [],
-    "guidance_hash": "fc5a48d85c67",
+    "guidance_hash": "dadca20beb9c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -444,7 +444,7 @@
   "features-repository-stashes-patches": {
     "ai_hash": "c5d2f22cc02a",
     "edited_by": [],
-    "guidance_hash": "bc46db384030",
+    "guidance_hash": "ab1ba8223ee7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -457,7 +457,7 @@
   "features-repository-submodules": {
     "ai_hash": "9503a54e616f",
     "edited_by": [],
-    "guidance_hash": "b8e0159eea7e",
+    "guidance_hash": "1e17f9570a1e",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -483,7 +483,7 @@
   "features-repository-worktrees": {
     "ai_hash": "1521b8751e26",
     "edited_by": [],
-    "guidance_hash": "6b01b33a265d",
+    "guidance_hash": "3f48609ba412",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -665,7 +665,7 @@
   "features-rewriting-get-back-out-again": {
     "ai_hash": "75bc69a54046",
     "edited_by": [],
-    "guidance_hash": "758c34a98c3f",
+    "guidance_hash": "313187da3c3f",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -834,7 +834,7 @@
   "features-try-title": {
     "ai_hash": "da9b83b02ab1",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -860,7 +860,7 @@
   "features-workflow-command-palette": {
     "ai_hash": "8b524142974f",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -899,7 +899,7 @@
   "features-workflow-files-documents": {
     "ai_hash": "4d64701ba0c1",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -912,7 +912,7 @@
   "features-workflow-keyboard-first": {
     "ai_hash": "b18557672dec",
     "edited_by": [],
-    "guidance_hash": "521082bc3c99",
+    "guidance_hash": "d851c21c6095",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -964,7 +964,7 @@
   "features-workflow-workspaces-windows": {
     "ai_hash": "9516f2197549",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

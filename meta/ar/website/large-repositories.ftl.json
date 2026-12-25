@@ -2,7 +2,7 @@
   "large-repositories-chromium-filtering-commit-graph-caption": {
     "ai_hash": "7f0d098760fa",
     "edited_by": [],
-    "guidance_hash": "c3abc6505f9b",
+    "guidance_hash": "6c5b1895def3",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "large-repositories-evaluate-include-large-assets": {
     "ai_hash": "f8c1d0b4f161",
     "edited_by": [],
-    "guidance_hash": "3499140dbf8e",
+    "guidance_hash": "29640f811ebe",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "large-repositories-evaluate-lead": {
     "ai_hash": "bb68893be13c",
     "edited_by": [],
-    "guidance_hash": "7398837379ea",
+    "guidance_hash": "249e6bab1086",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "large-repositories-evaluate-refresh-working-tree": {
     "ai_hash": "fb169d630594",
     "edited_by": [],
-    "guidance_hash": "48070888fa1a",
+    "guidance_hash": "a3d46b01e607",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "large-repositories-evaluate-separate-work-progress": {
     "ai_hash": "97578d0c56ca",
     "edited_by": [],
-    "guidance_hash": "a8272115af65",
+    "guidance_hash": "d1409ce0bcd6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

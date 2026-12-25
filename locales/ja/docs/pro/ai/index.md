@@ -38,7 +38,7 @@ AIにリクエストを送信する操作には、必ずAIマークが付いて�
 GitComet ProのAI操作は次のとおりです。
 
 - **Write a commit message with AI**によるcommitメッセージの下書き
-- Historyの**AI**タブにある、各ブロックのメモと**Explain this change**
+- Historyの**AI**タブにある、各hunkのメモと**Explain this change**
 - Reviewの右クリックメニューにある**Explain**（クリックまたは選択した行が対象）
 - Reviewの**Context**タブでの、変更全体のまとめの下書き
 - Exploreでの、プルリクエストのタイトルと説明の下書き

@@ -80,7 +80,7 @@
   "compare-gitkraken-differences-implementation": {
     "ai_hash": "e5d472208c6b",
     "edited_by": [],
-    "guidance_hash": "90b66b51bc0c",
+    "guidance_hash": "2e1b6aba1d9e",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "compare-gitkraken-differences-large-files": {
     "ai_hash": "697ff944437f",
     "edited_by": [],
-    "guidance_hash": "9f71bc47bef5",
+    "guidance_hash": "9fef65ec822e",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "compare-gitkraken-differences-local-git-connected-features": {
     "ai_hash": "a1fcad06cadb",
     "edited_by": [],
-    "guidance_hash": "98df6bce0fc0",
+    "guidance_hash": "ae6d6b8173b0",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "compare-gitkraken-page": {
     "ai_hash": "81a5d4d7b1b1",
     "edited_by": [],
-    "guidance_hash": "e0c41fd8dc27",
+    "guidance_hash": "61d99218cf58",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "compare-gitkraken-question-can-i-review-pull": {
     "ai_hash": "7cffb2e99915",
     "edited_by": [],
-    "guidance_hash": "922333a81244",
+    "guidance_hash": "6152cb451a73",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -327,7 +327,7 @@
   "compare-gitkraken-speed-note": {
     "ai_hash": "2635d5088889",
     "edited_by": [],
-    "guidance_hash": "67e457ba0957",
+    "guidance_hash": "ed24c210c6a9",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -340,7 +340,7 @@
   "compare-gitkraken-speed-title": {
     "ai_hash": "979d728a6c9d",
     "edited_by": [],
-    "guidance_hash": "90b66b51bc0c",
+    "guidance_hash": "2e1b6aba1d9e",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -366,7 +366,7 @@
   "compare-gitkraken-try-title": {
     "ai_hash": "c4e6736626cb",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

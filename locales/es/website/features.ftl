@@ -130,7 +130,7 @@ features-history-filter-down-change-want = Filtra hasta el cambio que buscas
 # Features page, History section: a card, its title and its text.
 # origin: ai
 features-history-compare-anything = Compara lo que quieras
-    .body = Haz clic derecho en un commit, una rama o un tag para compararlo con tu árbol de trabajo, o márcalo para compararlo con otra revisión. La comparación con el árbol de trabajo se actualiza mientras editas. Explora el repositorio completo tal como era en cualquier commit.
+    .body = Haz clic derecho en un commit, una rama o una etiqueta para compararlos con tu árbol de trabajo, o márcalos para compararlos con otra revisión. La comparación con el árbol de trabajo se actualiza mientras editas. Explora el repositorio completo tal como era en cualquier commit.
 
 # Features page, Rewriting section: the small label above the section heading.
 # origin: ai
@@ -174,8 +174,8 @@ features-repository-title = El resto de Git, no solo lo que es fácil de dibujar
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai
-features-repository-branches-remotes-tags = Ramas, remotos y tags
-    .body = Compara una rama antes de incorporarla a tu trabajo. Haz clic derecho en ella en la barra lateral para comparar, fusionar, hacer squash o rebase. Haz fast-forward o push de una rama sin cambiar a ella. Gestiona los upstreams y las URL de los remotos, limpia las ramas ya fusionadas y crea tags ligeros o anotados.
+features-repository-branches-remotes-tags = Ramas, remotos y etiquetas
+    .body = Compara una rama antes de incorporarla a tu trabajo. Haz clic derecho en ella en la barra lateral para comparar, fusionar, hacer squash o rebase. Haz fast-forward o push de una rama sin cambiar a ella. Gestiona los upstreams y las URL de los remotos, limpia las ramas ya fusionadas y crea etiquetas ligeras o anotadas.
 
 # Features page, Repository section: a card, its title and its text.
 # origin: ai

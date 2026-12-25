@@ -243,14 +243,14 @@ Filesサイドバーにフォーカスがあるときに使えます。テキス
 | 空白文字の表示の切り替え | `Option+W` | `Alt+W` |
 | ファイルエディターを開始または終了 | `Option+E` | `Alt+E` |
 | ファイルエディターを開いている間に保存 | `Cmd+S` | `Ctrl+S` |
-| 現在のファイルをstage(stageしていない差分) | `Cmd+S` | `Ctrl+S` |
-| 現在のファイルのstageを取り消す(stage済みの差分) | `Cmd+U` | `Ctrl+U` |
-| 確認の後に現在のファイルを破棄(stageしていない差分) | `Cmd+U` | `Ctrl+U` |
-| 選択したファイルのstageを取り消す(stage済みの一覧)、または確認の後に破棄(stageしていない一覧) | `Delete`, `Backspace` | `Delete` |
+| 現在のファイルをstage（stageしていない差分） | `Cmd+S` | `Ctrl+S` |
+| 現在のファイルのstageを取り消す（stage済みの差分） | `Cmd+U` | `Ctrl+U` |
+| 確認の後に現在のファイルを破棄（stageしていない差分） | `Cmd+U` | `Ctrl+U` |
+| 選択したファイルのstageを取り消す（stage済みの一覧）、または確認の後に破棄（stageしていない一覧） | `Delete`, `Backspace` | `Delete` |
 | 現在の作業ツリーのファイルをstageするか、stageを取り消して次へ進む | `Space` | `Space` |
 | 選択した行または枠で囲んだ変更ブロックをstage | `S` | `S` |
-| 選択した行または枠で囲んだ変更ブロックのstageを取り消す(stage済みの差分)、または破棄(stageしていない差分) | `U` | `U` |
-| ファイルの相対パスをコピー(作業ツリーの差分) | `Cmd+Shift+C` | `Ctrl+Shift+C` |
+| 選択した行または枠で囲んだ変更ブロックのstageを取り消す（stage済みの差分）、または破棄（stageしていない差分） | `U` | `U` |
+| ファイルの相対パスをコピー（作業ツリーの差分） | `Cmd+Shift+C` | `Ctrl+Shift+C` |
 | ファイルを外部コードエディターで開く | `Cmd+E` | `Ctrl+E` |
 | blameの切り替え | `Option+B` | `Alt+B` |
 | 差分のテキストをすべて選択 / 選択部分をコピー | `Cmd+A`, `Cmd+C` | `Ctrl+A`, `Ctrl+C` |
@@ -260,8 +260,8 @@ Filesサイドバーにフォーカスがあるときに使えます。テキス
 | すべてのconflictで1番目、2番目、3番目の入力を選ぶ | `Cmd+Shift+1`, `Cmd+Shift+2`, `Cmd+Shift+3` | `Ctrl+Shift+1`, `Ctrl+Shift+2`, `Ctrl+Shift+3` |
 | アクティブなconflictを未解決に戻す | `U` | `U` |
 | 前 / 次の未解決のconflict | `Shift+F2`, `Shift+F3` | `Shift+F2`, `Shift+F3` |
-| 最初 / 最後の相違点(conflict解決画面) | `Cmd+Home`, `Cmd+End` | `Ctrl+Home`, `Ctrl+End` |
-| 選択した行を手動で揃える(conflict解決画面) | `Cmd+Y` | `Ctrl+Y` |
+| 最初 / 最後の相違点（conflict解決画面） | `Cmd+Home`, `Cmd+End` | `Ctrl+Home`, `Ctrl+End` |
+| 選択した行を手動で揃える（conflict解決画面） | `Cmd+Y` | `Ctrl+Y` |
 | 手動で揃えた設定をすべて解除 | `Cmd+Shift+Y` | `Ctrl+Shift+Y` |
 
 検索はMatch Case、Whole Word、Regexに対応しています。検索を開いている間、`F2` / `F3`は変更ではなく一致した項目の間を移動します。描画されたMarkdownのプレビューでは、描画されたテキストが検索の対象になり、現在の一致を含む折りたたまれたセクションが開きます。
@@ -286,7 +286,7 @@ Filesサイドバーにフォーカスがあるときに使えます。テキス
 | --- | --- | --- |
 | 拡大 / 縮小 | `+`, `-` | `+`, `-` |
 | ウィンドウに合わせる | `0`またはダブルクリック | `0`またはダブルクリック |
-| 実際の大きさ(100%) | `1` | `1` |
+| 実際の大きさ（100%） | `1` | `1` |
 | ポインターを中心に拡大・縮小 | `Cmd` + スクロール | `Ctrl` + スクロール |
 | 表示位置の移動 | ドラッグまたはスクロール | ドラッグまたはスクロール |
 | Swipeの境界線またはTransparencyのスライダーにフォーカスを移動 | `Tab` | `Tab` |

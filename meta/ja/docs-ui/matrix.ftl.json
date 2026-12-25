@@ -93,7 +93,7 @@
   "matrix-approve-a-discovered-repository-on-this-device": {
     "ai_hash": "9bc8ea58cc8a",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "matrix-check-the-current-account-s-access-to-an-approved-repository": {
     "ai_hash": "73a280be206c",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -847,7 +847,7 @@
   "matrix-list-and-open-repository-runs-or-builds": {
     "ai_hash": "548cea5151f7",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -925,7 +925,7 @@
   "matrix-list-repository-labels": {
     "ai_hash": "92d0d88a5269",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1289,7 +1289,7 @@
   "matrix-publish-a-new-repository": {
     "ai_hash": "2bc95fe0e0fa",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1601,7 +1601,7 @@
   "matrix-repository": {
     "ai_hash": "2e3a1f472254",
     "edited_by": [],
-    "guidance_hash": "f8128cce481a",
+    "guidance_hash": "8cd7d80bc157",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

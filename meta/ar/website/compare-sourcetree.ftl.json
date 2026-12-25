@@ -2,7 +2,7 @@
   "compare-sourcetree-differences-assisted-conflict-resolution": {
     "ai_hash": "308545d6a731",
     "edited_by": [],
-    "guidance_hash": "16439bb0b58d",
+    "guidance_hash": "a38127ba7b85",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "compare-sourcetree-differences-open-source": {
     "ai_hash": "4786ef857e38",
     "edited_by": [],
-    "guidance_hash": "5ad79123af1a",
+    "guidance_hash": "001d60fd4746",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "compare-sourcetree-differences-staging-granularity": {
     "ai_hash": "86a50055098c",
     "edited_by": [],
-    "guidance_hash": "6367f5540cf1",
+    "guidance_hash": "b771f3f52abb",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

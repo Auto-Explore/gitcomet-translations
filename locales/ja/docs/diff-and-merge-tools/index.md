@@ -111,8 +111,8 @@ Gitから呼び出されたとき、GitCometは環境変数の`LOCAL`、`REMOTE`
 
 | オプション | 効果 |
 | --- | --- |
-| `--conflict-style <STYLE>` | `merge`(既定)、`diff3`、`zdiff3` |
-| `--diff-algorithm <ALGORITHM>` | `myers`(既定)または`histogram` |
+| `--conflict-style <STYLE>` | `merge`（既定）、`diff3`、`zdiff3` |
+| `--diff-algorithm <ALGORITHM>` | `myers`（既定）または`histogram` |
 | `--marker-size <N>` | conflictマーカーの幅。0より大きい値が必要です。既定値は`7`です |
 
 明示的に指定したフラグが優先されます。指定がない場合、GitCometはGitの設定から`merge.conflictstyle`と`diff.algorithm`を読み取り、それもなければ上記の既定値を使います。

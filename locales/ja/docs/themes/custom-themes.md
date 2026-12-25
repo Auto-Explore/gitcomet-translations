@@ -236,13 +236,13 @@ GitCometは起動時にユーザーのテーマディレクトリを作成し、
 
 ## グラフのグラデーション
 
-各テーマの項目では、commitグラフの横に表示されるレーンの色のグラデーションに使う`graph_fade_opacity`を、`0`から`1`までの数値で指定できます(省略可能)。省略した場合は既定値の`0.10`になります。`0`にすると、グラフの背景はグラデーションのない単色になります。グラフの線、commitの点、レーンの色、commitの色付きの枠線は残ります。この範囲外の値を指定するとテーマは受け付けられず、理由がGlobal Settings → **Appearance**に表示されます。
+各テーマの項目では、commitグラフの横に表示されるレーンの色のグラデーションに使う`graph_fade_opacity`を、`0`から`1`までの数値で指定できます（省略可能）。省略した場合は既定値の`0.10`になります。`0`にすると、グラフの背景はグラデーションのない単色になります。グラフの線、commitの点、レーンの色、commitの色付きの枠線は残ります。この範囲外の値を指定するとテーマは受け付けられず、理由がGlobal Settings → **Appearance**に表示されます。
 
 この不透明度は、Global Settings → **Git log** → **Show graph gradient**がオンのときにのみ適用されます。この設定をオフにすると、ワークスペース専用のテーマも含め、すべてのテーマからグラデーションがなくなります。この値は`colors.shadow`とは無関係です。
 
 ## 色のスキーマ
 
-スキーマバージョン2では、色を意味ごとにグループ化します。次のグループとフィールドをすべて定義してください。ファイルにないトークンには、`appearance`に対応する付属のテーマ(`gitcomet_dark`または`gitcomet_light`)の色が使われます。そのため、新しいトークンが追加されても古いファイルを読み込めますが、省略したトークンの色は自分では決められません。トークンの名前を間違えた場合はエラーになり、ファイルは一部だけ適用されることなく、全体が受け付けられません。
+スキーマバージョン2では、色を意味ごとにグループ化します。次のグループとフィールドをすべて定義してください。ファイルにないトークンには、`appearance`に対応する付属のテーマ（`gitcomet_dark`または`gitcomet_light`）の色が使われます。そのため、新しいトークンが追加されても古いファイルを読み込めますが、省略したトークンの色は自分では決められません。トークンの名前を間違えた場合はエラーになり、ファイルは一部だけ適用されることなく、全体が受け付けられません。
 
 - `surface`: `canvas`, `chrome`, `panel`, `raised`, `input`
 - `foreground`: `primary`, `secondary`, `disabled`, `placeholder`, `emphasis`
@@ -253,9 +253,9 @@ GitCometは起動時にユーザーのテーマディレクトリを作成し、
 - `editor`: `background`, `foreground`, `gutter_background`, `line_number`, `cursor`, `selection_background`, `search_match_background`, `search_match_foreground`, `bracket_match_background`, `occurrence_highlight_background`, `indent_guide`
 - `diff`: `added`、`removed`、`modified`。それぞれに`foreground`、`background`、`word_background`、`focused_background`が含まれる
 - `tooltip`: `background`, `foreground`
-- `scrollbar`: `thumb`、`thumb_hover`、`thumb_pressed`(互換性のために受け付けます。ドラッグ中のつまみには`accent.foreground`が使われます)
+- `scrollbar`: `thumb`、`thumb_hover`、`thumb_pressed`（互換性のために受け付けます。ドラッグ中のつまみには`accent.foreground`が使われます）
 - `notice`: `background`、`border`、`foreground`、`secondary`。「File changed on disk」などのインラインの通知に使う
-- `interstitial`: `text`、`muted`、および`primary`と`secondary`のボタンの色(`text`、`background`、`background_hover`、`background_active`、`border`、`border_hover`、`border_active`)。読み込み中、Home、Gitが使えないときの画面に使う
+- `interstitial`: `text`、`muted`、および`primary`と`secondary`のボタンの色（`text`、`background`、`background_hover`、`background_active`、`border`、`border_hover`、`border_active`）。読み込み中、Home、Gitが使えないときの画面に使う
 - `shadow`
 - `graph_lane_palette`と`graph_lane_hues`は省略可能
 
@@ -266,7 +266,7 @@ GitCometは起動時にユーザーのテーマディレクトリを作成し、
 ほとんどの色のフィールドでは、次のどちらかを使えます。
 
 - `#0d1016ff`のような16進数のRGBA文字列
-- `hex`と`alpha`を持つオブジェクト(例: `{ "hex": "#5ac1feff", "alpha": 0.60 }`)
+- `hex`と`alpha`を持つオブジェクト（例: `{ "hex": "#5ac1feff", "alpha": 0.60 }`）
 
 色の一覧を明示的に指定するには`graph_lane_palette`を使います。`graph_lane_hues`に色相の値の一覧を指定すると、GitCometが自動的にグラフのレーンの色に変換します。
 
@@ -290,17 +290,17 @@ JSONでは、型名の主な色に`type`を使います。
 - `pill`: 丸いバッジとラベル
 - `row`: 一覧の行
 
-次のフィールドも指定できます(省略すると組み込みの既定値が使われます)。
+次のフィールドも指定できます（省略すると組み込みの既定値が使われます）。
 
-- `control`: ボタン、入力欄、タブ(既定値`8.0`)
-- `popover`: メニュー、ポップオーバー、ダイアログ(既定値`10.0`)
-- `window`: クライアント側で装飾するウィンドウの枠(既定値`12.0`)
+- `control`: ボタン、入力欄、タブ（既定値`8.0`）
+- `popover`: メニュー、ポップオーバー、ダイアログ（既定値`10.0`）
+- `window`: クライアント側で装飾するウィンドウの枠（既定値`12.0`）
 
 これらの値は数値で、主なUI要素の角の半径を制御します。
 
 ## 古い形式からの移行
 
-スキーマバージョン2より前に作成されたテーマファイルは、階層のない1つの`colors`オブジェクト(`window_bg`、`text_muted`、`diff_add_bg`など)を使っていました。これらのファイルは読み込めなくなりました。変更点は2つあります。
+スキーマバージョン2より前に作成されたテーマファイルは、階層のない1つの`colors`オブジェクト（`window_bg`、`text_muted`、`diff_add_bg`など）を使っていました。これらのファイルは読み込めなくなりました。変更点は2つあります。
 
 1. **`schema_version`が必須になりました。**これがないと、GitCometは`missing schema_version; expected 2`と報告し、ファイルをスキップします。この確認はほかのどの処理よりも先に行われるため、ファイルのほかの部分に更新が必要な場合でも、最初に表示されるのはこのエラーです。
 2. **色が意味ごとのグループに移りました。**階層のないトークンは、名前が変わったというより、より具体的なトークンに置き換えられました。オブジェクトになったものもあります。
@@ -332,7 +332,7 @@ JSONでは、型名の主な色に`type`を使います。
 | `scrollbar_thumb_hover` | `scrollbar.thumb_hover` |
 | `scrollbar_thumb_active` | `scrollbar.thumb_pressed` |
 
-バージョン1に対応するものがまったくないグループとトークン(`editor`、`diff.modified`、`status.info`、`stroke.subtle`、`stroke.control`、`interaction.hover_overlay`、`interaction.pressed_overlay`、`interaction.selected_foreground`、`interaction.selected_indicator`、`accent.subtle_background`、`shadow`)は、変換できないため、自分で選ぶ必要があります。選ぶまでは、`appearance`に対応する付属のテーマの色が使われます。
+バージョン1に対応するものがまったくないグループとトークン（`editor`、`diff.modified`、`status.info`、`stroke.subtle`、`stroke.control`、`interaction.hover_overlay`、`interaction.pressed_overlay`、`interaction.selected_foreground`、`interaction.selected_indicator`、`accent.subtle_background`、`shadow`）は、変換できないため、自分で選ぶ必要があります。選ぶまでは、`appearance`に対応する付属のテーマの色が使われます。
 
 ## 上書きと検証の動作
 

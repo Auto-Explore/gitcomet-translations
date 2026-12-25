@@ -15,7 +15,7 @@
   "self-hosted-connect-approve-one-repository": {
     "ai_hash": "38db6ac9ef28",
     "edited_by": [],
-    "guidance_hash": "ed7b12abf2be",
+    "guidance_hash": "65c689427578",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "self-hosted-question-does-connecting-forge-give": {
     "ai_hash": "54edb5bfac06",
     "edited_by": [],
-    "guidance_hash": "bbc8d932be6f",
+    "guidance_hash": "825fea512afd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

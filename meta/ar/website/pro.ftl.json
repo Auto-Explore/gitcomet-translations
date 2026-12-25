@@ -275,7 +275,7 @@
   "pro-forges-lead": {
     "ai_hash": "0c3f9c8e715b",
     "edited_by": [],
-    "guidance_hash": "54f861c70531",
+    "guidance_hash": "8801ad48af6d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -821,7 +821,7 @@
   "pro-review-lead": {
     "ai_hash": "aa733774e24b",
     "edited_by": [],
-    "guidance_hash": "ecaddb801a01",
+    "guidance_hash": "ba1ffcf2bf2f",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -886,7 +886,7 @@
   "pro-review-review-opens-inbox-pull": {
     "ai_hash": "03240ee406a8",
     "edited_by": [],
-    "guidance_hash": "1d0fec101e08",
+    "guidance_hash": "b5f31eca23fa",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

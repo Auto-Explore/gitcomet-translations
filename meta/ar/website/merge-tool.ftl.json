@@ -54,7 +54,7 @@
   "merge-tool-controls-pick-side-both": {
     "ai_hash": "b3363b23266c",
     "edited_by": [],
-    "guidance_hash": "1067db85def1",
+    "guidance_hash": "11e8700f9771",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "merge-tool-controls-split-join-conflicts": {
     "ai_hash": "dd1c96dac131",
     "edited_by": [],
-    "guidance_hash": "1067db85def1",
+    "guidance_hash": "11e8700f9771",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "merge-tool-controls-three-columns-output": {
     "ai_hash": "2e2e2091ccf3",
     "edited_by": [],
-    "guidance_hash": "add9aa548097",
+    "guidance_hash": "c89b17e8015c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "merge-tool-page": {
     "ai_hash": "773a3bc5766b",
     "edited_by": [],
-    "guidance_hash": "422fccda2d59",
+    "guidance_hash": "f49b83d837e7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "merge-tool-question-can-gitcomet-merge-without": {
     "ai_hash": "e7b9b3b42e1d",
     "edited_by": [],
-    "guidance_hash": "806583e63904",
+    "guidance_hash": "d83a4465658a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -275,7 +275,7 @@
   "merge-tool-question-does-merge-tool-resolve": {
     "ai_hash": "eec53663d7a4",
     "edited_by": [],
-    "guidance_hash": "806583e63904",
+    "guidance_hash": "d83a4465658a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -366,7 +366,7 @@
   "merge-tool-resolver-split-into-smaller-chunks": {
     "ai_hash": "e10ea40ceead",
     "edited_by": [],
-    "guidance_hash": "1067db85def1",
+    "guidance_hash": "11e8700f9771",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -392,7 +392,7 @@
   "merge-tool-setup-configurable-match-team": {
     "ai_hash": "7398974fdd68",
     "edited_by": [],
-    "guidance_hash": "2805daa7c8b7",
+    "guidance_hash": "ffda12af0244",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -457,7 +457,7 @@
   "merge-tool-setup-note": {
     "ai_hash": "b985ae0327d3",
     "edited_by": [],
-    "guidance_hash": "b0f818dd1e26",
+    "guidance_hash": "1d557c29c330",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -522,7 +522,7 @@
   "merge-tool-shot-merge-conflict-demonstration-label": {
     "ai_hash": "f5cbd9d3b2f1",
     "edited_by": [],
-    "guidance_hash": "2805daa7c8b7",
+    "guidance_hash": "ffda12af0244",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -535,7 +535,7 @@
   "merge-tool-try-then-find-out-next": {
     "ai_hash": "4b1847671ba8",
     "edited_by": [],
-    "guidance_hash": "1067db85def1",
+    "guidance_hash": "11e8700f9771",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
