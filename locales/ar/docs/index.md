@@ -27,7 +27,7 @@ GitComet عميل Git لسطح المكتب مفتوح المصدر لأنظمة
 
 ## مسارات العمل اليومية
 
-- مراجعة الفروق ضمن السطر أو جنبًا إلى جنب، سطرًا بسطر أو بحسب بنية الشيفرة مع [Difftastic](/getting-started/reviewing-changes/#syntax-aware-diffs-with-difftastic)، ملفًا واحدًا في كل مرة أو [كل الملفات في عرض واحد](/getting-started/reviewing-changes/#scroll-through-all-files).
+- مراجعة الفروق ضمن السطر أو جنبًا إلى جنب، سطرًا بسطر أو بحسب بنية الكود مع [Difftastic](/getting-started/reviewing-changes/#syntax-aware-diffs-with-difftastic)، ملفًا واحدًا في كل مرة أو [كل الملفات في عرض واحد](/getting-started/reviewing-changes/#scroll-through-all-files).
 - تنفيذ stage لملفات كاملة أو أجزاء أو أسطر منفردة.
 - مقارنة الـ commits والـ branches والـ tags بعضها ببعض أو مع شجرة العمل.
 - ترتيب السجل المحلي عبر [rebase التفاعلي](/getting-started/git-concepts/rebase/#interactive-rebase-in-gitcomet) وsquash وcherry-pick.

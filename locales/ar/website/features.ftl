@@ -252,7 +252,7 @@ features-workflow-edit-files-place = تعديل الملفات في مكانها
 # Features page, Workflow section: a card, its title and its text.
 # origin: ai
 features-workflow-embedded-terminal = طرفية مدمجة
-    .body = واجهة أوامر حقيقية داخل اللوحة للأوامر التي لا ينبغي لأي واجهة رسومية أن تحاول استبدالها. ويمكن فتح الطرفية الخارجية ومحرر الشيفرة باختصار واحد عند تفضيلهما.
+    .body = واجهة أوامر حقيقية داخل اللوحة للأوامر التي لا ينبغي لأي واجهة رسومية أن تحاول استبدالها. ويمكن فتح الطرفية الخارجية ومحرر الكود باختصار واحد عند تفضيلهما.
 
 # Features page, Workflow section: a card, its title and its text.
 # origin: ai
@@ -336,7 +336,7 @@ features-platform-linux = Linux
 
 # Features page, Platform section: a note.
 # origin: ai
-features-platform-note = يحتاج GitComet إلى تثبيت محلي من Git بالإصدار 2.53 أو أحدث. وهو مرخّص بموجب AGPL-3.0، ويمنع المشروع كله شيفرة Rust من نوع <code>unsafe</code> منعًا تامًا.
+features-platform-note = يحتاج GitComet إلى تثبيت محلي من Git بالإصدار 2.53 أو أحدث. وهو مرخّص بموجب AGPL-3.0، ويمنع المشروع كله كود Rust من نوع <code>unsafe</code> منعًا تامًا.
 
 # Features page: the section heading.
 # origin: ai

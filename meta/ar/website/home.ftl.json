@@ -650,7 +650,7 @@
     "text_hash": "b1b4d3cada7b"
   },
   "home-resources-review-code-changed": {
-    "ai_hash": "b6086fad4ef4",
+    "ai_hash": "5273757e8efe",
     "edited_by": [],
     "guidance_hash": "7d5059abebb5",
     "origin": "ai",
@@ -660,10 +660,10 @@
     "source_hash": "6cf7d10caf0a",
     "stale": false,
     "suggestion": null,
-    "text_hash": "b6086fad4ef4"
+    "text_hash": "5273757e8efe"
   },
   "home-resources-see-changes-code-structure": {
-    "ai_hash": "8a60e96b06af",
+    "ai_hash": "dc3543e25b7e",
     "edited_by": [],
     "guidance_hash": "35c82c4f4ad9",
     "origin": "ai",
@@ -673,7 +673,7 @@
     "source_hash": "77c58ea79799",
     "stale": false,
     "suggestion": null,
-    "text_hash": "8a60e96b06af"
+    "text_hash": "dc3543e25b7e"
   },
   "home-resources-title": {
     "ai_hash": "7281339a6dd6",
@@ -845,7 +845,7 @@
     "text_hash": "5f2e86fe12cf"
   },
   "home-structural-diffs-lead": {
-    "ai_hash": "30c1211662db",
+    "ai_hash": "03d68fb7dc15",
     "edited_by": [],
     "guidance_hash": "14137f950cdc",
     "origin": "ai",
@@ -855,10 +855,10 @@
     "source_hash": "66299eb36753",
     "stale": false,
     "suggestion": null,
-    "text_hash": "30c1211662db"
+    "text_hash": "03d68fb7dc15"
   },
   "home-structural-diffs-title": {
-    "ai_hash": "97ffb55ffcba",
+    "ai_hash": "ac789b3b668b",
     "edited_by": [],
     "guidance_hash": "7d5059abebb5",
     "origin": "ai",
@@ -868,7 +868,7 @@
     "source_hash": "be3593b26215",
     "stale": false,
     "suggestion": null,
-    "text_hash": "97ffb55ffcba"
+    "text_hash": "ac789b3b668b"
   },
   "home-try-free-personal-commercial-use": {
     "ai_hash": "7bb8173e0fc5",

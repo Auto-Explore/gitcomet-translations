@@ -1,6 +1,6 @@
 {
   "video-apply-changes": {
-    "ai_hash": "534a9e87c705",
+    "ai_hash": "2517aa30c725",
     "edited_by": [],
     "guidance_hash": "62d41372fcf2",
     "origin": "ai",
@@ -10,10 +10,10 @@
     "source_hash": "26c2cc5cfa1b",
     "stale": false,
     "suggestion": null,
-    "text_hash": "534a9e87c705"
+    "text_hash": "2517aa30c725"
   },
   "video-auto-fetch": {
-    "ai_hash": "6b68f94806f1",
+    "ai_hash": "92446d3e8d04",
     "edited_by": [],
     "guidance_hash": "17ab05befc60",
     "origin": "ai",
@@ -23,7 +23,7 @@
     "source_hash": "d9b9c68b0979",
     "stale": false,
     "suggestion": null,
-    "text_hash": "6b68f94806f1"
+    "text_hash": "92446d3e8d04"
   },
   "video-cherry-pick": {
     "ai_hash": "584464a429e7",
@@ -182,7 +182,7 @@
     "text_hash": "0b3743808a32"
   },
   "video-worktrees": {
-    "ai_hash": "c04f07d791a9",
+    "ai_hash": "a896ad2312f8",
     "edited_by": [],
     "guidance_hash": "4df7e2f3493c",
     "origin": "ai",
@@ -192,6 +192,6 @@
     "source_hash": "65339440ce05",
     "stale": false,
     "suggestion": null,
-    "text_hash": "c04f07d791a9"
+    "text_hash": "a896ad2312f8"
   }
 }

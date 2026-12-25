@@ -260,7 +260,7 @@
     "text_hash": "280d25cab920"
   },
   "features-platform-note": {
-    "ai_hash": "2c29d140ffe3",
+    "ai_hash": "d91f349ed3e2",
     "edited_by": [],
     "guidance_hash": "6a91f2f13f0d",
     "origin": "ai",
@@ -270,7 +270,7 @@
     "source_hash": "ce567722b299",
     "stale": false,
     "suggestion": null,
-    "text_hash": "2c29d140ffe3"
+    "text_hash": "d91f349ed3e2"
   },
   "features-platform-title": {
     "ai_hash": "d1b44057a5c3",
@@ -884,7 +884,7 @@
     "text_hash": "0c795842f41d"
   },
   "features-workflow-embedded-terminal": {
-    "ai_hash": "db6440b3cb3c",
+    "ai_hash": "f77999cd9a59",
     "edited_by": [],
     "guidance_hash": "7d5059abebb5",
     "origin": "ai",
@@ -894,7 +894,7 @@
     "source_hash": "a446e424e8c2",
     "stale": false,
     "suggestion": null,
-    "text_hash": "db6440b3cb3c"
+    "text_hash": "f77999cd9a59"
   },
   "features-workflow-files-documents": {
     "ai_hash": "0502cf61b25c",

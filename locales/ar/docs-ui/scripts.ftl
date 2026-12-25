@@ -36,14 +36,14 @@ script-heading-link = رابط إلى { $heading }
 # The button that copies a code example, and what it says afterwards.
 # origin: ai
 script-copy = نسخ
-    .label = نسخ الشيفرة
+    .label = نسخ الكود
     .copied = تم النسخ
-    .failed = تعذّر النسخ. يمكن تحديد الشيفرة لنسخها.
+    .failed = تعذّر النسخ. يمكن تحديد الكود لنسخه.
 
 # A code example, for screen readers.
 # $language: the name of its language, such as bash.
 # origin: ai
-script-code = شيفرة { $language }
+script-code = كود { $language }
 
 # A wide table, for screen readers.
 # $number: its place among the tables of the page, such as 2.

@@ -75,7 +75,7 @@ matrix-issues = المشكلات
 
 # An area: labels and assignees of issues.
 # origin: ai
-matrix-issues-and-labels = المشكلات والتصنيفات
+matrix-issues-and-labels = المشكلات والتسميات
 
 # An area: a pull request as a whole.
 # origin: ai
@@ -171,11 +171,11 @@ matrix-close-or-reopen-an-issue = إغلاق مشكلة أو إعادة فتحه
 
 # An operation in the area “Issues and labels”.
 # origin: ai
-matrix-list-repository-labels = عرض تصنيفات المستودع
+matrix-list-repository-labels = عرض تسميات المستودع
 
 # An operation in the area “Issues and labels”.
 # origin: ai
-matrix-set-labels-on-an-issue-or-pull-request = ضبط التصنيفات على مشكلة أو طلب سحب
+matrix-set-labels-on-an-issue-or-pull-request = ضبط التسميات على مشكلة أو طلب سحب
 
 # An operation in the area “Issues and labels”.
 # origin: ai

@@ -273,7 +273,7 @@
     "text_hash": "b850b557e3a6"
   },
   "pro-forges-lead": {
-    "ai_hash": "b79445eea192",
+    "ai_hash": "0c3f9c8e715b",
     "edited_by": [],
     "guidance_hash": "a3da2b106534",
     "origin": "ai",
@@ -283,7 +283,7 @@
     "source_hash": "45f6fc3f31ae",
     "stale": false,
     "suggestion": null,
-    "text_hash": "b79445eea192"
+    "text_hash": "0c3f9c8e715b"
   },
   "pro-forges-note": {
     "ai_hash": "2b497c0f9b20",
@@ -364,7 +364,7 @@
     "text_hash": "d114c72cda81"
   },
   "pro-intro": {
-    "ai_hash": "532992d83d4f",
+    "ai_hash": "c060b07ca694",
     "edited_by": [],
     "guidance_hash": "d88e81d03857",
     "origin": "ai",
@@ -374,7 +374,7 @@
     "source_hash": "6b5a2a248d78",
     "stale": false,
     "suggestion": null,
-    "text_hash": "532992d83d4f"
+    "text_hash": "c060b07ca694"
   },
   "pro-local-models": {
     "ai_hash": "11ee3a8e292c",
@@ -624,7 +624,7 @@
     "text_hash": "44c1c86734eb"
   },
   "pro-privacy-tokens-stay-keychain": {
-    "ai_hash": "ffdb8689ef79",
+    "ai_hash": "3c80892cca7b",
     "edited_by": [],
     "guidance_hash": "7d5059abebb5",
     "origin": "ai",
@@ -634,7 +634,7 @@
     "source_hash": "77a7c2ad18aa",
     "stale": false,
     "suggestion": null,
-    "text_hash": "ffdb8689ef79"
+    "text_hash": "3c80892cca7b"
   },
   "pro-product": {
     "ai_hash": "af77fb7ff99a",
@@ -676,7 +676,7 @@
     "text_hash": "5c1917d7da91"
   },
   "pro-question-do-see-my-code": {
-    "ai_hash": "802229071ddf",
+    "ai_hash": "22efe2e020a9",
     "edited_by": [],
     "guidance_hash": "b28891142e02",
     "origin": "ai",
@@ -686,7 +686,7 @@
     "source_hash": "21445fb179eb",
     "stale": false,
     "suggestion": null,
-    "text_hash": "802229071ddf"
+    "text_hash": "22efe2e020a9"
   },
   "pro-question-does-gitcomet-pro-replace": {
     "ai_hash": "90d143aa5881",

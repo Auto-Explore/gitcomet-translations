@@ -1,6 +1,6 @@
 {
   "script-code": {
-    "ai_hash": "5ec79af258aa",
+    "ai_hash": "22f182630bae",
     "edited_by": [],
     "guidance_hash": "7d5059abebb5",
     "origin": "ai",
@@ -10,10 +10,10 @@
     "source_hash": "e231f4da2d40",
     "stale": false,
     "suggestion": null,
-    "text_hash": "5ec79af258aa"
+    "text_hash": "22f182630bae"
   },
   "script-copy": {
-    "ai_hash": "ec8d945fb0ec",
+    "ai_hash": "4211072c3e5a",
     "edited_by": [],
     "guidance_hash": "7d5059abebb5",
     "origin": "ai",
@@ -23,7 +23,7 @@
     "source_hash": "d9e5ce19e1cf",
     "stale": false,
     "suggestion": null,
-    "text_hash": "ec8d945fb0ec"
+    "text_hash": "4211072c3e5a"
   },
   "script-heading-link": {
     "ai_hash": "cd1c497a4960",

@@ -131,15 +131,15 @@ matrix-discover-repositories-accessible-to-the-account = वे repositories ढ
 
 # An operation in the area “Connection”. Approve: allow GitComet to work with the repository.
 # origin: ai
-matrix-approve-a-discovered-repository-on-this-device = मिले हुए repository को इस डिवाइस पर मंज़ूरी देना
+matrix-approve-a-discovered-repository-on-this-device = मिली हुई repository को इस डिवाइस पर मंज़ूरी देना
 
 # An operation in the area “Repository”.
 # origin: ai
-matrix-check-the-current-account-s-access-to-an-approved-repository = मंज़ूर किए हुए repository तक मौजूदा खाते की पहुँच जाँचना
+matrix-check-the-current-account-s-access-to-an-approved-repository = मंज़ूर की हुई repository तक मौजूदा खाते की पहुँच जाँचना
 
 # An operation in the area “Repository”.
 # origin: ai
-matrix-publish-a-new-repository = नया repository प्रकाशित करना
+matrix-publish-a-new-repository = नई repository प्रकाशित करना
 
 # An operation in the area “Repository”.
 # origin: ai
@@ -439,7 +439,7 @@ matrix-create-a-draft-revert-pull-request = ड्राफ़्ट revert pull
 
 # An operation in the area “Merge and history”.
 # origin: ai
-matrix-delete-a-merged-pull-request-s-branch = Merge हो चुके pull request का branch हटाना
+matrix-delete-a-merged-pull-request-s-branch = Merge हो चुके pull request की branch हटाना
 
 # An operation in the area “PR stacks”.
 # origin: ai
@@ -451,7 +451,7 @@ matrix-read-native-github-stack-metadata = GitHub के अपने stack क�
 
 # An operation in the area “PR stacks”. Give a pull request in the stack another base branch.
 # origin: ai
-matrix-retarget-a-layer-in-a-stack = Stack की किसी परत का लक्ष्य branch बदलना
+matrix-retarget-a-layer-in-a-stack = Stack की किसी परत की लक्ष्य branch बदलना
 
 # An operation in the area “PR stacks”.
 # origin: ai

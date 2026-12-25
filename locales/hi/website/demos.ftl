@@ -22,7 +22,7 @@ video-worktrees = Worktrees, फ़ाइलें और branches
     .step-2 = Diff में एक-एक बदलाव पर जाने के लिए Alt+Down इस्तेमाल करें।
     .step-3 = Files sidebar खोलें, कोई फ़ाइल चुनें और उसकी कॉपी बनाने के लिए Ctrl+D दबाएँ। कॉपी का नाम वहीं बदलें।
     .step-4 = Command palette खोलने के लिए Ctrl+P दबाएँ और branch बनाने वाला command चुनें।
-    .step-5 = Checkout को चुना हुआ रखते हुए नए branch का नाम लिखें, फिर Enter दबाएँ। Branch बन जाएगा और आप उसी पर पहुँच जाएँगे।
+    .step-5 = Checkout को चुना हुआ रखते हुए नई branch का नाम लिखें, फिर Enter दबाएँ। Branch बन जाएगा और आप उसी पर पहुँच जाएँगे।
 
 # Video “Travel Through Your History”, on its page and wherever it is shown. The search title is followed by “ | GitComet”.
 # origin: ai
@@ -105,9 +105,9 @@ video-themes = इसे अपना बनाएँ
 # Video “Borrow Changes, Commit Later”, on its page and wherever it is shown. The search title is followed by “ | GitComet”.
 # origin: ai
 video-apply-changes = बदलाव अभी लें, commit बाद में करें
-    .search-title = किसी दूसरे Git branch से बिना commit के फ़ाइलें लाएँ
-    .search-description = किसी दूसरे Git branch से उसके commits के बिना चुनी हुई फ़ाइलें लाएँ। GitComet उन्हें stage कर देता है ताकि commit से पहले आप उन्हें देख सकें।
-    .description = किसी दूसरे branch के commits लाए बिना उसकी चुनी हुई फ़ाइलें लागू करें। GitComet चुने हुए बदलाव आपके मौजूदा branch पर stage कर देता है ताकि commit बनाने से पहले आप उन्हें देख सकें।
+    .search-title = किसी दूसरी Git branch से बिना commit के फ़ाइलें लाएँ
+    .search-description = किसी दूसरी Git branch से उसके commits के बिना चुनी हुई फ़ाइलें लाएँ। GitComet उन्हें stage कर देता है ताकि commit से पहले आप उन्हें देख सकें।
+    .description = किसी दूसरी branch के commits लाए बिना उसकी चुनी हुई फ़ाइलें लागू करें। GitComet चुने हुए बदलाव आपकी मौजूदा branch पर stage कर देता है ताकि commit बनाने से पहले आप उन्हें देख सकें।
     .feature = Repository की सुविधाएँ देखें
     .step-1 = main पर रहते हुए feature branch की main से तुलना करें और देखें कि कौन-सी फ़ाइलें अलग हैं।
     .step-2 = जो बदली हुई फ़ाइलें लानी हैं उन्हें Ctrl दबाकर क्लिक करें, और बाक़ी फ़ाइलों को बिना चुने रहने दें।
@@ -150,7 +150,7 @@ video-auto-fetch = नया कुछ न छूटे, fetch अपने-आ�
     .step-1 = Settings खोलने के लिए Ctrl+, दबाएँ, Remotes चुनें और Automatically fetch repositories चालू करें। तय करें कि दो fetch के बीच कितने मिनट का अंतर हो।
     .step-2 = GitComet बैकग्राउंड में हर खुले repository को fetch करता है, pull नहीं करता। हर repository टैब पर आने वाले commits की संख्या दिखती है, और sidebar बताता है कि main कितना पीछे और कितना आगे है।
     .step-3 = तीन commit पहले वाला commit चुनें और Commit details में पेंसिल पर क्लिक करें। उसके संदेश की वर्तनी ठीक करें और commit को अपडेट करने के लिए Ctrl+Enter दबाएँ।
-    .step-4 = Sidebar में किसी remote पर राइट-क्लिक करें और Hide from history graph चुनें। उसके branches अब इतिहास में नहीं दिखेंगे।
+    .step-4 = Sidebar में किसी remote पर राइट-क्लिक करें और Hide from history graph चुनें। उसकी branches अब इतिहास में नहीं दिखेंगे।
     .step-5 = किसी branch पर राइट-क्लिक करें और सिर्फ़ उसका इतिहास देखने के लिए Focus चुनें। Stop focus पूरा graph वापस ले आता है।
     .step-6 = किसी branch पर राइट-क्लिक करें और Open in new worktree चुनें, फिर उसे जोड़ने के लिए Enter दबाएँ। अगर branch पहले से किसी worktree में checkout है, तो सीधे उसके टैब पर जाने के लिए Open worktree चुनें।
 

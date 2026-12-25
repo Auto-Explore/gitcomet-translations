@@ -91,7 +91,7 @@
     "text_hash": "dfa86b5e8ad8"
   },
   "matrix-approve-a-discovered-repository-on-this-device": {
-    "ai_hash": "c091c4536a97",
+    "ai_hash": "33fb943a3251",
     "edited_by": [],
     "guidance_hash": "46716d038bf6",
     "origin": "ai",
@@ -101,7 +101,7 @@
     "source_hash": "407cef77e824",
     "stale": false,
     "suggestion": null,
-    "text_hash": "c091c4536a97"
+    "text_hash": "33fb943a3251"
   },
   "matrix-approve-a-held-workflow-run-from-a-fork": {
     "ai_hash": "6b4cc7e2e8c5",
@@ -195,7 +195,7 @@
     "text_hash": "6df3657e6816"
   },
   "matrix-check-the-current-account-s-access-to-an-approved-repository": {
-    "ai_hash": "3d2a70a981d5",
+    "ai_hash": "43dbcb5bb833",
     "edited_by": [],
     "guidance_hash": "46716d038bf6",
     "origin": "ai",
@@ -205,7 +205,7 @@
     "source_hash": "e5158cdea1df",
     "stale": false,
     "suggestion": null,
-    "text_hash": "3d2a70a981d5"
+    "text_hash": "43dbcb5bb833"
   },
   "matrix-ci-jobs-and-logs": {
     "ai_hash": "8910a2f86b14",
@@ -429,7 +429,7 @@
     "text_hash": "3244191d55d4"
   },
   "matrix-delete-a-merged-pull-request-s-branch": {
-    "ai_hash": "11277534dc08",
+    "ai_hash": "accd9e08e25a",
     "edited_by": [],
     "guidance_hash": "4aaffa580e4f",
     "origin": "ai",
@@ -439,7 +439,7 @@
     "source_hash": "120f7727bf89",
     "stale": false,
     "suggestion": null,
-    "text_hash": "11277534dc08"
+    "text_hash": "accd9e08e25a"
   },
   "matrix-delete-a-posted-comment": {
     "ai_hash": "ff2be6d1b6e0",
@@ -1287,7 +1287,7 @@
     "text_hash": "cbd6a656b034"
   },
   "matrix-publish-a-new-repository": {
-    "ai_hash": "f39a4f9cc1f3",
+    "ai_hash": "a9577e80b138",
     "edited_by": [],
     "guidance_hash": "46716d038bf6",
     "origin": "ai",
@@ -1297,7 +1297,7 @@
     "source_hash": "5025a188c0ee",
     "stale": false,
     "suggestion": null,
-    "text_hash": "f39a4f9cc1f3"
+    "text_hash": "a9577e80b138"
   },
   "matrix-pull-requests": {
     "ai_hash": "d9e3f2602825",
@@ -1716,7 +1716,7 @@
     "text_hash": "42fe1a1d8ca5"
   },
   "matrix-retarget-a-layer-in-a-stack": {
-    "ai_hash": "a55a7c1cd98b",
+    "ai_hash": "bdaa41daa949",
     "edited_by": [],
     "guidance_hash": "98619f93cf18",
     "origin": "ai",
@@ -1726,7 +1726,7 @@
     "source_hash": "37d4d6fe1051",
     "stale": false,
     "suggestion": null,
-    "text_hash": "a55a7c1cd98b"
+    "text_hash": "bdaa41daa949"
   },
   "matrix-review": {
     "ai_hash": "e56c7addd250",

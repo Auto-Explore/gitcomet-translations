@@ -97,7 +97,7 @@ pro-review-merge = merge करें
 
 # GitComet Pro page, Review and approval section: text.
 # origin: ai
-pro-review-checks-merge-method-auto = चेक, merge का तरीका, ऑटो-merge और merge queue। stack के सबसे नीचे वाले को merge करें और बाकी को एक ही चरण में rebase करें। merge के बाद, बचे हुए branch और worktree उसी डायलॉग से हटाएँ।
+pro-review-checks-merge-method-auto = चेक, merge का तरीका, ऑटो-merge और merge queue। stack के सबसे नीचे वाले को merge करें और बाकी को एक ही चरण में rebase करें। merge के बाद, बची हुई branch और worktree उसी डायलॉग से हटाएँ।
 
 # GitComet Pro page, Review and approval section: a link.
 # origin: ai

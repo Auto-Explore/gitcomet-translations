@@ -64,7 +64,7 @@ compare-sourcetree-differences-watch-selected-lines-become = देखें क
 # Sourcetree comparison, Differences section: a card, its title and its text.
 # origin: ai
 compare-sourcetree-differences-open-source = ओपन सोर्स
-    .body = GitComet AGPL-3.0 के तहत है और खुले में विकसित होता है, इसलिए आप ठीक-ठीक पढ़ सकते हैं कि यह आपके repository के साथ क्या करता है। Sourcetree प्रोप्राइटरी है।
+    .body = GitComet AGPL-3.0 के तहत है और खुले में विकसित होता है, इसलिए आप ठीक-ठीक पढ़ सकते हैं कि यह आपकी repository के साथ क्या करता है। Sourcetree प्रोप्राइटरी है।
 
 # Sourcetree comparison, Differences section: a card, its title and its text.
 # origin: ai

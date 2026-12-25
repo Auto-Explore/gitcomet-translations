@@ -86,7 +86,7 @@ compare-github-desktop-switch-kicker = क्लाइंट बदलना
 
 # GitHub Desktop comparison, Switching clients section: the section heading.
 # origin: ai
-compare-github-desktop-switch-title = अपने मौजूदा repository के साथ GitComet आज़माएँ
+compare-github-desktop-switch-title = अपनी मौजूदा repository के साथ GitComet आज़माएँ
 
 # GitHub Desktop comparison, Switching clients section: a card, its title and its text.
 # origin: ai

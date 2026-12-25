@@ -51,7 +51,7 @@ compare-gitkraken-differences-licensing = लाइसेंस
 # GitKraken comparison, Differences section: a card, its title and its text.
 # origin: ai
 compare-gitkraken-differences-local-git-connected-features = लोकल Git और जुड़ी हुई सुविधाएँ
-    .body = GitComet का मुफ़्त संस्करण आपके लोकल repository और Git remotes का इस्तेमाल करता है। <a href="/pro/">GitComet Pro</a> pull requests, issues और workflow runs के लिए होस्टिंग सेवाओं से सीधे कनेक्शन जोड़ता है।
+    .body = GitComet का मुफ़्त संस्करण आपकी लोकल repository और Git remotes का इस्तेमाल करता है। <a href="/pro/">GitComet Pro</a> pull requests, issues और workflow runs के लिए होस्टिंग सेवाओं से सीधे कनेक्शन जोड़ता है।
 
 # GitKraken comparison, Differences section: a card, its title and its text.
 # origin: ai

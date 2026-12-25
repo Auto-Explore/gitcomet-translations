@@ -130,7 +130,7 @@
     "text_hash": "5aa622258b71"
   },
   "compare-gitkraken-differences-local-git-connected-features": {
-    "ai_hash": "b9368f44dcfa",
+    "ai_hash": "60dd06a00d79",
     "edited_by": [],
     "guidance_hash": "fe72622366fe",
     "origin": "ai",
@@ -140,7 +140,7 @@
     "source_hash": "59adf4b53ab4",
     "stale": false,
     "suggestion": null,
-    "text_hash": "b9368f44dcfa"
+    "text_hash": "60dd06a00d79"
   },
   "compare-gitkraken-differences-platforms": {
     "ai_hash": "8804e0d02832",

@@ -12,7 +12,7 @@ pro-heading = مراجعة كل طلب سحب من سطح المكتب
 
 # GitComet Pro page: the introduction under the heading.
 # origin: ai
-pro-intro = قراءة الفروق وترك التعليقات وتنفيذ merge للتغييرات في عميل Git واحد. يتصل جهازك مباشرة بمنصة استضافة الشيفرة. الذكاء الاصطناعي اختياري.
+pro-intro = قراءة الفروق وترك التعليقات وتنفيذ merge للتغييرات في عميل Git واحد. يتصل جهازك مباشرة بمنصة استضافة الكود. الذكاء الاصطناعي اختياري.
 
 # GitComet Pro page: a button.
 # origin: ai
@@ -109,7 +109,7 @@ pro-forges-title = ست منصات، سحابية أو مستضافة ذاتيً
 
 # GitComet Pro page, Forges section: the introduction.
 # origin: ai
-pro-forges-lead = يمكن ربط عدة حسابات في الوقت نفسه. تعرض Explore طلبات السحب والمشكلات وعمليات CI من كل المستودعات البعيدة الموافَق عليها في نسختك المحلية، مع التصفية حسب المؤلف والتصنيف والمرحلة والمراجعات والمكلَّف. تعتمد إجراءات المراجعة وmerge المتاحة على المنصة وإصدار الخادم. <a class="feature-inline-link" href="/pro/self-hosted-pull-request-review/">إعداد المراجعة على خادمك الخاص</a>.
+pro-forges-lead = يمكن ربط عدة حسابات في الوقت نفسه. تعرض Explore طلبات السحب والمشكلات وعمليات CI من كل المستودعات البعيدة الموافَق عليها في نسختك المحلية، مع التصفية حسب المؤلف والتسمية والمرحلة والمراجعات والمكلَّف. تعتمد إجراءات المراجعة وmerge المتاحة على المنصة وإصدار الخادم. <a class="feature-inline-link" href="/pro/self-hosted-pull-request-review/">إعداد المراجعة على خادمك الخاص</a>.
 
 # GitComet Pro page, Forges section: text.
 # origin: ai
@@ -170,7 +170,7 @@ pro-privacy-title = إلى أين تذهب بيانات المراجعة
 
 # GitComet Pro page, Local by design section: a card, its title and its text.
 # origin: ai
-pro-privacy-tokens-stay-keychain = تبقى الرموز المميزة في سلسلة مفاتيحك
+pro-privacy-tokens-stay-keychain = تبقى الرموز في سلسلة مفاتيحك
     .body = تُخزَّن بيانات تسجيل الدخول إلى المنصات ورموز التحديث في سلسلة مفاتيح نظام التشغيل، ولا تُخزَّن أبدًا على خوادمنا.
 
 # GitComet Pro page, Local by design section: a card, its title and its text.
@@ -210,7 +210,7 @@ pro-question-does-gitcomet-pro-replace = هل يحل GitComet Pro محل الن�
 
 # GitComet Pro page, Questions section: a question and its answer. Plain text, because search engines read it too.
 # origin: ai
-pro-question-do-see-my-code = هل تطّلعون على شيفرتي أو على الرموز المميزة للمنصة؟
+pro-question-do-see-my-code = هل تطّلعون على الكود الخاص بي أو على رموز المنصات؟
     .answer = لا. تُخزَّن بيانات تسجيل الدخول إلى المنصات في سلسلة مفاتيح نظام التشغيل، وتنتقل طلبات السحب والتعليقات وعمليات merge من جهازك مباشرة إلى المنصة. لا تتعامل خدمة GitComet Pro إلا مع حسابك وترخيصك. ولا تذهب طلبات الذكاء الاصطناعي إلا إلى المزوّد الذي تختاره.
 
 # GitComet Pro page, Questions section: a question and its answer. Plain text, because search engines read it too.

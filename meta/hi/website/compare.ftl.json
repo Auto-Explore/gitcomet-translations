@@ -104,7 +104,7 @@
     "text_hash": "d226d863937b"
   },
   "compare-benchmark-note": {
-    "ai_hash": "053261c5a993",
+    "ai_hash": "037fc67c4c12",
     "edited_by": [],
     "guidance_hash": "b80210444d47",
     "origin": "ai",
@@ -114,7 +114,7 @@
     "source_hash": "0d5ffb3b6c57",
     "stale": false,
     "suggestion": null,
-    "text_hash": "053261c5a993"
+    "text_hash": "037fc67c4c12"
   },
   "compare-benchmark-ready-ms": {
     "ai_hash": "389b3f89ea2a",

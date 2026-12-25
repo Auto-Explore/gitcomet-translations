@@ -105,7 +105,7 @@ GitComet में stage और unstage तीन स्तरों पर क�
 
 ## Diff को दूसरे टूल में खोलना
 
-Commit की हुई, staged, unstaged या तुलना वाली फ़ाइल पर राइट-क्लिक करें और **View diff in external tool** चुनें। GitComet टूल को दोनों संस्करणों की अस्थायी copies देता है और आपका लोकल repository नहीं बदलता। Conflict वाली फ़ाइल में **Resolve conflicts** के बगल में **Open in external merge tool** मिलता है।
+Commit की हुई, staged, unstaged या तुलना वाली फ़ाइल पर राइट-क्लिक करें और **View diff in external tool** चुनें। GitComet टूल को दोनों संस्करणों की अस्थायी copies देता है और आपकी लोकल repository नहीं बदलती। Conflict वाली फ़ाइल में **Resolve conflicts** के बगल में **Open in external merge tool** मिलता है।
 
 GitComet आपकी Git configuration के टूल इस्तेमाल करता है: diff के लिए `diff.guitool`, फिर `diff.tool`, और merge के लिए `merge.tool` या `merge.guitool`। कोई और टूल इस्तेमाल करने के लिए Global Settings → **Diff** → **External diff command** में command लिखें, जैसे `meld $1 $2`, या **External merge command** में, जैसे `kdiff3 $1 $2 $3 -o $4`।
 

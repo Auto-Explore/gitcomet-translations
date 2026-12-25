@@ -55,7 +55,7 @@ compare-benchmark-test-machine = टेस्ट का कंप्यूटर
 
 # Comparison page: a note.
 # origin: ai
-compare-benchmark-note = हमने पाँच-पाँच बार चलाने के दो दौर किए, और हर दौर से पहले एक बार चलाया जिसे गिना नहीं गया। ऑपरेटिंग सिस्टम का file cache गर्म रखा गया। रीबूट के बाद पहली बार चलाने पर, दूसरे GPU पर या बहुत बदलावों वाले working tree पर नतीजा बदल सकता है। देखें कि <a class="feature-inline-link" href="/git-gui-for-large-repositories/">अपने repository को कैसे परखें</a>।
+compare-benchmark-note = हमने पाँच-पाँच बार चलाने के दो दौर किए, और हर दौर से पहले एक बार चलाया जिसे गिना नहीं गया। ऑपरेटिंग सिस्टम का file cache गर्म रखा गया। रीबूट के बाद पहली बार चलाने पर, दूसरे GPU पर या बहुत बदलावों वाले working tree पर नतीजा बदल सकता है। देखें कि <a class="feature-inline-link" href="/git-gui-for-large-repositories/">अपनी repository को कैसे परखें</a>।
 
 # Comparison page: text.
 # $count: how many runs were measured.

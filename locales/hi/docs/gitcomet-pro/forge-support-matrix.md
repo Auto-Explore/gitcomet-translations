@@ -9,7 +9,7 @@ order: 4
 origin: ai
 ---
 
-**GitComet Pro 1.0.5** में हर होस्टिंग सेवा के लिए उपलब्ध कामों की तुलना करें। यह तालिका 25 नवंबर 2026 को जाँची गई थी। **GHE.com** कॉलम Pro 1.0.6 के बारे में है और 8 दिसंबर 2026 को जाँचा गया था: Pro 1.0.5, data residency वाले GitHub Enterprise Cloud से नहीं जुड़ता। **Merge हो चुके pull request का branch हटाना** वाली पंक्ति Pro 1.1.0 के बारे में है। आप GitHub Enterprise Server के साथ Pro 1.0.4 इस्तेमाल करते हों, तो [रिलीज़ की तुलना](#opening-a-private-pull-request-on-github-enterprise-server) देखें।
+**GitComet Pro 1.0.5** में हर होस्टिंग सेवा के लिए उपलब्ध कामों की तुलना करें। यह तालिका 25 नवंबर 2026 को जाँची गई थी। **GHE.com** कॉलम Pro 1.0.6 के बारे में है और 8 दिसंबर 2026 को जाँचा गया था: Pro 1.0.5, data residency वाले GitHub Enterprise Cloud से नहीं जुड़ता। **Merge हो चुके pull request की branch हटाना** वाली पंक्ति Pro 1.1.0 के बारे में है। आप GitHub Enterprise Server के साथ Pro 1.0.4 इस्तेमाल करते हों, तो [रिलीज़ की तुलना](#opening-a-private-pull-request-on-github-enterprise-server) देखें।
 
 **1.26+** जैसा link वाला version होस्टिंग सेवा की वह पहली रिलीज़ बताता है जिस पर GitComet वह काम देता है। जानकारी के लिए version पर pointer ले जाएँ या उसे चुनें।
 

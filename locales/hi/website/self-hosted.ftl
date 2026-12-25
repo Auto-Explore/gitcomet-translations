@@ -42,7 +42,7 @@ self-hosted-connect-title = मौजूदा clone से अपनी पह�
 
 # Self-hosted review page, Setup section: the introduction.
 # origin: ai
-self-hosted-connect-lead = <a class="feature-inline-link" href="/pro/#get-started">अलग Pro क्लाइंट इंस्टॉल और सक्रिय करें</a>। अपना रोज़ का repository ऐसे कंप्यूटर पर खोलें जो server तक पहुँच सके।
+self-hosted-connect-lead = <a class="feature-inline-link" href="/pro/#get-started">अलग Pro क्लाइंट इंस्टॉल और सक्रिय करें</a>। अपनी रोज़ की repository ऐसे कंप्यूटर पर खोलें जो server तक पहुँच सके।
 
 # Self-hosted review page, Setup section: a card, its title and its text.
 # origin: ai

@@ -57,12 +57,12 @@ home-resources-median-time-load-history = متوسط (وسيط) زمن تحمي�
 
 # Home page: a heading.
 # origin: ai
-home-resources-review-code-changed = مراجعة الشيفرة التي تغيّرت فعلًا
+home-resources-review-code-changed = مراجعة الكود الذي تغيّر فعلًا
 
 # Home page: text.
 # $watch: the address of a video page.
 # origin: ai
-home-resources-see-changes-code-structure = يمكن رؤية التغييرات في بنية الشيفرة باستخدام <a class="feature-inline-link" href="{ $watch }">Difftastic</a>، ثم <a class="feature-inline-link" href="/features/#staging">عمل stage للأسطر المطلوبة فقط</a> قبل إنشاء commit.
+home-resources-see-changes-code-structure = يمكن رؤية التغييرات في بنية الكود باستخدام <a class="feature-inline-link" href="{ $watch }">Difftastic</a>، ثم <a class="feature-inline-link" href="/features/#staging">عمل stage للأسطر المطلوبة فقط</a> قبل إنشاء commit.
 
 # Home page: a heading.
 # origin: ai
@@ -102,11 +102,11 @@ home-structural-diffs-kicker = Difftastic
 
 # Home page, Difftastic section: the section heading.
 # origin: ai
-home-structural-diffs-title = مقارنة الشيفرة لا الأسطر
+home-structural-diffs-title = مقارنة الكود لا الأسطر
 
 # Home page, Difftastic section: the introduction.
 # origin: ai
-home-structural-diffs-lead = قد يؤدي غلاف جديد حول الشيفرة أو إعادة تنسيق دالة إلى دفن تعديل صغير في جدار من الأحمر والأخضر. يقارن محرك Difftastic المدمج في GitComet بنية الشيفرة ويبرز الأجزاء التي تغيّرت. تتوفر المراجعة في عرض مقسّم أو مضمّن دون تثبيت أي شيء إضافي.
+home-structural-diffs-lead = قد يؤدي غلاف جديد حول الكود أو إعادة تنسيق دالة إلى دفن تعديل صغير في جدار من الأحمر والأخضر. يقارن محرك Difftastic المدمج في GitComet بنية الكود ويبرز الأجزاء التي تغيّرت. تتوفر المراجعة في عرض مقسّم أو مضمّن دون تثبيت أي شيء إضافي.
 
 # Home page, Interactive rebase section: the small label above the section heading.
 # origin: ai

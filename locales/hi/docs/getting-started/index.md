@@ -27,7 +27,7 @@ git config user.email "you@example.com"
 
 - **मौजूदा repository खोलें:** `Cmd+O` या `Ctrl+O` दबाएँ और उसका फ़ोल्डर चुनें। Repository का फ़ोल्डर GitComet में खींचकर भी छोड़ा जा सकता है।
 - **Remote repository clone करें:** **Clone repository** चुनें, फिर remote URL और जगह दें। Clone का dialog प्रगति दिखाता है और उसे रद्द करने देता है।
-- **नया repository शुरू करें:** **Initialize repository** चुनें, या [Init](/getting-started/git-concepts/init/) के चरण पूरे करके फ़ोल्डर को GitComet में खोलें।
+- **नई repository शुरू करें:** **Initialize repository** चुनें, या [Init](/getting-started/git-concepts/init/) के चरण पूरे करके फ़ोल्डर को GitComet में खोलें।
 
 **Open repository**, **Clone repository** और **Initialize repository** ऐप मेन्यू में और repository टैब के बाद वाले **+** मेन्यू में हैं। ये command palette (`Cmd+P` या `Ctrl+P`) में भी हैं।
 
@@ -45,11 +45,11 @@ gitcomet --foreground /path/to/repo
 
 `git difftool` और `git mergetool` के sessions हमेशा टूल की window बंद होने का इंतज़ार करते हैं।
 
-GitComet repositories को टैब में खोलता है। खुले हुए और हाल में बंद किए repositories ढूँढने के लिए `Cmd+Shift+O` या `Ctrl+Shift+O` इस्तेमाल करें; सूची में सबसे हाल के 150 repositories रहते हैं।
+GitComet repositories को टैब में खोलता है। खुली हुई और हाल में बंद की गई repositories ढूँढने के लिए `Cmd+Shift+O` या `Ctrl+Shift+O` इस्तेमाल करें; सूची में सबसे हाल के 150 repositories रहते हैं।
 
 ## वर्कस्पेस और windows
 
-वर्कस्पेस एक window के repositories को एक साथ रखता है। `Cmd+N` या `Ctrl+N` से नई window खोलें, फिर उसमें repositories खोलें। Global Settings → **Workspaces** में सहेजे हुए वर्कस्पेस, उनके नाम, रंग और अलग थीम सँभाली जाती हैं।
+वर्कस्पेस एक window की repositories को एक साथ रखता है। `Cmd+N` या `Ctrl+N` से नई window खोलें, फिर उसमें repositories खोलें। Global Settings → **Workspaces** में सहेजे हुए वर्कस्पेस, उनके नाम, रंग और अलग थीम सँभाली जाती हैं।
 
 वर्कस्पेस में कोई repository खोलते ही वह सहेज लिया जाता है। उसे नाम, title bar का रंग या थीम देने पर वह आख़िरी repository बंद होने के बाद भी बना रहता है।
 
@@ -116,7 +116,7 @@ Git LFS फ़ाइलों की सामग्री अपने `pre-pus
 
 ## Remote से sync करें
 
-**Fetch** remote का इतिहास डाउनलोड करता है ताकि आप आने वाले बदलाव देख सकें। **Pull** remote के बदलाव आपके मौजूदा branch में मिलाता है; GitComet merge, rebase और fast-forward के तरीक़े देता है। **Push** आपके लोकल commits को सेट किए हुए remote पर प्रकाशित करता है।
+**Fetch** remote का इतिहास डाउनलोड करता है ताकि आप आने वाले बदलाव देख सकें। **Pull** remote के बदलाव आपकी मौजूदा branch में मिलाता है; GitComet merge, rebase और fast-forward के तरीक़े देता है। **Push** आपके लोकल commits को सेट किए हुए remote पर प्रकाशित करता है।
 
 GitComet आपके Git का authentication सेटअप इस्तेमाल करता है और credentials, SSH passphrase और host की पुष्टि के सवाल ऐप में दिखा सकता है। SSH remotes के लिए [SSH keys](/getting-started/ssh-keys/) और इन कामों के फ़र्क़ के लिए [Fetch, pull और push](/getting-started/git-concepts/fetch-pull-and-push/) देखें।
 
