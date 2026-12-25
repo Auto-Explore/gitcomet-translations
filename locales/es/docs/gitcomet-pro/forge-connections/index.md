@@ -13,7 +13,7 @@ Una conexión vincula GitComet Pro con tu cuenta en un servicio de alojamiento d
 
 GitComet Pro es compatible con estas plataformas:
 
-| Plataforma | Servicio alojado | Autoalojadas |
+| Plataforma | Servicio alojado | Servicio autoalojado |
 | --- | --- | --- |
 | GitHub | github.com y GitHub Enterprise Cloud con residencia de datos (`*.ghe.com`) | GitHub Enterprise Server |
 | GitLab | gitlab.com | GitLab autoalojado |

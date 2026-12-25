@@ -117,7 +117,7 @@ pro-forges-cloud = Nube
 
 # GitComet Pro page, Forges section: text.
 # origin: ai
-pro-forges-self-hosted = Autoalojadas
+pro-forges-self-hosted = Autoalojado
 
 # GitComet Pro page, Forges section: a note.
 # origin: ai

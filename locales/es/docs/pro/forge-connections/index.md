@@ -14,7 +14,7 @@ Una conexión con una plataforma permite a GitComet Pro leer pull requests, inci
 
 ## Plataformas compatibles
 
-| Plataforma | Alojadas | Autoalojadas |
+| Plataforma | Servicio alojado | Servicio autoalojado |
 | --- | --- | --- |
 | GitHub | github.com y GitHub Enterprise Cloud con residencia de datos en `*.ghe.com` ([configuración](/gitcomet-pro/forge-connections/github/#connect-to-ghe-com)) | GitHub Enterprise Server ([versiones compatibles](/gitcomet-pro/forge-support-matrix/#opening-a-private-pull-request-on-github-enterprise-server)) |
 | GitLab | gitlab.com | GitLab autoalojado |
