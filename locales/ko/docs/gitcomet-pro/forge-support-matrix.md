@@ -25,7 +25,7 @@ origin: ai
 
 ## 호스팅 서비스별 모든 작업
 
-사용하는 호스팅 서비스를 연 다음 기능 영역을 선택하십시오. ‘풀 리퀘스트’에는 GitLab의 병합 요청(merge request)도 포함됩니다. `github.com`의 GitHub Enterprise Cloud 계정에는 **GitHub.com**을 사용하십시오. `.ghe.com`으로 끝나는 엔터프라이즈 주소에는 Pro 1.0.6 이상이 필요한 **GHE.com**을 사용하십시오. Gitea.com과 Codeberg에는 감지된 Gitea 또는 Forgejo 버전을 사용하십시오.
+사용하는 호스팅 서비스를 연 다음 기능 영역을 선택하십시오. "풀 리퀘스트"에는 GitLab의 병합 요청(merge request)도 포함됩니다. `github.com`의 GitHub Enterprise Cloud 계정에는 **GitHub.com**을 사용하십시오. `.ghe.com`으로 끝나는 엔터프라이즈 주소에는 Pro 1.0.6 이상이 필요한 **GHE.com**을 사용하십시오. Gitea.com과 Codeberg에는 감지된 Gitea 또는 Forgejo 버전을 사용하십시오.
 
 {% include "forge-support/all-operations.njk" %}
 
@@ -45,16 +45,16 @@ origin: ai
 | {{ status("No") }} | 이 호스팅 서비스와 버전에서는 이 빌드에 해당 작업을 위한 자체 기능이 없습니다. 호스팅 서비스의 웹사이트나 API에서는 제공할 수도 있습니다. |
 | [1.26+](#from-gitea-1-26) | 이 작업에는 같은 호스팅 서비스의 더 새로운 릴리스가 필요합니다. 이 예에서 GitComet은 Gitea 1.26부터 해당 작업을 제공합니다. |
 | {{ status("Known issue") }} | GitComet이 이 작업을 제공하지만, 요청이 공급업체의 API와 맞지 않거나 설정된 서버에서 실패했습니다. 영향을 받는 버전과 대처 방법을 보려면 강조 표시된 셀을 선택하십시오. |
-| **{{ "Browser" | supportLabel }}** / **{{ "N/A" | supportLabel }}** | ‘브라우저’는 이 작업을 위해 호스팅 서비스의 웹사이트를 연다는 뜻입니다. ‘해당 없음’은 GitHub의 입력 개수 제한처럼 그 행이 다른 제품에만 해당한다는 뜻입니다. |
+| **{{ "Browser" | supportLabel }}** / **{{ "N/A" | supportLabel }}** | "브라우저"는 이 작업을 위해 호스팅 서비스의 웹사이트를 연다는 뜻입니다. "해당 없음"은 GitHub의 입력 개수 제한처럼 그 행이 다른 제품에만 해당한다는 뜻입니다. |
 | **{{ "Best effort" | supportLabel }}** | GHES 버전이 Pro 1.0.5의 기준인 3.20보다 낮거나 알 수 없습니다. GitComet은 작업을 시도하고, 성공 여부는 서버가 결정합니다. 이 릴리스들에 대해 나열한 모드와 제한에도 이 조건이 적용됩니다. |
 | **{{ "Adapter only" | supportLabel }}** | GitComet이 요청을 만들 수는 있지만, Explore에서 이 작업을 제공하려면 이 풀 리퀘스트에 대한 명시적인 권한이 필요합니다. 여기서는 연결이 그 권한을 제공하지 않습니다. 호스팅 서비스의 웹사이트를 사용하십시오. |
 | **{{ "If enabled" | supportLabel }}** / **{{ "Licensed feature" | supportLabel }}** | 저장소에서 해당하는 자동 병합, GitHub 병합 대기열 또는 GitLab 병합 열차가 켜져 있어야 합니다. GitLab에서 라이선스 기능이 확인되어야 GitComet이 그에 맞는 리뷰 판정을 제공합니다. |
 | **{{ "Local" | supportLabel }}** / **{{ "Synced" | supportLabel }}** | 로컬 초안이나 확인한 파일 표시는 이 기기에 남습니다. 동기화되는 표시는 GitHub의 확인한 파일 API를 사용하며, 서버에 필요한 필드가 없으면 진행 상황을 로컬에 저장합니다. |
 | **{{ "Native review" | supportLabel }}** / **{{ "Draft notes" | supportLabel }}** | 자체적인 대기 중인 리뷰는 제출할 때까지 호스팅 서비스에 보관됩니다. GitLab은 게시할 때까지 초안 메모를 하나씩 저장합니다. |
-| **{{ "Server search" | supportLabel }}** / **{{ "Loaded rows" | supportLabel }}** | ‘서버 검색’은 호스팅 서비스에 질의합니다. ‘불러온 행’은 GitComet이 이미 가져온 결과에서만 검색합니다. |
+| **{{ "Server search" | supportLabel }}** / **{{ "Loaded rows" | supportLabel }}** | "서버 검색"은 호스팅 서비스에 질의합니다. "불러온 행"은 GitComet이 이미 가져온 결과에서만 검색합니다. |
 | **{{ "Registered app" | supportLabel }}** / **{{ "Hosted only" | supportLabel }}** | 브라우저 로그인을 하려면 데스크톱 빌드에 앱이 등록되어 있어야 합니다. Gitea는 Gitea.com에서, Forgejo는 Codeberg에서 사용할 수 있습니다. 자체 호스팅 인스턴스에서는 토큰을 사용합니다. |
 | **{{ "Per-PR REST" | supportLabel }}** / **{{ "Batched GraphQL" | supportLabel }}** | GitComet은 검사 요약을 풀 리퀘스트마다 하나씩 가져오거나, 여러 풀 리퀘스트에 대해 한 번의 쿼리로 가져옵니다. |
-| **{{ "Run ID" | supportLabel }}** / **{{ "Run lookup" | supportLabel }}** / **{{ "Server dependent" | supportLabel }}** | GitHub 워크플로를 시작하면 GitComet은 반환된 ID로 실행을 열거나 새 실행을 조회합니다. ‘서버에 따라 다름’은 두 가지 응답을 모두 처리한다는 뜻입니다. 버전이 감지되지 않은 GHES는 수동 입력을 25개까지 허용하는 것으로 가정합니다. |
+| **{{ "Run ID" | supportLabel }}** / **{{ "Run lookup" | supportLabel }}** / **{{ "Server dependent" | supportLabel }}** | GitHub 워크플로를 시작하면 GitComet은 반환된 ID로 실행을 열거나 새 실행을 조회합니다. "서버에 따라 다름"은 두 가지 응답을 모두 처리한다는 뜻입니다. 버전이 감지되지 않은 GHES는 수동 입력을 25개까지 허용하는 것으로 가정합니다. |
 | **{{ "No inputs" | supportLabel }}** / **{{ "YAML only" | supportLabel }}** / **{{ "Project upload" | supportLabel }}** | Bitbucket Cloud의 **Run again**에는 입력이 비어 있다고 확인된 이전 파이프라인이 필요합니다. Azure에서는 YAML 파이프라인을 앱에서 시작하고, 클래식 파이프라인은 웹사이트에서 엽니다. GitLab은 프로젝트 업로드에 대해 Markdown 참조를 반환합니다. |
 | **{{ "Needs REST 7.1" | supportLabel }}** | GitComet은 REST 7.1 요청을 보냅니다. Microsoft의 목록에는 Azure DevOps Server 2022가 REST 7.0, Server 2022.1이 7.1로 되어 있습니다. [Microsoft의 API 버전 표](https://learn.microsoft.com/en-us/rest/api/azure/devops/#api-and-tfs-version-mapping) |
 
