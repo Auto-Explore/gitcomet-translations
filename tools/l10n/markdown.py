@@ -19,6 +19,7 @@ LINK_TARGET = re.compile(r"\]\(\s*<?([^)\s>]+)>?(?:\s+\"[^\"]*\")?\s*\)")
 REFERENCE_DEF = re.compile(r"^ {0,3}\[[^\]]+\]:\s*<?(\S+?)>?(?:\s+.*)?$", re.M)
 AUTOLINK = re.compile(r"<((?:https?|mailto):[^>\s]+)>")
 BARE_URL = re.compile(r"(?<![(<\"'=])\bhttps?://[^\s)<>\]\"']+")
+HEADING = re.compile(r"^ {0,3}(#{1,6})(?=[ \t]|$)", re.M)
 HEADING_ID = re.compile(r"^#{1,6} .*?\{#([A-Za-z0-9_-]+)\}\s*$", re.M)
 HTML_ATTR_URL = re.compile(r"\b(?:href|src)=\"([^\"]+)\"")
 
@@ -82,6 +83,7 @@ class Page:
     code_blocks: list[str]
     inline_code: list[str]
     urls: list[str]
+    headings: list[str]  # the marks of each heading, such as "##"
     heading_ids: list[str]
     markup: list[str] = field(default_factory=list)
 
@@ -328,7 +330,8 @@ def read(text: str, front_matter: bool = True) -> Page:
         + BARE_URL.findall(without_code)
         + HTML_ATTR_URL.findall(without_code)
     )
-    return Page(front, lines, body, code_blocks, inline, urls, HEADING_ID.findall(text_only), markup(without_code))
+    return Page(front, lines, body, code_blocks, inline, urls, HEADING.findall(text_only),
+                HEADING_ID.findall(text_only), markup(without_code))
 
 
 def compare(source: Page, translation: Page) -> list[str]:
@@ -339,6 +342,9 @@ def compare(source: Page, translation: Page) -> list[str]:
         problems.append(_diff("inline code", sorted(source.inline_code), sorted(translation.inline_code)))
     if sorted(source.urls) != sorted(translation.urls):
         problems.append(_diff("URLs and link targets", sorted(source.urls), sorted(translation.urls)))
+    if source.headings != translation.headings:
+        problems.append("headings must match English in number, order and level: "
+                        f"{len(source.headings)} in English, {len(translation.headings)} here")
     if source.heading_ids != translation.heading_ids:
         problems.append(_diff("heading ids", source.heading_ids, translation.heading_ids))
     if source.markup != translation.markup:

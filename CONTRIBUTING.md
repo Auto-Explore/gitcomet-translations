@@ -17,7 +17,7 @@ Please leave alone:
 
 - `source/`. English is fixed in the repository that owns it, and copied here automatically. If the English is wrong or unclear, open an issue there, or here and we will move it.
 - `meta/`, `status.json`, the `# origin:` lines and the `origin` front matter. A job rewrites them after each merge. The check rejects a pull request that edits `meta/` or leaves `status.json` out of step with the records.
-- Placeholders such as `{ $count }`, terms such as `{ -brand-name }`, code, commands, links and heading ids. The check rejects a translation that changes them.
+- Placeholders such as `{ $count }`, terms such as `{ -brand-name }`, code, commands, links and heading ids, and the headings of a page: the same number, in the same order. The check rejects a translation that changes them.
 
 ## Running the check yourself
 

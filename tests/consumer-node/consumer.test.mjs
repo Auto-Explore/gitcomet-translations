@@ -2,7 +2,8 @@
 // the way a product installs it. Run: node --test tests/consumer-node/
 import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
-import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { cpSync, mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -54,6 +55,12 @@ test("the docs export lists only docs pages", async () => {
   assert.equal(typeof docs.files, "undefined");
 });
 
+test("the docs-ui export reads only the documentation site's own text", async () => {
+  const ui = await load("gitcomet-translations/docs-ui");
+  assert.deepEqual(ui.files("en").map((f) => f.path), ["ui.ftl"]);
+  assert.deepEqual(ui.files("ar"), []);
+});
+
 test("the website export reads only website text", async () => {
   const website = await load("gitcomet-translations/website");
   assert.deepEqual(website.files("en").map((f) => f.path), ["home.ftl"]);
@@ -77,6 +84,16 @@ test("the manifest carries direction, tier and Stripe codes", async () => {
   assert.equal(t.negotiate(["fr"]).tag, "en");
   assert.deepEqual(t.fallbackChain("zh-Hans").map((l) => l.tag), ["zh-Hans", "en"]);
   assert.ok(!t.locales.some((l) => l.tag === "en-XA"), "pseudo-languages are not in the npm list");
+});
+
+// The other tests copy the files, so only this one sees which files npm would install.
+test("the installed package has every translated text of the web surfaces, and only those", () => {
+  const [{ files }] = JSON.parse(execFileSync("npm", ["pack", "--dry-run", "--json"], { cwd: repo, encoding: "utf8" }));
+  const installed = files.map((f) => f.path).filter((path) => path.startsWith("locales/")).sort();
+  const web = /^[^/]+\/(portal|website|docs|docs-ui)\/.+\.(ftl|md)$/;
+  const translated = readdirSync(join(repo, "locales"), { recursive: true }).filter((path) => web.test(path));
+  assert.ok(translated.length > 0);
+  assert.deepEqual(installed, translated.map((path) => `locales/${path}`).sort());
 });
 
 test("internal files are not exported", async () => {

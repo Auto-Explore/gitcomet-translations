@@ -46,9 +46,10 @@ The crate hands out Fluent text; the product owns its Fluent runtime. Simplified
 | `gitcomet-translations/portal` | `load(tag)`, resolving to the portal's Fluent text or `null` | The account portal (webpack) |
 | `gitcomet-translations/website` | `files(tag)`, the website's Fluent files | The website build (Node) |
 | `gitcomet-translations/docs` | `pages(tag)` and `page(tag, path)` | The docs build (Node) |
+| `gitcomet-translations/docs-ui` | `files(tag)`, the Fluent files with the documentation site's own text | The docs build (Node) |
 | `gitcomet-translations/locales.json`, `/status.json` | The manifests as they are | Any |
 
-The installed package holds only the portal, website and docs surfaces. For the portal, add `{ test: /\.ftl$/, type: "asset/source" }` to webpack's rules: each language then becomes its own chunk, and `load()` fetches only the one chosen.
+The installed package holds only the portal, website, docs and docs-ui surfaces. For the portal, add `{ test: /\.ftl$/, type: "asset/source" }` to webpack's rules: each language then becomes its own chunk, and `load()` fetches only the one chosen.
 
 ## Testing
 

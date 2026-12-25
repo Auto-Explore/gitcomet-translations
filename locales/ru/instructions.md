@@ -8,3 +8,5 @@ These notes apply to every surface. A change here needs approval from a Russian 
 - **Punctuation.** Use «» for quotation marks and „“ inside them. Use an em dash with spaces (—). No full stop on labels and buttons.
 - **Letters.** Use ё where it changes the meaning or pronunciation. Otherwise е is fine.
 - **Length.** Russian runs about 30% longer than English. Prefer a shorter wording over an abbreviation with a full stop.
+- **Names in the apps.** GitComet's menus, buttons and settings are in English until the apps are translated. Pages keep these names in English, in the same bold type.
+- **Worktrees.** *Рабочий каталог* is the working tree. The linked worktrees of `git worktree` stay *worktree*, in Latin script.

@@ -19,7 +19,7 @@ body:
     id: surface
     attributes:
       label: Where
-      description: desktop, desktop-pro, portal, mail, website, docs or readme.
+      description: desktop, desktop-pro, portal, mail, website, docs, docs-ui or readme.
     validations:
       required: true
   - type: input

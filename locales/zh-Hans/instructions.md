@@ -9,3 +9,4 @@ These notes apply to every surface. A change here needs approval from a Simplifi
 - **Spacing.** Put one space between Chinese characters and Latin letters or digits, as in `3 个提交` or `推送到 GitHub`. No space next to full-width punctuation.
 - **Buttons and menu items.** A verb or a short verb phrase, with no full stop: 保存, 推送更改.
 - **Numbers and dates.** Arabic digits. Dates come from the app's formatter, so leave placeholders as they are.
+- **Names in the apps.** GitComet's menus, buttons and settings are in English until the apps are translated. Pages keep these names in English, in the same bold type.
