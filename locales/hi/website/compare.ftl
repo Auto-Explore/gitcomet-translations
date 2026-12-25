@@ -35,7 +35,7 @@ compare-benchmark-lead = Linux पर { $count } बार चलाने प�
 # Comparison page: a card, its title and its text.
 # origin: ai
 compare-benchmark-what-we-timed = हमने कौन-सा समय मापा
-    .body = GitComet का process शुरू होने से लेकर उसके active_repo_ready संकेत तक। तब repository खुला होता है, status और इतिहास का पहला पृष्ठ तैयार होते हैं, और सामने चलने वाले काम पूरे हो चुके होते हैं। बैकग्राउंड की indexing जारी रह सकती है।
+    .body = GitComet का process शुरू होने से लेकर उसके active_repo_ready संकेत तक। तब repository खुली होती है, status और इतिहास का पहला पृष्ठ तैयार होते हैं, और सामने चलने वाले काम पूरे हो चुके होते हैं। बैकग्राउंड की indexing जारी रह सकती है।
 
 # Comparison page: a card, its title and its text.
 # $range: the shortest and longest time with its unit.

@@ -13,7 +13,7 @@
     "text_hash": "2517aa30c725"
   },
   "video-auto-fetch": {
-    "ai_hash": "92446d3e8d04",
+    "ai_hash": "b3ba6a1bcf2a",
     "edited_by": [],
     "guidance_hash": "17ab05befc60",
     "origin": "ai",
@@ -23,7 +23,7 @@
     "source_hash": "d9b9c68b0979",
     "stale": false,
     "suggestion": null,
-    "text_hash": "92446d3e8d04"
+    "text_hash": "b3ba6a1bcf2a"
   },
   "video-cherry-pick": {
     "ai_hash": "584464a429e7",

@@ -150,7 +150,7 @@ video-auto-fetch = नया कुछ न छूटे, fetch अपने-आ�
     .step-1 = Settings खोलने के लिए Ctrl+, दबाएँ, Remotes चुनें और Automatically fetch repositories चालू करें। तय करें कि दो fetch के बीच कितने मिनट का अंतर हो।
     .step-2 = GitComet बैकग्राउंड में हर खुले repository को fetch करता है, pull नहीं करता। हर repository टैब पर आने वाले commits की संख्या दिखती है, और sidebar बताता है कि main कितना पीछे और कितना आगे है।
     .step-3 = तीन commit पहले वाला commit चुनें और Commit details में पेंसिल पर क्लिक करें। उसके संदेश की वर्तनी ठीक करें और commit को अपडेट करने के लिए Ctrl+Enter दबाएँ।
-    .step-4 = Sidebar में किसी remote पर राइट-क्लिक करें और Hide from history graph चुनें। उसकी branches अब इतिहास में नहीं दिखेंगे।
+    .step-4 = Sidebar में किसी remote पर राइट-क्लिक करें और Hide from history graph चुनें। उसकी branches अब इतिहास में नहीं दिखेंगी।
     .step-5 = किसी branch पर राइट-क्लिक करें और सिर्फ़ उसका इतिहास देखने के लिए Focus चुनें। Stop focus पूरा graph वापस ले आता है।
     .step-6 = किसी branch पर राइट-क्लिक करें और Open in new worktree चुनें, फिर उसे जोड़ने के लिए Enter दबाएँ। अगर branch पहले से किसी worktree में checkout है, तो सीधे उसके टैब पर जाने के लिए Open worktree चुनें।
 

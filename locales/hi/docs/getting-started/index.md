@@ -31,7 +31,7 @@ git config user.email "you@example.com"
 
 **Open repository**, **Clone repository** और **Initialize repository** ऐप मेन्यू में और repository टैब के बाद वाले **+** मेन्यू में हैं। ये command palette (`Cmd+P` या `Ctrl+P`) में भी हैं।
 
-अगर आपके terminal में `gitcomet` command उपलब्ध है, तो repository सीधे खोला जा सकता है:
+अगर आपके terminal में `gitcomet` command उपलब्ध है, तो repository सीधे खोली जा सकती है:
 
 ```bash
 gitcomet /path/to/repo
@@ -45,7 +45,7 @@ gitcomet --foreground /path/to/repo
 
 `git difftool` और `git mergetool` के sessions हमेशा टूल की window बंद होने का इंतज़ार करते हैं।
 
-GitComet repositories को टैब में खोलता है। खुली हुई और हाल में बंद की गई repositories ढूँढने के लिए `Cmd+Shift+O` या `Ctrl+Shift+O` इस्तेमाल करें; सूची में सबसे हाल के 150 repositories रहते हैं।
+GitComet repositories को टैब में खोलता है। खुली हुई और हाल में बंद की गई repositories ढूँढने के लिए `Cmd+Shift+O` या `Ctrl+Shift+O` इस्तेमाल करें; सूची में सबसे हाल की 150 repositories रहती हैं।
 
 ## वर्कस्पेस और windows
 

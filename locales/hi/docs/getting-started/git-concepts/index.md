@@ -71,5 +71,5 @@ origin: ai
 | [Submodule](./submodules/) | एक अलग Git repository जिसे दूसरी repository के अंदर किसी ख़ास commit पर track किया जाता है। |
 | Tracking branch | वह लोकल branch जो अपने जैसे remote branch के पीछे चलने के लिए सेट है, जिससे fetch, pull और तुलना आसान होती है। |
 | Trunk branch | Repository का मुख्य साझा branch, जिसका नाम अक्सर `main` या `master` होता है और जिसमें प्रोजेक्ट का मुख्य इतिहास रहता है। |
-| Upstream | वह remote branch जिसे आपकी लोकल branch डिफ़ॉल्ट रूप से track करता है। सेट होने के बाद `git pull` और `git push` जैसे commands आम तौर पर उसी upstream branch को अपने आप इस्तेमाल करते हैं। |
+| Upstream | वह remote branch जिसे आपकी लोकल branch डिफ़ॉल्ट रूप से track करती है। सेट होने के बाद `git pull` और `git push` जैसे commands आम तौर पर उसी upstream branch को अपने आप इस्तेमाल करते हैं। |
 | [Worktree](./worktree/) | Disk पर अभी checkout की हुई फ़ाइलें, जिन्हें आप लोकल देख और बदल सकते हैं। |
