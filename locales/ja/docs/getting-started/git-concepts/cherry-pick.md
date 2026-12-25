@@ -8,7 +8,7 @@ order: 18
 origin: ai
 ---
 
-cherry-pickは、既存の[commit](../commit/)の変更を、新しいcommitとして別のbranchに適用します。
+cherry-pick（チェリーピック）は、既存の[commit](../commit/)の変更を、新しいcommitとして別のbranchに適用します。
 
 変更があった元の[branch](../branch/)全体をmergeせずに、特定の変更だけをコピーする方法です。
 

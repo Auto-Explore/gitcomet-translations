@@ -2,7 +2,7 @@
   "install-add-etc-nixos-configuration": {
     "ai_hash": "d46b66b54464",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "install-all-installation-options": {
     "ai_hash": "973a54159023",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "install-all-releases": {
     "ai_hash": "b62b74199301",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "install-already-have-pro-download": {
     "ai_hash": "83e3489623f9",
     "edited_by": [],
-    "guidance_hash": "8f47a24d87b2",
+    "guidance_hash": "f51460dd5740",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "install-apple-silicon": {
     "ai_hash": "6ad30660ad54",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "install-apply-sudo-nixos-rebuild": {
     "ai_hash": "42c4740e6f7a",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "install-arch-linux-via-aur": {
     "ai_hash": "a4024b17a785",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "install-available-x86-64-arm64": {
     "ai_hash": "325559f8c1d7",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "install-browse-files-github": {
     "ai_hash": "01b28904187b",
     "edited_by": [],
-    "guidance_hash": "7b8944e44c78",
+    "guidance_hash": "31268dcf35e8",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "install-choose-apple-silicon-m": {
     "ai_hash": "b52cda731884",
     "edited_by": [],
-    "guidance_hash": "6873f348fa91",
+    "guidance_hash": "c6944ccba599",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "install-desktop-requirements-troubleshooting-see": {
     "ai_hash": "dbce7da5eaa9",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "install-download-appimage-processor-run": {
     "ai_hash": "51529f94d294",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "install-download-label": {
     "ai_hash": "b8d06d600409",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "install-fedora-42-newer-download": {
     "ai_hash": "198bd43149b6",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "install-gitcomet-runs-desktop-save": {
     "ai_hash": "b5f126704188",
     "edited_by": [],
-    "guidance_hash": "6873f348fa91",
+    "guidance_hash": "c6944ccba599",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "install-guru-gentoo-linux": {
     "ai_hash": "fa62736e57cd",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "install-homebrew": {
     "ai_hash": "62f71cad22e0",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "install-homebrew-linux": {
     "ai_hash": "8a3254d2e713",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "install-lead": {
     "ai_hash": "add8797f1a0a",
     "edited_by": [],
-    "guidance_hash": "365bfd0acc79",
+    "guidance_hash": "53ab4fc7eb26",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "install-linux-cask-installs-appimage": {
     "ai_hash": "b6426f0c58ae",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -262,7 +262,7 @@
   "install-linux-install-methods-label": {
     "ai_hash": "c409753d8533",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -275,7 +275,7 @@
   "install-linux-setup-guide": {
     "ai_hash": "4d03ef1e60aa",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -288,7 +288,7 @@
   "install-macos-setup-guide": {
     "ai_hash": "519ea0b5f59d",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -301,7 +301,7 @@
   "install-make-appimage-executable-before": {
     "ai_hash": "0bb0ed5b5b90",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -314,7 +314,7 @@
   "install-nix-install-user": {
     "ai_hash": "40a13df12837",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -327,7 +327,7 @@
   "install-nix-run-without-installing": {
     "ai_hash": "4445c3efc768",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -340,7 +340,7 @@
   "install-nixos-configuration-nix": {
     "ai_hash": "834fadf8402d",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -353,7 +353,7 @@
   "install-nixos-configuration-snippet": {
     "ai_hash": "52e87d1a6358",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -366,7 +366,7 @@
   "install-no-homebrew-get-notarized": {
     "ai_hash": "f33b524725e2",
     "edited_by": [],
-    "guidance_hash": "5f6634c21093",
+    "guidance_hash": "df4ead7c6a12",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -379,7 +379,7 @@
   "install-not-debian-ubuntu-gitcomet": {
     "ai_hash": "8be4edc2ef37",
     "edited_by": [],
-    "guidance_hash": "6873f348fa91",
+    "guidance_hash": "c6944ccba599",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -392,7 +392,7 @@
   "install-operating-systems-label": {
     "ai_hash": "297bf58acefd",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -405,7 +405,7 @@
   "install-portable-zip": {
     "ai_hash": "f321fe52808e",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -418,7 +418,7 @@
   "install-run-signed-msi-choose": {
     "ai_hash": "a31819a22321",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -431,7 +431,7 @@
   "install-see-github-releases-available": {
     "ai_hash": "94ec219938d4",
     "edited_by": [],
-    "guidance_hash": "7b8944e44c78",
+    "guidance_hash": "31268dcf35e8",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -444,7 +444,7 @@
   "install-sha-256-checksums": {
     "ai_hash": "80c0c9f5e65d",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -457,7 +457,7 @@
   "install-title": {
     "ai_hash": "d480de8f3373",
     "edited_by": [],
-    "guidance_hash": "6873f348fa91",
+    "guidance_hash": "c6944ccba599",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -470,7 +470,7 @@
   "install-ubuntu-debian-apt": {
     "ai_hash": "af508bf16c4f",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -483,7 +483,7 @@
   "install-view-gitcomet-aur-package": {
     "ai_hash": "671b31d4b2d5",
     "edited_by": [],
-    "guidance_hash": "6873f348fa91",
+    "guidance_hash": "c6944ccba599",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -496,7 +496,7 @@
   "install-view-gitcomet-package-search": {
     "ai_hash": "fab8bb7ff852",
     "edited_by": [],
-    "guidance_hash": "6873f348fa91",
+    "guidance_hash": "c6944ccba599",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -509,7 +509,7 @@
   "install-windows-setup-guide": {
     "ai_hash": "7ff6c37c3a41",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

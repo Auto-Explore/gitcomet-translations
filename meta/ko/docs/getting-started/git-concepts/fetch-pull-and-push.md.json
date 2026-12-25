@@ -1,8 +1,8 @@
 {
   "page": {
-    "ai_hash": "357d70e734ea",
+    "ai_hash": "edc4fb882cbc",
     "edited_by": [],
-    "guidance_hash": "2bc4dffc32dc",
+    "guidance_hash": "4dd8875121b6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -10,6 +10,6 @@
     "source_hash": "bbe93640e81e",
     "stale": false,
     "suggestion": null,
-    "text_hash": "357d70e734ea"
+    "text_hash": "edc4fb882cbc"
   }
 }

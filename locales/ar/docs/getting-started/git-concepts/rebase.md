@@ -8,7 +8,7 @@ order: 17
 origin: ai
 ---
 
-يعيد rebase كتابة branch بإعادة تطبيق الـ commits الخاصة به فوق commit أساس مختلف.
+يعيد rebase (إعادة التأسيس) كتابة branch بإعادة تطبيق الـ commits الخاصة به فوق commit أساس مختلف.
 
 أي أن Git يأخذ commits من خط عمل ويعيد تطبيقها كـ commits جديدة في مكان آخر من السجل.
 

@@ -8,7 +8,7 @@ order: 17
 origin: ai
 ---
 
-Rebase किसी branch के commits को एक अलग base commit के ऊपर दोबारा लागू करके उस branch को फिर से लिखता है।
+Rebase (रीबेस) किसी branch के commits को एक अलग base commit के ऊपर दोबारा लागू करके उस branch को फिर से लिखता है।
 
 यानी Git काम की एक लाइन से commits लेता है और उन्हें इतिहास में कहीं और नए commits के रूप में दोबारा लागू करता है।
 

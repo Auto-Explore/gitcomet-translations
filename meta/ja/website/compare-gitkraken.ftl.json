@@ -2,7 +2,7 @@
   "compare-gitkraken-choose-kicker": {
     "ai_hash": "2de297a9d381",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "compare-gitkraken-choose-note": {
     "ai_hash": "276e5bd59b3e",
     "edited_by": [],
-    "guidance_hash": "4c32dbac7518",
+    "guidance_hash": "439a82598597",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "compare-gitkraken-choose-review-pull-requests": {
     "ai_hash": "a4ed7a54492f",
     "edited_by": [],
-    "guidance_hash": "23dcc93e372b",
+    "guidance_hash": "873f0841b272",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "compare-gitkraken-choose-title": {
     "ai_hash": "f65bdd31a3b6",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "compare-gitkraken-choose-work-issues": {
     "ai_hash": "a0960731ad2a",
     "edited_by": [],
-    "guidance_hash": "b78ad82be435",
+    "guidance_hash": "40fdefbf7756",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "compare-gitkraken-differences-as-merge-tool": {
     "ai_hash": "61e0955887d6",
     "edited_by": [],
-    "guidance_hash": "070e8c1dd950",
+    "guidance_hash": "72da33ac1682",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "compare-gitkraken-differences-implementation": {
     "ai_hash": "e5d472208c6b",
     "edited_by": [],
-    "guidance_hash": "5c4da96833be",
+    "guidance_hash": "90b66b51bc0c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "compare-gitkraken-differences-kicker": {
     "ai_hash": "25a3b903f252",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "compare-gitkraken-differences-large-files": {
     "ai_hash": "697ff944437f",
     "edited_by": [],
-    "guidance_hash": "ee80447f9800",
+    "guidance_hash": "9f71bc47bef5",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "compare-gitkraken-differences-licensing": {
     "ai_hash": "07b31ab1d62e",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "compare-gitkraken-differences-local-git-connected-features": {
     "ai_hash": "a1fcad06cadb",
     "edited_by": [],
-    "guidance_hash": "1e4214bfdc81",
+    "guidance_hash": "98df6bce0fc0",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "compare-gitkraken-differences-platforms": {
     "ai_hash": "f9e7c5851ed8",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "compare-gitkraken-differences-release-history": {
     "ai_hash": "0ea1546af7df",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "compare-gitkraken-differences-title": {
     "ai_hash": "45e523b7bb77",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "compare-gitkraken-faq-title": {
     "ai_hash": "3816f0329868",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "compare-gitkraken-heading": {
     "ai_hash": "72779e171871",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "compare-gitkraken-intro": {
     "ai_hash": "ca86e6b13295",
     "edited_by": [],
-    "guidance_hash": "4c32dbac7518",
+    "guidance_hash": "439a82598597",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "compare-gitkraken-kicker": {
     "ai_hash": "2ddd4be2e164",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "compare-gitkraken-page": {
     "ai_hash": "81a5d4d7b1b1",
     "edited_by": [],
-    "guidance_hash": "1bf385fbe082",
+    "guidance_hash": "e0c41fd8dc27",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "compare-gitkraken-question-can-i-review-pull": {
     "ai_hash": "7cffb2e99915",
     "edited_by": [],
-    "guidance_hash": "701ab449b4eb",
+    "guidance_hash": "922333a81244",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -262,7 +262,7 @@
   "compare-gitkraken-question-does-gitcomet-run-same": {
     "ai_hash": "10075458543d",
     "edited_by": [],
-    "guidance_hash": "8251cd84c26d",
+    "guidance_hash": "1853cd6ea739",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -275,7 +275,7 @@
   "compare-gitkraken-question-gitcomet-faster-than-gitkraken": {
     "ai_hash": "a927741971b0",
     "edited_by": [],
-    "guidance_hash": "0a5b26602f19",
+    "guidance_hash": "0205a387ef12",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -288,7 +288,7 @@
   "compare-gitkraken-question-gitcomet-free-alternative-gitkraken": {
     "ai_hash": "046d7cd7b803",
     "edited_by": [],
-    "guidance_hash": "e78b755fbf83",
+    "guidance_hash": "73022eb91492",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -301,7 +301,7 @@
   "compare-gitkraken-speed-kicker": {
     "ai_hash": "25d87a4b65ad",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -314,7 +314,7 @@
   "compare-gitkraken-speed-lead": {
     "ai_hash": "1e461ad3d5bf",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -327,7 +327,7 @@
   "compare-gitkraken-speed-note": {
     "ai_hash": "2635d5088889",
     "edited_by": [],
-    "guidance_hash": "7cb1a363a30b",
+    "guidance_hash": "67e457ba0957",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -340,7 +340,7 @@
   "compare-gitkraken-speed-title": {
     "ai_hash": "979d728a6c9d",
     "edited_by": [],
-    "guidance_hash": "5c4da96833be",
+    "guidance_hash": "90b66b51bc0c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -353,7 +353,7 @@
   "compare-gitkraken-try-installing-takes-minute-does": {
     "ai_hash": "b12693450550",
     "edited_by": [],
-    "guidance_hash": "9a31cbcdc559",
+    "guidance_hash": "9c16b77a87a7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -366,7 +366,7 @@
   "compare-gitkraken-try-title": {
     "ai_hash": "c4e6736626cb",
     "edited_by": [],
-    "guidance_hash": "e4b428d44de5",
+    "guidance_hash": "f8128cce481a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

@@ -8,7 +8,7 @@ order: 15
 origin: ai
 ---
 
-Merge एक development line के बदलावों को दूसरी में मिलाता है, आम तौर पर एक [branch](../branch/) के commits को आपकी मौजूदा branch में लाकर।
+Merge (मर्ज) एक development line के बदलावों को दूसरी में मिलाता है, आम तौर पर एक [branch](../branch/) के commits को आपकी मौजूदा branch में लाकर।
 
 Merge करने पर Git मौजूदा commits और इतिहास को बनाए रखता है, फिर दर्ज करता है कि काम की दोनों लाइनें अब एक साथ आ गई हैं। Merge और [rebase](../rebase/) के बीच यह एक मुख्य अंतर है: rebase commits को कहीं और दोबारा लागू करके उन्हें फिर से लिखता है।
 

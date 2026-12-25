@@ -2,7 +2,7 @@
   "banner-badge": {
     "ai_hash": "ad65ea012fc2",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "banner-headline": {
     "ai_hash": "9eb83b2b9d6a",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "banner-link": {
     "ai_hash": "87ce5ed4595f",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "benchmark-caption": {
     "ai_hash": "792ff2834c0c",
     "edited_by": [],
-    "guidance_hash": "46716d038bf6",
+    "guidance_hash": "124f6483dd47",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "benchmark-client": {
     "ai_hash": "5bf2924d9672",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "benchmark-crashed": {
     "ai_hash": "1f916e4fa04a",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "benchmark-label": {
     "ai_hash": "6e0fdbd5db1d",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "benchmark-memory": {
     "ai_hash": "47403f5ec701",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "benchmark-time": {
     "ai_hash": "59ac5cfc267a",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "benchmark-version": {
     "ai_hash": "adb240402cbb",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "benchmark-with-indexer": {
     "ai_hash": "391509864563",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "commands-copy": {
     "ai_hash": "a079a15bf31e",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "commands-copy-label": {
     "ai_hash": "f615cc6fd949",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "commands-default": {
     "ai_hash": "bb9c9f18bbd4",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "commands-label": {
     "ai_hash": "3fa4523353f9",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "cookies-accept": {
     "ai_hash": "313d9bb14782",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "cookies-close": {
     "ai_hash": "ef9cca4a55ee",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "cookies-label": {
     "ai_hash": "7d334a2be55f",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "cookies-policy": {
     "ai_hash": "a4734ba285ac",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "cookies-question": {
     "ai_hash": "c969e82365af",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -262,7 +262,7 @@
   "cookies-reject": {
     "ai_hash": "a66e6b0d93d7",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -275,7 +275,7 @@
   "footer-about": {
     "ai_hash": "58730bd6f29f",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -288,7 +288,7 @@
   "footer-accessibility": {
     "ai_hash": "47c9ddb5fd25",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -301,7 +301,7 @@
   "footer-benchmarks": {
     "ai_hash": "368e3ddc1018",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -314,7 +314,7 @@
   "footer-community": {
     "ai_hash": "b0f5570f6991",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -327,7 +327,7 @@
   "footer-cookie-settings": {
     "ai_hash": "fe18d4d69f5f",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -340,7 +340,7 @@
   "footer-cookies": {
     "ai_hash": "e67bfedd1bc6",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -353,7 +353,7 @@
   "footer-copyright": {
     "ai_hash": "6a302bcd3789",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -366,7 +366,7 @@
   "footer-discussions": {
     "ai_hash": "d9dba246ad8e",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -379,7 +379,7 @@
   "footer-legal": {
     "ai_hash": "5663d16abb74",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -392,7 +392,7 @@
   "footer-licence": {
     "ai_hash": "62fd6ed22a1f",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -405,7 +405,7 @@
   "footer-links": {
     "ai_hash": "913b82ecfdc2",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -418,7 +418,7 @@
   "footer-linux": {
     "ai_hash": "49e163b939c5",
     "edited_by": [],
-    "guidance_hash": "89ee17197991",
+    "guidance_hash": "29bc9063b20a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -431,7 +431,7 @@
   "footer-made-in": {
     "ai_hash": "f722d641fa9d",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -444,7 +444,7 @@
   "footer-newsletter": {
     "ai_hash": "632a6721d93a",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -457,7 +457,7 @@
   "footer-press": {
     "ai_hash": "ac9d00f19760",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -470,7 +470,7 @@
   "footer-privacy": {
     "ai_hash": "bf30f85b1291",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -483,7 +483,7 @@
   "footer-pro-changelog": {
     "ai_hash": "1472d2bafb63",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -496,7 +496,7 @@
   "footer-pro-holidays": {
     "ai_hash": "a4c8394cc67c",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -509,7 +509,7 @@
   "footer-pro-launch": {
     "ai_hash": "086bc35f7fbf",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -522,7 +522,7 @@
   "footer-pro-portal": {
     "ai_hash": "9e6551053345",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -535,7 +535,7 @@
   "footer-product": {
     "ai_hash": "a6edf6b1b680",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -548,7 +548,7 @@
   "footer-security": {
     "ai_hash": "76a2441d4c3d",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -561,7 +561,7 @@
   "footer-sponsor": {
     "ai_hash": "a2385c823865",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -574,7 +574,7 @@
   "footer-store": {
     "ai_hash": "e2007ce6b7e8",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -587,7 +587,7 @@
   "footer-subprocessors": {
     "ai_hash": "3ca2a3e3265a",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -600,7 +600,7 @@
   "footer-terms": {
     "ai_hash": "2b53e6ee95fe",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -613,7 +613,7 @@
   "footer-youtube": {
     "ai_hash": "0bc4ba0a2187",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -626,7 +626,7 @@
   "newsletter-by-subscribing-agree-receive": {
     "ai_hash": "836bb25620da",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -639,7 +639,7 @@
   "newsletter-comments-feedback-questions-optional": {
     "ai_hash": "4819be432f46",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -652,7 +652,7 @@
   "newsletter-email-address": {
     "ai_hash": "ea954a21741d",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -665,7 +665,7 @@
   "newsletter-enable-javascript-subscribe-using": {
     "ai_hash": "fbeb3f506aa9",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -678,7 +678,7 @@
   "newsletter-example-com": {
     "ai_hash": "53e6cdc30765",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -691,7 +691,7 @@
   "newsletter-gitcomet-newsletter-label": {
     "ai_hash": "a69994a5ffcb",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -704,7 +704,7 @@
   "newsletter-kicker": {
     "ai_hash": "632a6721d93a",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -717,7 +717,7 @@
   "newsletter-lead": {
     "ai_hash": "ae45bf54d98a",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -730,7 +730,7 @@
   "newsletter-send-feedback": {
     "ai_hash": "b826e97f32a4",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -743,7 +743,7 @@
   "newsletter-subscribe": {
     "ai_hash": "e4e5e94abf3e",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -756,7 +756,7 @@
   "newsletter-title": {
     "ai_hash": "4d11fe135c47",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -769,7 +769,7 @@
   "pictures-label": {
     "ai_hash": "0ff279c85d74",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -782,7 +782,7 @@
   "player-steps": {
     "ai_hash": "b14b2d7da534",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -795,7 +795,7 @@
   "player-unsupported": {
     "ai_hash": "7352ce7ef582",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -808,7 +808,7 @@
   "player-walkthrough": {
     "ai_hash": "609995723c12",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -821,7 +821,7 @@
   "player-watch": {
     "ai_hash": "d9e71fd4b47f",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -834,7 +834,7 @@
   "player-watch-label": {
     "ai_hash": "b8404d33e1f3",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -847,7 +847,7 @@
   "site-all-comparisons": {
     "ai_hash": "3db577c6df23",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -860,7 +860,7 @@
   "site-brand": {
     "ai_hash": "b127bfef7498",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -873,7 +873,7 @@
   "site-breadcrumb": {
     "ai_hash": "5121f24edefd",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -886,7 +886,7 @@
   "site-changelog": {
     "ai_hash": "f1e957f90f44",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -899,7 +899,7 @@
   "site-compare": {
     "ai_hash": "4979ccf41ca1",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -912,7 +912,7 @@
   "site-desktop-downloads": {
     "ai_hash": "82acd948d611",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -925,7 +925,7 @@
   "site-docs": {
     "ai_hash": "b4537525be36",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -938,7 +938,7 @@
   "site-download": {
     "ai_hash": "49fe709a8e2c",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -951,7 +951,7 @@
   "site-download-for": {
     "ai_hash": "0e633f6c9009",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -964,7 +964,7 @@
   "site-download-gitcomet": {
     "ai_hash": "b533461cc4d4",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -977,7 +977,7 @@
   "site-faq": {
     "ai_hash": "46530437ca64",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -990,7 +990,7 @@
   "site-features": {
     "ai_hash": "4ce578fc7236",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1003,7 +1003,7 @@
   "site-get-pro": {
     "ai_hash": "860738949005",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1016,7 +1016,7 @@
   "site-home": {
     "ai_hash": "1d705ac2a3bd",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1029,7 +1029,7 @@
   "site-in-english": {
     "ai_hash": "7b0102e860ff",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1042,7 +1042,7 @@
   "site-languages": {
     "ai_hash": "34358f1cfb7c",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1055,7 +1055,7 @@
   "site-linux-clients": {
     "ai_hash": "66d99f035ade",
     "edited_by": [],
-    "guidance_hash": "89ee17197991",
+    "guidance_hash": "29bc9063b20a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1068,7 +1068,7 @@
   "site-menu": {
     "ai_hash": "25c901386d74",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1081,7 +1081,7 @@
   "site-merge-tool": {
     "ai_hash": "e99dabf4f3e7",
     "edited_by": [],
-    "guidance_hash": "f03b1b0ed454",
+    "guidance_hash": "00a2dc181223",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1094,7 +1094,7 @@
   "site-page": {
     "ai_hash": "0fcf45a4fcc3",
     "edited_by": [],
-    "guidance_hash": "b73034997003",
+    "guidance_hash": "20dde488b3d1",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1107,7 +1107,7 @@
   "site-pro-portal": {
     "ai_hash": "1969fbb99e79",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1120,7 +1120,7 @@
   "site-requirements": {
     "ai_hash": "05f65d89aed2",
     "edited_by": [],
-    "guidance_hash": "89ee17197991",
+    "guidance_hash": "29bc9063b20a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1133,7 +1133,7 @@
   "site-see-all-features": {
     "ai_hash": "e90bbb0fa125",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1146,7 +1146,7 @@
   "site-see-merge-tool": {
     "ai_hash": "c8e17de63ea2",
     "edited_by": [],
-    "guidance_hash": "f03b1b0ed454",
+    "guidance_hash": "00a2dc181223",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1159,7 +1159,7 @@
   "site-skip": {
     "ai_hash": "94b4a3b2b500",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1172,7 +1172,7 @@
   "site-social-image": {
     "ai_hash": "02d3fa3aa618",
     "edited_by": [],
-    "guidance_hash": "e09430cd944b",
+    "guidance_hash": "566b569afa8d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1185,7 +1185,7 @@
   "site-translated": {
     "ai_hash": "02b3b828e9b5",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1198,7 +1198,7 @@
   "site-translated-edit": {
     "ai_hash": "e178db574dae",
     "edited_by": [],
-    "guidance_hash": "225a2067853a",
+    "guidance_hash": "1e275c41c26e",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1211,7 +1211,7 @@
   "site-translated-label": {
     "ai_hash": "f5a371daa30f",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1224,7 +1224,7 @@
   "site-translated-original": {
     "ai_hash": "3d8719b76378",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1237,7 +1237,7 @@
   "site-translated-report": {
     "ai_hash": "24df8f2d78ac",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1250,7 +1250,7 @@
   "site-videos": {
     "ai_hash": "a94b7577c1f2",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1263,7 +1263,7 @@
   "site-view-on-github": {
     "ai_hash": "3b169f8bb59b",
     "edited_by": [],
-    "guidance_hash": "225a2067853a",
+    "guidance_hash": "1e275c41c26e",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1276,7 +1276,7 @@
   "site-watch-on-youtube": {
     "ai_hash": "050b87228bb0",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

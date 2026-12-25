@@ -8,7 +8,7 @@ order: 16
 origin: ai
 ---
 
-Merge conflict तब होता है जब Git बदलावों के दो समूहों को अपने आप नहीं मिला पाता।
+Merge conflict (मर्ज कॉन्फ़्लिक्ट, यानी टकराव) तब होता है जब Git बदलावों के दो समूहों को अपने आप नहीं मिला पाता।
 
 Merge टूल के सेटअप और integration की जानकारी के लिए [Diff और merge टूल](/diff-and-merge-tools/) देखें।
 

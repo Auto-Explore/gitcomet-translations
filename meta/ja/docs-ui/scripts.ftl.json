@@ -2,7 +2,7 @@
   "script-code": {
     "ai_hash": "4ac9c295c01e",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "script-copy": {
     "ai_hash": "5025a7f790d5",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "script-heading-link": {
     "ai_hash": "41d22b376898",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "script-menu": {
     "ai_hash": "76d5713506fe",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "script-search": {
     "ai_hash": "f58121c0cbef",
     "edited_by": [],
-    "guidance_hash": "48dae1235dc0",
+    "guidance_hash": "faf7fe941edd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "script-search-results": {
     "ai_hash": "e6da10bae922",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "script-table": {
     "ai_hash": "bfa005f5990b",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "script-theme": {
     "ai_hash": "b4ecb77fe16c",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

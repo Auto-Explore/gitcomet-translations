@@ -2,7 +2,7 @@
   "pro-agents-ai-review-can-check": {
     "ai_hash": "4ddc26d33f48",
     "edited_by": [],
-    "guidance_hash": "098eebc2747b",
+    "guidance_hash": "9b41b61bccbf",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "pro-agents-ai-when-ask": {
     "ai_hash": "5d866414c5a4",
     "edited_by": [],
-    "guidance_hash": "14c95dea6748",
+    "guidance_hash": "f1d2ec25759b",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "pro-agents-coding-agents-history": {
     "ai_hash": "ee16cd0136d6",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "pro-agents-kicker": {
     "ai_hash": "f51362052ce7",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "pro-agents-lead": {
     "ai_hash": "54061ccf093b",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "pro-agents-projects-profiles": {
     "ai_hash": "4f0c6ce515f3",
     "edited_by": [],
-    "guidance_hash": "89ee17197991",
+    "guidance_hash": "29bc9063b20a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "pro-agents-provider-none": {
     "ai_hash": "f74aa326b5e6",
     "edited_by": [],
-    "guidance_hash": "3ed6ebf40885",
+    "guidance_hash": "3564d034b0a5",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "pro-agents-title": {
     "ai_hash": "b51af6de1b13",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "pro-also-works": {
     "ai_hash": "0f76fe3e67f3",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "pro-coding-agents-ai-providers": {
     "ai_hash": "c699141f19bb",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "pro-faq-kicker": {
     "ai_hash": "c311e7e8167e",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "pro-faq-title": {
     "ai_hash": "578fb3461305",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "pro-forge-azure-devops": {
     "ai_hash": "ee3dfa0cffda",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "pro-forge-bitbucket": {
     "ai_hash": "9620cfe2b903",
     "edited_by": [],
-    "guidance_hash": "d26ed95f62fd",
+    "guidance_hash": "acb39abc15ec",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "pro-forge-forgejo": {
     "ai_hash": "21e6f8a78007",
     "edited_by": [],
-    "guidance_hash": "543661efd67b",
+    "guidance_hash": "355e775f8135",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "pro-forge-gitea": {
     "ai_hash": "995569ce1723",
     "edited_by": [],
-    "guidance_hash": "afd70f91c5a7",
+    "guidance_hash": "127b7e58ada0",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "pro-forge-github": {
     "ai_hash": "4a4cee4e6f98",
     "edited_by": [],
-    "guidance_hash": "de94d8543a4c",
+    "guidance_hash": "0b1c832baa12",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "pro-forge-gitlab": {
     "ai_hash": "3aa40858fd51",
     "edited_by": [],
-    "guidance_hash": "c40203f6da9b",
+    "guidance_hash": "13a7653966a5",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "pro-forges-cloud": {
     "ai_hash": "22c3b3d7899d",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "pro-forges-cloud-self-hosted": {
     "ai_hash": "c7db0abb18af",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -262,7 +262,7 @@
   "pro-forges-label": {
     "ai_hash": "42f309e3fb84",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -275,7 +275,7 @@
   "pro-forges-lead": {
     "ai_hash": "d9d925a9b70d",
     "edited_by": [],
-    "guidance_hash": "8bcaf9a4df4b",
+    "guidance_hash": "3216b82b5850",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -288,7 +288,7 @@
   "pro-forges-note": {
     "ai_hash": "e415a4787831",
     "edited_by": [],
-    "guidance_hash": "89ee17197991",
+    "guidance_hash": "29bc9063b20a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -301,7 +301,7 @@
   "pro-forges-self-hosted": {
     "ai_hash": "8b84689bd0af",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -314,7 +314,7 @@
   "pro-forges-title": {
     "ai_hash": "1ed214318262",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -327,7 +327,7 @@
   "pro-gitcomet-pro-installs-beside": {
     "ai_hash": "b3d236b91687",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -340,7 +340,7 @@
   "pro-heading": {
     "ai_hash": "dd373afec7b0",
     "edited_by": [],
-    "guidance_hash": "098eebc2747b",
+    "guidance_hash": "9b41b61bccbf",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -353,7 +353,7 @@
   "pro-included": {
     "ai_hash": "9c5c67868f14",
     "edited_by": [],
-    "guidance_hash": "89ee17197991",
+    "guidance_hash": "29bc9063b20a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -366,7 +366,7 @@
   "pro-intro": {
     "ai_hash": "0064e7649ecc",
     "edited_by": [],
-    "guidance_hash": "099638ae345c",
+    "guidance_hash": "799375534d58",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -379,7 +379,7 @@
   "pro-local-models": {
     "ai_hash": "437af26533b6",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -392,7 +392,7 @@
   "pro-offer": {
     "ai_hash": "049ccfc70aac",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -405,7 +405,7 @@
   "pro-openai-compatible": {
     "ai_hash": "c1094be78dbe",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -418,7 +418,7 @@
   "pro-page": {
     "ai_hash": "bb90316016d9",
     "edited_by": [],
-    "guidance_hash": "6f740d9405cf",
+    "guidance_hash": "f687cc64272b",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -431,7 +431,7 @@
   "pro-plan-organisation": {
     "ai_hash": "ce2b3ef3ae91",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -444,7 +444,7 @@
   "pro-plan-personal": {
     "ai_hash": "42c68fb1d754",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -457,7 +457,7 @@
   "pro-pricing-included-every-licence-label": {
     "ai_hash": "6e3a6800aeea",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -470,7 +470,7 @@
   "pro-pricing-kicker": {
     "ai_hash": "11ddd293a4d2",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -483,7 +483,7 @@
   "pro-pricing-lead": {
     "ai_hash": "974367a46997",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -496,7 +496,7 @@
   "pro-pricing-minimum": {
     "ai_hash": "5f46217b5304",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -509,7 +509,7 @@
   "pro-pricing-monthly": {
     "ai_hash": "0d54c08585f0",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -522,7 +522,7 @@
   "pro-pricing-note": {
     "ai_hash": "1ac1c9162e07",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -535,7 +535,7 @@
   "pro-pricing-price": {
     "ai_hash": "435c1d6b4248",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -548,7 +548,7 @@
   "pro-pricing-title": {
     "ai_hash": "cf1cf92915af",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -561,7 +561,7 @@
   "pro-pricing-yearly": {
     "ai_hash": "52f589142cf1",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -574,7 +574,7 @@
   "pro-privacy-kicker": {
     "ai_hash": "aab10a6088cc",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -587,7 +587,7 @@
   "pro-privacy-optional-ai": {
     "ai_hash": "37372bcbc5d7",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -600,7 +600,7 @@
   "pro-privacy-straight-forge": {
     "ai_hash": "32a1a3a76fc9",
     "edited_by": [],
-    "guidance_hash": "098eebc2747b",
+    "guidance_hash": "9b41b61bccbf",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -613,7 +613,7 @@
   "pro-privacy-title": {
     "ai_hash": "f79e3dff216e",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -626,7 +626,7 @@
   "pro-privacy-tokens-stay-keychain": {
     "ai_hash": "1b7eadbb57c4",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -639,7 +639,7 @@
   "pro-product": {
     "ai_hash": "fd0ac893b863",
     "edited_by": [],
-    "guidance_hash": "d994e21b6d88",
+    "guidance_hash": "c9b6a17ca503",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -652,7 +652,7 @@
   "pro-question-ai-required": {
     "ai_hash": "066a6aa4bdea",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -665,7 +665,7 @@
   "pro-question-can-i-use-self": {
     "ai_hash": "09244a2c0038",
     "edited_by": [],
-    "guidance_hash": "6aa2c73ee861",
+    "guidance_hash": "d5b1ca193372",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -678,7 +678,7 @@
   "pro-question-do-see-my-code": {
     "ai_hash": "4f24e72b240a",
     "edited_by": [],
-    "guidance_hash": "c89e4af56808",
+    "guidance_hash": "d61c0b8fcf14",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -691,7 +691,7 @@
   "pro-question-does-gitcomet-pro-replace": {
     "ai_hash": "1a9653e1b54c",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -704,7 +704,7 @@
   "pro-question-does-gitcomet-pro-work": {
     "ai_hash": "3fb095fe767e",
     "edited_by": [],
-    "guidance_hash": "c3bb544c9d2a",
+    "guidance_hash": "c78d3a6cdf71",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -717,7 +717,7 @@
   "pro-review-checks-merge-method-auto": {
     "ai_hash": "08b9772b0476",
     "edited_by": [],
-    "guidance_hash": "a1b6459d6c69",
+    "guidance_hash": "1917423b281d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -730,7 +730,7 @@
   "pro-review-comment": {
     "ai_hash": "b70bd0c0b74f",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -743,7 +743,7 @@
   "pro-review-comment-line-reply-threads": {
     "ai_hash": "1a260b1da575",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -756,7 +756,7 @@
   "pro-review-decide": {
     "ai_hash": "d8f2f86c18de",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -769,7 +769,7 @@
   "pro-review-finish-review-comment-approve": {
     "ai_hash": "39eff2e2e950",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -782,7 +782,7 @@
   "pro-review-forges-agents": {
     "ai_hash": "e643aabc64dd",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -795,7 +795,7 @@
   "pro-review-gitcomets-own-diff-difftastic": {
     "ai_hash": "69ed8339d799",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -808,7 +808,7 @@
   "pro-review-kicker": {
     "ai_hash": "194e6a32d9e3",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -821,7 +821,7 @@
   "pro-review-lead": {
     "ai_hash": "4fd20f6b686d",
     "edited_by": [],
-    "guidance_hash": "e5a5d1b666e8",
+    "guidance_hash": "254c60de2d44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -834,7 +834,7 @@
   "pro-review-merge": {
     "ai_hash": "4e679830fa0a",
     "edited_by": [],
-    "guidance_hash": "f03b1b0ed454",
+    "guidance_hash": "00a2dc181223",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -847,7 +847,7 @@
   "pro-review-pick-up": {
     "ai_hash": "0f01196ce933",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -860,7 +860,7 @@
   "pro-review-read": {
     "ai_hash": "69d6999a13ad",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -873,7 +873,7 @@
   "pro-review-read-review-guide-docs": {
     "ai_hash": "846500d95827",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -886,7 +886,7 @@
   "pro-review-review-opens-inbox-pull": {
     "ai_hash": "2dc694942bd4",
     "edited_by": [],
-    "guidance_hash": "c486cf19c1a3",
+    "guidance_hash": "9e38810cdd7f",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -899,7 +899,7 @@
   "pro-review-title": {
     "ai_hash": "c226487aa956",
     "edited_by": [],
-    "guidance_hash": "f03b1b0ed454",
+    "guidance_hash": "00a2dc181223",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -912,7 +912,7 @@
   "pro-see-how-review-works": {
     "ai_hash": "5e50566834ee",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -925,7 +925,7 @@
   "pro-start-after-buying-open-downloads": {
     "ai_hash": "b918734e0161",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -938,7 +938,7 @@
   "pro-start-buy-licence": {
     "ai_hash": "b8a426af4f97",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -951,7 +951,7 @@
   "pro-start-connect-computer": {
     "ai_hash": "7741ac5f6e88",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -964,7 +964,7 @@
   "pro-start-create-account-verify-email": {
     "ai_hash": "ee47c4b5ab66",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -977,7 +977,7 @@
   "pro-start-download-pro-client": {
     "ai_hash": "53a212fb0e31",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -990,7 +990,7 @@
   "pro-start-kicker": {
     "ai_hash": "71d71423dba5",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1003,7 +1003,7 @@
   "pro-start-lead": {
     "ai_hash": "af48c535a654",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1016,7 +1016,7 @@
   "pro-start-note": {
     "ai_hash": "bd9a8e408e1f",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1029,7 +1029,7 @@
   "pro-start-open-gitcomet-pro-choose": {
     "ai_hash": "16b979df3a40",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1042,7 +1042,7 @@
   "pro-start-read-installation-activation-guide": {
     "ai_hash": "24bcd58d1f82",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1055,7 +1055,7 @@
   "pro-start-title": {
     "ai_hash": "8cb2cdfd35ab",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1068,7 +1068,7 @@
   "pro-title": {
     "ai_hash": "e2df5d051946",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1081,7 +1081,7 @@
   "pro-try-buy-licence-download-gitcomet": {
     "ai_hash": "aa6dff5af3d2",
     "edited_by": [],
-    "guidance_hash": "10f531677c90",
+    "guidance_hash": "5d763079de44",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1094,7 +1094,7 @@
   "pro-try-read-pro-docs": {
     "ai_hash": "8e6045f745a8",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -1107,7 +1107,7 @@
   "pro-try-title": {
     "ai_hash": "d3083451a869",
     "edited_by": [],
-    "guidance_hash": "98619f93cf18",
+    "guidance_hash": "f27920426418",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

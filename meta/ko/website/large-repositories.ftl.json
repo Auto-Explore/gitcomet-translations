@@ -2,7 +2,7 @@
   "large-repositories-chromium-filtering-commit-graph-caption": {
     "ai_hash": "608afdea9a75",
     "edited_by": [],
-    "guidance_hash": "5c25fd3c7540",
+    "guidance_hash": "70c9c3221a75",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "large-repositories-chromium-kicker": {
     "ai_hash": "74c8f14f1dd9",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "large-repositories-chromium-lead": {
     "ai_hash": "d8df9a70f44a",
     "edited_by": [],
-    "guidance_hash": "9a1329bb2a4b",
+    "guidance_hash": "f51d7cb04a13",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "large-repositories-chromium-title": {
     "ai_hash": "8c81835b1808",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "large-repositories-evaluate-check-memory-over-time": {
     "ai_hash": "b10bcacc4bab",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "large-repositories-evaluate-find-older-commit": {
     "ai_hash": "29358b4d35bd",
     "edited_by": [],
-    "guidance_hash": "35ae079fa3ed",
+    "guidance_hash": "3db75db2dd40",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "large-repositories-evaluate-include-large-assets": {
     "ai_hash": "638e4a62f031",
     "edited_by": [],
-    "guidance_hash": "7ca60b05336d",
+    "guidance_hash": "e49cd0fa114d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "large-repositories-evaluate-kicker": {
     "ai_hash": "fa78a660967c",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "large-repositories-evaluate-lead": {
     "ai_hash": "592fd945211a",
     "edited_by": [],
-    "guidance_hash": "0fdf32f7fed8",
+    "guidance_hash": "86860fb5f0d1",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "large-repositories-evaluate-refresh-working-tree": {
     "ai_hash": "33b0b3a938d6",
     "edited_by": [],
-    "guidance_hash": "25faa99afd16",
+    "guidance_hash": "32d118118575",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "large-repositories-evaluate-review-large-diff": {
     "ai_hash": "aec7860c4b37",
     "edited_by": [],
-    "guidance_hash": "35ae079fa3ed",
+    "guidance_hash": "3db75db2dd40",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "large-repositories-evaluate-separate-work-progress": {
     "ai_hash": "eff68e1e44d8",
     "edited_by": [],
-    "guidance_hash": "4af75974984c",
+    "guidance_hash": "50e369fc508a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "large-repositories-evaluate-title": {
     "ai_hash": "e9e398ae62c6",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "large-repositories-heading": {
     "ai_hash": "8154ee2fa93f",
     "edited_by": [],
-    "guidance_hash": "365bfd0acc79",
+    "guidance_hash": "53ab4fc7eb26",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "large-repositories-intro": {
     "ai_hash": "3a2d651e042f",
     "edited_by": [],
-    "guidance_hash": "d2192b10825b",
+    "guidance_hash": "50bdb1b4acd0",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "large-repositories-page": {
     "ai_hash": "0305235a1eed",
     "edited_by": [],
-    "guidance_hash": "69d46672d733",
+    "guidance_hash": "5d5b8af0a65a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "large-repositories-question-can-i-narrow-monorepo": {
     "ai_hash": "b93ba74088c7",
     "edited_by": [],
-    "guidance_hash": "013153710bb7",
+    "guidance_hash": "a6e6deb33bc3",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "large-repositories-question-does-free-client-support": {
     "ai_hash": "1387de3f4469",
     "edited_by": [],
-    "guidance_hash": "365bfd0acc79",
+    "guidance_hash": "53ab4fc7eb26",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "large-repositories-question-does-gitcomet-need-entire": {
     "ai_hash": "0a44cdf23c62",
     "edited_by": [],
-    "guidance_hash": "97cac5badf9d",
+    "guidance_hash": "0d38cf7e7c4c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "large-repositories-questions-title": {
     "ai_hash": "1f30928717a5",
     "edited_by": [],
-    "guidance_hash": "365bfd0acc79",
+    "guidance_hash": "53ab4fc7eb26",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -262,7 +262,7 @@
   "large-repositories-watch-history-search": {
     "ai_hash": "3ba907510335",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

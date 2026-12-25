@@ -8,7 +8,7 @@ order: 15
 origin: ai
 ---
 
-mergeは、ある開発の流れの変更を別の流れに結合します。通常は、ある[branch](../branch/)のcommitを現在のbranchに取り込みます。
+merge（マージ）は、ある開発の流れの変更を別の流れに結合します。通常は、ある[branch](../branch/)のcommitを現在のbranchに取り込みます。
 
 mergeすると、Gitは既存のcommitと履歴を残したまま、2つの作業の流れがそこで合流したことを記録します。これが、commitを別の場所で再適用して書き換える[rebase](../rebase/)との大きな違いの1つです。
 

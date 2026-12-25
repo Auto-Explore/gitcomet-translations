@@ -8,7 +8,7 @@ order: 8
 origin: ai
 ---
 
-staging areaには、次のcommitのために選んだ変更が入ります。
+staging area（ステージングエリア）には、次のcommitのために選んだ変更が入ります。
 
 **index**と呼ばれることもあります。
 

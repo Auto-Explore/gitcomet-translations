@@ -2,7 +2,7 @@
   "compare-github-desktop-compare-workflows": {
     "ai_hash": "137163f71387",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "compare-github-desktop-heading": {
     "ai_hash": "2b7a7a11a4fd",
     "edited_by": [],
-    "guidance_hash": "5f6634c21093",
+    "guidance_hash": "df4ead7c6a12",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "compare-github-desktop-intro": {
     "ai_hash": "26cc22d6b47e",
     "edited_by": [],
-    "guidance_hash": "32e89e8d2302",
+    "guidance_hash": "3fc7095cdc0a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "compare-github-desktop-page": {
     "ai_hash": "10832f570bfd",
     "edited_by": [],
-    "guidance_hash": "cdb802a3b9b8",
+    "guidance_hash": "8cc8fda106fd",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "compare-github-desktop-question-can-i-commit-only": {
     "ai_hash": "44c46b6c04ee",
     "edited_by": [],
-    "guidance_hash": "618f4e6136f7",
+    "guidance_hash": "6e1a39c4fbe9",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "compare-github-desktop-question-can-i-review-pull": {
     "ai_hash": "fc9828426ec2",
     "edited_by": [],
-    "guidance_hash": "fcf60be1fbc2",
+    "guidance_hash": "dc1f0d8ec592",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "compare-github-desktop-question-do-i-need-clone": {
     "ai_hash": "3e55dbca7db1",
     "edited_by": [],
-    "guidance_hash": "37a642833f55",
+    "guidance_hash": "8bd886c7eb6f",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "compare-github-desktop-question-there-github-desktop-alternative": {
     "ai_hash": "c39e5a115377",
     "edited_by": [],
-    "guidance_hash": "773b7054ff97",
+    "guidance_hash": "5d676da3e3c4",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "compare-github-desktop-questions-title": {
     "ai_hash": "daca8c49c3dd",
     "edited_by": [],
-    "guidance_hash": "7b8944e44c78",
+    "guidance_hash": "31268dcf35e8",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "compare-github-desktop-switch-check-git-sign": {
     "ai_hash": "fecbb341e843",
     "edited_by": [],
-    "guidance_hash": "3b434c214fea",
+    "guidance_hash": "02e5f7bcf226",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "compare-github-desktop-switch-find-folder": {
     "ai_hash": "0c3d36902465",
     "edited_by": [],
-    "guidance_hash": "03d910a8ca80",
+    "guidance_hash": "6be0ba001c26",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "compare-github-desktop-switch-kicker": {
     "ai_hash": "8d7db6e3910e",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "compare-github-desktop-switch-open-gitcomet": {
     "ai_hash": "9c23c1d86c72",
     "edited_by": [],
-    "guidance_hash": "d601873b4413",
+    "guidance_hash": "3dc299f381b1",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "compare-github-desktop-switch-title": {
     "ai_hash": "97672d2568f4",
     "edited_by": [],
-    "guidance_hash": "9a1329bb2a4b",
+    "guidance_hash": "f51d7cb04a13",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "compare-github-desktop-watch-line-staging": {
     "ai_hash": "7d632db0d59f",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "compare-github-desktop-workflows-check-out-github-pull": {
     "ai_hash": "a8f6f019594d",
     "edited_by": [],
-    "guidance_hash": "934323bba8c8",
+    "guidance_hash": "c8f14a5d5670",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "compare-github-desktop-workflows-commit-selected-changes": {
     "ai_hash": "d80133962f75",
     "edited_by": [],
-    "guidance_hash": "35ae079fa3ed",
+    "guidance_hash": "3db75db2dd40",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "compare-github-desktop-workflows-compare-desktop-git-workflows-label": {
     "ai_hash": "b77df03e7403",
     "edited_by": [],
-    "guidance_hash": "365bfd0acc79",
+    "guidance_hash": "53ab4fc7eb26",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "compare-github-desktop-workflows-compare-local-branches-free": {
     "ai_hash": "13f17298223b",
     "edited_by": [],
-    "guidance_hash": "8f47a24d87b2",
+    "guidance_hash": "f51460dd5740",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "compare-github-desktop-workflows-gitcomet-free-gitcomet-pro": {
     "ai_hash": "e721379f28a1",
     "edited_by": [],
-    "guidance_hash": "4a45b3b8952f",
+    "guidance_hash": "036d965e2b0a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -262,7 +262,7 @@
   "compare-github-desktop-workflows-include-files-select-changed": {
     "ai_hash": "1890b19945b5",
     "edited_by": [],
-    "guidance_hash": "35ae079fa3ed",
+    "guidance_hash": "3db75db2dd40",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -275,7 +275,7 @@
   "compare-github-desktop-workflows-install-official-client": {
     "ai_hash": "c5c2836dce4e",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -288,7 +288,7 @@
   "compare-github-desktop-workflows-kicker": {
     "ai_hash": "7e991f82224a",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -301,7 +301,7 @@
   "compare-github-desktop-workflows-linux-windows-macos-x64": {
     "ai_hash": "cf90d6c10ce2",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -314,7 +314,7 @@
   "compare-github-desktop-workflows-note": {
     "ai_hash": "27f8c23e5012",
     "edited_by": [],
-    "guidance_hash": "9db126090b91",
+    "guidance_hash": "d9c03719a8b3",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -327,7 +327,7 @@
   "compare-github-desktop-workflows-review-pull-request": {
     "ai_hash": "583ef2c6eff6",
     "edited_by": [],
-    "guidance_hash": "e35698e554b1",
+    "guidance_hash": "0ed4b7699cf9",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -340,7 +340,7 @@
   "compare-github-desktop-workflows-stage-lines-hunks-files": {
     "ai_hash": "533fd978d2f7",
     "edited_by": [],
-    "guidance_hash": "3945552a8425",
+    "guidance_hash": "65d94dfa9358",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -353,7 +353,7 @@
   "compare-github-desktop-workflows-task": {
     "ai_hash": "01dfd369cfa7",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -366,7 +366,7 @@
   "compare-github-desktop-workflows-title": {
     "ai_hash": "c173c93b775d",
     "edited_by": [],
-    "guidance_hash": "365bfd0acc79",
+    "guidance_hash": "53ab4fc7eb26",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -379,7 +379,7 @@
   "compare-github-desktop-workflows-windows-macos": {
     "ai_hash": "e6743655fc34",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

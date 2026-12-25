@@ -9,7 +9,7 @@ order: 20
 origin: ai
 ---
 
-Submodule एक अलग Git [repository](../repository/) है, जिसे parent repository के अंदर एक निश्चित revision पर track किया जाता है।
+Submodule (सबमॉड्यूल) एक अलग Git [repository](../repository/) है, जिसे parent repository के अंदर एक निश्चित revision पर track किया जाता है।
 
 दूसरे शब्दों में, एक repository दूसरी repository को nested dependency के रूप में शामिल कर सकती है, और दोनों के इतिहास एक repository में नहीं मिलते।
 

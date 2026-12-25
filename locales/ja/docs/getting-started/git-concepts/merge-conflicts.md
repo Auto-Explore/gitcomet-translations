@@ -8,7 +8,7 @@ order: 16
 origin: ai
 ---
 
-Gitが2組の変更を自動的に結合できないとき、mergeのconflictが起きます。
+Gitが2組の変更を自動的に結合できないとき、mergeのconflict（コンフリクト、競合）が起きます。
 
 mergeツールの設定と連携の詳細は、[差分・mergeツール](/diff-and-merge-tools/)をご覧ください。
 

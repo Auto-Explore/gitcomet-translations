@@ -2,7 +2,7 @@
   "compare-sourcetree-differences-assisted-conflict-resolution": {
     "ai_hash": "965d03bd4687",
     "edited_by": [],
-    "guidance_hash": "e119d591f672",
+    "guidance_hash": "5a84ea0d3f72",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "compare-sourcetree-differences-doubles-as-mergetool": {
     "ai_hash": "795a1201f70c",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "compare-sourcetree-differences-kicker": {
     "ai_hash": "25a3b903f252",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "compare-sourcetree-differences-maturity": {
     "ai_hash": "00c9f20626a6",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "compare-sourcetree-differences-no-account": {
     "ai_hash": "20da1e57f3f4",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "compare-sourcetree-differences-note": {
     "ai_hash": "19c6e5e4a441",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "compare-sourcetree-differences-open-source": {
     "ai_hash": "8651c2cd10ea",
     "edited_by": [],
-    "guidance_hash": "5c4da96833be",
+    "guidance_hash": "90b66b51bc0c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "compare-sourcetree-differences-see-clients-we-did": {
     "ai_hash": "172c7b08bf50",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "compare-sourcetree-differences-staging-granularity": {
     "ai_hash": "26d6764182b6",
     "edited_by": [],
-    "guidance_hash": "7767a2d543d2",
+    "guidance_hash": "a2c112eb92e2",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "compare-sourcetree-differences-title": {
     "ai_hash": "9d2a9a8adf2f",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "compare-sourcetree-differences-watch-selected-lines-become": {
     "ai_hash": "7c21cabc4555",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "compare-sourcetree-faq-title": {
     "ai_hash": "ce0775b80fe5",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "compare-sourcetree-heading": {
     "ai_hash": "6b19356de991",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "compare-sourcetree-intro": {
     "ai_hash": "3bf1a729d8f0",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "compare-sourcetree-kicker": {
     "ai_hash": "2ddd4be2e164",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "compare-sourcetree-page": {
     "ai_hash": "bf0a3624cc7b",
     "edited_by": [],
-    "guidance_hash": "a195ec64a0a6",
+    "guidance_hash": "8ae6eb952211",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "compare-sourcetree-platforms-kicker": {
     "ai_hash": "d5f27c21ef13",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "compare-sourcetree-platforms-lead": {
     "ai_hash": "ba659494dbf5",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "compare-sourcetree-platforms-linux": {
     "ai_hash": "997a3e6ddde9",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "compare-sourcetree-platforms-macos": {
     "ai_hash": "37a1d4b053e5",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -262,7 +262,7 @@
   "compare-sourcetree-platforms-title": {
     "ai_hash": "4a6f78f93844",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -275,7 +275,7 @@
   "compare-sourcetree-platforms-windows": {
     "ai_hash": "9303a751aca0",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -288,7 +288,7 @@
   "compare-sourcetree-question-can-gitcomet-do-interactive": {
     "ai_hash": "de87809f48a3",
     "edited_by": [],
-    "guidance_hash": "26085b46bc8e",
+    "guidance_hash": "a6dd6645bbae",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -301,7 +301,7 @@
   "compare-sourcetree-question-gitcomet-free-replacement-sourcetree": {
     "ai_hash": "9f4ac2f2b176",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -314,7 +314,7 @@
   "compare-sourcetree-question-has-gitcomet-been-benchmarked": {
     "ai_hash": "8dcd1b9d6470",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -327,7 +327,7 @@
   "compare-sourcetree-question-there-sourcetree-linux": {
     "ai_hash": "4929f97bb226",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -340,7 +340,7 @@
   "compare-sourcetree-try-migration-gitcomet-most-often": {
     "ai_hash": "e8fc617625fa",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -353,7 +353,7 @@
   "compare-sourcetree-try-title": {
     "ai_hash": "0882f2197db6",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

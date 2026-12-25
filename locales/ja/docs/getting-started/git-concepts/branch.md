@@ -9,7 +9,7 @@ order: 12
 origin: ai
 ---
 
-branchは、[リポジトリ](../repository/)の中にある名前の付いた開発の流れです。実際には、branchはcommitを指すラベルで、そのbranchに新しいcommitを追加すると、ラベルも一緒に前へ進みます。
+branch（ブランチ）は、[リポジトリ](../repository/)の中にある名前の付いた開発の流れです。実際には、branchはcommitを指すラベルで、そのbranchに新しいcommitを追加すると、ラベルも一緒に前へ進みます。
 
 branchはGitの中心となる考え方の1つです。ある変更に取り組みながら、別の変更に影響を与えずに済むからです。安定した共有の作業は通常`main`に置き、新機能は`feature/login`、不具合の修正は`fix/startup-crash`のようなbranchで進めます。それぞれのbranchが、その作業にcommit履歴の中での居場所を与えます。
 

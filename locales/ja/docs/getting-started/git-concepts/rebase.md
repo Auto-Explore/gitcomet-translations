@@ -8,7 +8,7 @@ order: 17
 origin: ai
 ---
 
-rebaseは、branchのcommitを別のベースcommitの上に再適用して、branchを書き換えます。
+rebase（リベース）は、branchのcommitを別のベースcommitの上に再適用して、branchを書き換えます。
 
 つまりGitは、ある作業の流れのcommitを取り出し、履歴の別の場所に新しいcommitとして適用し直します。
 

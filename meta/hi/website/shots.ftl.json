@@ -2,7 +2,7 @@
   "shot-blame": {
     "ai_hash": "cbaaf7839031",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "shot-branch-actions": {
     "ai_hash": "f3d56da660e0",
     "edited_by": [],
-    "guidance_hash": "441480939b4a",
+    "guidance_hash": "af5e9dfc6776",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "shot-command-palette": {
     "ai_hash": "58f91f40a96d",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "shot-commit-actions": {
     "ai_hash": "b2e7c1a6355f",
     "edited_by": [],
-    "guidance_hash": "435a542a3f82",
+    "guidance_hash": "53d1548d4759",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "shot-diff-split": {
     "ai_hash": "75e2fd7a7cd9",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "shot-history-graph": {
     "ai_hash": "bdeb64d1b436",
     "edited_by": [],
-    "guidance_hash": "ab07ef7179e5",
+    "guidance_hash": "2a50883e584a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "shot-history-overview": {
     "ai_hash": "6e2d2424fe3b",
     "edited_by": [],
-    "guidance_hash": "69444852a1d2",
+    "guidance_hash": "98738a676454",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "shot-line-staging": {
     "ai_hash": "67ef44ad7169",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "shot-line-staging-control": {
     "ai_hash": "43907aa36d80",
     "edited_by": [],
-    "guidance_hash": "59291139244b",
+    "guidance_hash": "3e4ebf585a10",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "shot-markdown-mermaid": {
     "ai_hash": "37f8a716aa53",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "shot-merge-3way": {
     "ai_hash": "7ae741bd115e",
     "edited_by": [],
-    "guidance_hash": "dc9d5d20df06",
+    "guidance_hash": "f73e67598177",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "shot-rebase-interactive": {
     "ai_hash": "b57233f33c8a",
     "edited_by": [],
-    "guidance_hash": "7195084dc97b",
+    "guidance_hash": "780b07095f77",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "shot-staging-actions": {
     "ai_hash": "2b69dca42fe9",
     "edited_by": [],
-    "guidance_hash": "59291139244b",
+    "guidance_hash": "3e4ebf585a10",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "shot-theme-dark": {
     "ai_hash": "fb8bd5d36723",
     "edited_by": [],
-    "guidance_hash": "a50cc0848ad5",
+    "guidance_hash": "abbbde82ee8d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "shot-theme-light": {
     "ai_hash": "efa7a521bc96",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "shot-theme-sunset-veil": {
     "ai_hash": "17acf8ab85c5",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "shot-theme-tokyo-night": {
     "ai_hash": "b3e31108469b",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "shot-workspaces": {
     "ai_hash": "77ea1e750555",
     "edited_by": [],
-    "guidance_hash": "743adb72cd35",
+    "guidance_hash": "522a62ac39f7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

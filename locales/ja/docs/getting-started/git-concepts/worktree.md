@@ -9,7 +9,7 @@ order: 6
 origin: ai
 ---
 
-worktreeは、checkoutした[リポジトリ](../repository/)の、現在ディスク上にあるファイル一式です。
+worktree（ワークツリー）は、checkout（チェックアウト）した[リポジトリ](../repository/)の、現在ディスク上にあるファイル一式です。
 
 簡単に言えば、今エディターで見て編集できるプロジェクトのバージョンです。
 

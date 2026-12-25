@@ -2,7 +2,7 @@
   "self-hosted-compare-pro-licences": {
     "ai_hash": "7e9dcda3de52",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "self-hosted-connect-approve-one-repository": {
     "ai_hash": "0387542802a6",
     "edited_by": [],
-    "guidance_hash": "4ee1acba625d",
+    "guidance_hash": "bd5b915b9239",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "self-hosted-connect-connect-host": {
     "ai_hash": "6c8529d02770",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "self-hosted-connect-kicker": {
     "ai_hash": "0d8619aae051",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "self-hosted-connect-lead": {
     "ai_hash": "bf5690af6eb8",
     "edited_by": [],
-    "guidance_hash": "94e0d98c7632",
+    "guidance_hash": "f7d07b2200f0",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "self-hosted-connect-note": {
     "ai_hash": "1b69435a7acd",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "self-hosted-connect-submit-review": {
     "ai_hash": "39c0a7efc183",
     "edited_by": [],
-    "guidance_hash": "930fc5017695",
+    "guidance_hash": "9c3c427ea523",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "self-hosted-connect-title": {
     "ai_hash": "aa1e76e9e7a8",
     "edited_by": [],
-    "guidance_hash": "b81a100cd675",
+    "guidance_hash": "ea1ce85e12c7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "self-hosted-heading": {
     "ai_hash": "b54fbdc0cf7d",
     "edited_by": [],
-    "guidance_hash": "277aaf6f1249",
+    "guidance_hash": "5f39bd6d6a82",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "self-hosted-hosts-kicker": {
     "ai_hash": "3cee17979632",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "self-hosted-hosts-lead": {
     "ai_hash": "e6ca130da540",
     "edited_by": [],
-    "guidance_hash": "bd2b546a7773",
+    "guidance_hash": "238812fe4887",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "self-hosted-hosts-title": {
     "ai_hash": "77cf81079489",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "self-hosted-intro": {
     "ai_hash": "803a97b03e0d",
     "edited_by": [],
-    "guidance_hash": "1c5178cd191e",
+    "guidance_hash": "da4c5a6b7881",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "self-hosted-page": {
     "ai_hash": "1f739c11c451",
     "edited_by": [],
-    "guidance_hash": "23dcc93e372b",
+    "guidance_hash": "873f0841b272",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "self-hosted-question-does-connecting-forge-give": {
     "ai_hash": "d258d7630671",
     "edited_by": [],
-    "guidance_hash": "4fc8fa0b2f78",
+    "guidance_hash": "cb5b15bb36ee",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "self-hosted-question-does-my-self-hosted": {
     "ai_hash": "0055502429b0",
     "edited_by": [],
-    "guidance_hash": "c82c2a97288f",
+    "guidance_hash": "ac452ed030d5",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "self-hosted-question-gitcomet-pro-licence-required": {
     "ai_hash": "ba29392054e3",
     "edited_by": [],
-    "guidance_hash": "06fc2b8edf10",
+    "guidance_hash": "18d8b8d16e70",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "self-hosted-question-where-do-forge-tokens": {
     "ai_hash": "8ac00ffabd0e",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "self-hosted-questions-title": {
     "ai_hash": "ede3a470fd45",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "self-hosted-watch-review": {
     "ai_hash": "32bda1132f6a",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

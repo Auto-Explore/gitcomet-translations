@@ -2,7 +2,7 @@
   "download-faq-title": {
     "ai_hash": "b05486841060",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "download-page": {
     "ai_hash": "48b4b7d5cab7",
     "edited_by": [],
-    "guidance_hash": "6873f348fa91",
+    "guidance_hash": "c6944ccba599",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "download-question-do-i-need-git": {
     "ai_hash": "02ada212a5f9",
     "edited_by": [],
-    "guidance_hash": "69d46672d733",
+    "guidance_hash": "5d5b8af0a65a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "download-question-downloads-signed": {
     "ai_hash": "a4fc8a1032dc",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "download-question-gitcomet-free-download": {
     "ai_hash": "4b17ebe42d76",
     "edited_by": [],
-    "guidance_hash": "6873f348fa91",
+    "guidance_hash": "c6944ccba599",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "download-question-which-architectures-supported": {
     "ai_hash": "fe579cb3d913",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "download-requirements-desktop-session": {
     "ai_hash": "46a6880c9448",
     "edited_by": [],
-    "guidance_hash": "6873f348fa91",
+    "guidance_hash": "c6944ccba599",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "download-requirements-git-2-53-newer": {
     "ai_hash": "61026fb80ce6",
     "edited_by": [],
-    "guidance_hash": "75f1dfd78168",
+    "guidance_hash": "2a34df540432",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "download-requirements-kicker": {
     "ai_hash": "e674f5556396",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "download-requirements-no-account-required": {
     "ai_hash": "b060b9cb304d",
     "edited_by": [],
-    "guidance_hash": "365bfd0acc79",
+    "guidance_hash": "53ab4fc7eb26",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "download-requirements-note": {
     "ai_hash": "da8e66568bdc",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "download-requirements-title": {
     "ai_hash": "fe3086db02b1",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "download-try-follow-first-commit-guide": {
     "ai_hash": "b7511673fd5f",
     "edited_by": [],
-    "guidance_hash": "cc8effcdd717",
+    "guidance_hash": "048fd128a3e6",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "download-try-title": {
     "ai_hash": "fe13b73fbc33",
     "edited_by": [],
-    "guidance_hash": "d8427d138395",
+    "guidance_hash": "f9b61b3e4a3d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "download-try-use-as-mergetool": {
     "ai_hash": "0434c006ad02",
     "edited_by": [],
-    "guidance_hash": "4cb0089496dd",
+    "guidance_hash": "b7de3954ff43",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

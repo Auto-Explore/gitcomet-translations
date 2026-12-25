@@ -2,7 +2,7 @@
   "merge-tool-controls-align-lines-by-hand": {
     "ai_hash": "398d89ff3526",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -15,7 +15,7 @@
   "merge-tool-controls-jump-what-unresolved": {
     "ai_hash": "7f152ecd3be5",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -28,7 +28,7 @@
   "merge-tool-controls-kicker": {
     "ai_hash": "ed31fbb483ee",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -41,7 +41,7 @@
   "merge-tool-controls-not-just-text": {
     "ai_hash": "a84cc5eee902",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -54,7 +54,7 @@
   "merge-tool-controls-pick-side-both": {
     "ai_hash": "9dabd3a1061e",
     "edited_by": [],
-    "guidance_hash": "6937faabe80f",
+    "guidance_hash": "70eef65ee7b3",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -67,7 +67,7 @@
   "merge-tool-controls-split-join-conflicts": {
     "ai_hash": "5803db80b0f7",
     "edited_by": [],
-    "guidance_hash": "6937faabe80f",
+    "guidance_hash": "70eef65ee7b3",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -80,7 +80,7 @@
   "merge-tool-controls-three-columns-output": {
     "ai_hash": "21f4e623580c",
     "edited_by": [],
-    "guidance_hash": "409bb908202a",
+    "guidance_hash": "24e6b908edc4",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -93,7 +93,7 @@
   "merge-tool-controls-title": {
     "ai_hash": "cdd44a88e401",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -106,7 +106,7 @@
   "merge-tool-correctness-end-end-tool-tests": {
     "ai_hash": "d086ab496324",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -119,7 +119,7 @@
   "merge-tool-correctness-kicker": {
     "ai_hash": "6055d8066cf1",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -132,7 +132,7 @@
   "merge-tool-correctness-lead": {
     "ai_hash": "575434481157",
     "edited_by": [],
-    "guidance_hash": "070e8c1dd950",
+    "guidance_hash": "72da33ac1682",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -145,7 +145,7 @@
   "merge-tool-correctness-parity-git": {
     "ai_hash": "9c905073d997",
     "edited_by": [],
-    "guidance_hash": "6d2bed4637aa",
+    "guidance_hash": "0c345a5ed491",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -158,7 +158,7 @@
   "merge-tool-correctness-regression-corpus": {
     "ai_hash": "9ee0f5949cdd",
     "edited_by": [],
-    "guidance_hash": "1641359cef23",
+    "guidance_hash": "63e9c3a00b0e",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -171,7 +171,7 @@
   "merge-tool-correctness-title": {
     "ai_hash": "e0dc4dc66486",
     "edited_by": [],
-    "guidance_hash": "bd2b546a7773",
+    "guidance_hash": "238812fe4887",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -184,7 +184,7 @@
   "merge-tool-faq-title": {
     "ai_hash": "d319d78be948",
     "edited_by": [],
-    "guidance_hash": "bd2b546a7773",
+    "guidance_hash": "238812fe4887",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -197,7 +197,7 @@
   "merge-tool-heading": {
     "ai_hash": "a6675d7b2c72",
     "edited_by": [],
-    "guidance_hash": "6d8ef35c42ee",
+    "guidance_hash": "7d504eb1027c",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -210,7 +210,7 @@
   "merge-tool-how-resolution-works": {
     "ai_hash": "db872e0f8d2c",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -223,7 +223,7 @@
   "merge-tool-intro": {
     "ai_hash": "aca8bd5ee2cf",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -236,7 +236,7 @@
   "merge-tool-page": {
     "ai_hash": "6d9e4ec24868",
     "edited_by": [],
-    "guidance_hash": "a998602953c7",
+    "guidance_hash": "47e48eea605d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -249,7 +249,7 @@
   "merge-tool-question-can-gitcomet-merge-without": {
     "ai_hash": "72e665c5fda3",
     "edited_by": [],
-    "guidance_hash": "73362bf4ac38",
+    "guidance_hash": "677b16474b45",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -262,7 +262,7 @@
   "merge-tool-question-can-i-use-gitcomet": {
     "ai_hash": "a83f41326559",
     "edited_by": [],
-    "guidance_hash": "a195ec64a0a6",
+    "guidance_hash": "8ae6eb952211",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -275,7 +275,7 @@
   "merge-tool-question-does-merge-tool-resolve": {
     "ai_hash": "ecb5f10d48ea",
     "edited_by": [],
-    "guidance_hash": "73362bf4ac38",
+    "guidance_hash": "677b16474b45",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -288,7 +288,7 @@
   "merge-tool-question-gitcomet-drop-replacement-kdiff3": {
     "ai_hash": "6b29f3a7993c",
     "edited_by": [],
-    "guidance_hash": "a195ec64a0a6",
+    "guidance_hash": "8ae6eb952211",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -301,7 +301,7 @@
   "merge-tool-resolver-identical-sides": {
     "ai_hash": "91bd452379a1",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -314,7 +314,7 @@
   "merge-tool-resolver-kicker": {
     "ai_hash": "f9e850d82493",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -327,7 +327,7 @@
   "merge-tool-resolver-lead": {
     "ai_hash": "344ddb2581c8",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -340,7 +340,7 @@
   "merge-tool-resolver-note": {
     "ai_hash": "ab58a299337e",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -353,7 +353,7 @@
   "merge-tool-resolver-only-one-side-changed": {
     "ai_hash": "1fcb03b45987",
     "edited_by": [],
-    "guidance_hash": "930fc5017695",
+    "guidance_hash": "9c3c427ea523",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -366,7 +366,7 @@
   "merge-tool-resolver-split-into-smaller-chunks": {
     "ai_hash": "00b3314b3253",
     "edited_by": [],
-    "guidance_hash": "6937faabe80f",
+    "guidance_hash": "70eef65ee7b3",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -379,7 +379,7 @@
   "merge-tool-resolver-title": {
     "ai_hash": "31f46f21fed7",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -392,7 +392,7 @@
   "merge-tool-setup-configurable-match-team": {
     "ai_hash": "a65befcf38d6",
     "edited_by": [],
-    "guidance_hash": "9b5094fc9f05",
+    "guidance_hash": "dcfe99ad2231",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -405,7 +405,7 @@
   "merge-tool-setup-configure-git": {
     "ai_hash": "9d9a354f679f",
     "edited_by": [],
-    "guidance_hash": "9a31cbcdc559",
+    "guidance_hash": "9c16b77a87a7",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -418,7 +418,7 @@
   "merge-tool-setup-existing-scripts-keep-working": {
     "ai_hash": "1c1468f47746",
     "edited_by": [],
-    "guidance_hash": "318537cd5f2e",
+    "guidance_hash": "ab36a15eda25",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -431,7 +431,7 @@
   "merge-tool-setup-kicker": {
     "ai_hash": "0d8619aae051",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -444,7 +444,7 @@
   "merge-tool-setup-lead": {
     "ai_hash": "e9100de2fb13",
     "edited_by": [],
-    "guidance_hash": "a195ec64a0a6",
+    "guidance_hash": "8ae6eb952211",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -457,7 +457,7 @@
   "merge-tool-setup-note": {
     "ai_hash": "f0024f853f1b",
     "edited_by": [],
-    "guidance_hash": "e4b428d44de5",
+    "guidance_hash": "f8128cce481a",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -470,7 +470,7 @@
   "merge-tool-setup-note-2": {
     "ai_hash": "8b7926840cf9",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -483,7 +483,7 @@
   "merge-tool-setup-title": {
     "ai_hash": "9ea90d925642",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -496,7 +496,7 @@
   "merge-tool-setup-undo": {
     "ai_hash": "c1171552a68a",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -509,7 +509,7 @@
   "merge-tool-setup-works-without-display": {
     "ai_hash": "d964a0531358",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -522,7 +522,7 @@
   "merge-tool-shot-merge-conflict-demonstration-label": {
     "ai_hash": "85afdeb220b3",
     "edited_by": [],
-    "guidance_hash": "9b5094fc9f05",
+    "guidance_hash": "dcfe99ad2231",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -535,7 +535,7 @@
   "merge-tool-try-then-find-out-next": {
     "ai_hash": "89846042d2ff",
     "edited_by": [],
-    "guidance_hash": "6937faabe80f",
+    "guidance_hash": "70eef65ee7b3",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -548,7 +548,7 @@
   "merge-tool-try-title": {
     "ai_hash": "778e69565b73",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,
@@ -561,7 +561,7 @@
   "merge-tool-use-as-mergetool": {
     "ai_hash": "2125d027296a",
     "edited_by": [],
-    "guidance_hash": "f370e9f725d9",
+    "guidance_hash": "05be0cec131d",
     "origin": "ai",
     "panel": null,
     "reused_from": null,

@@ -8,7 +8,7 @@ order: 18
 origin: ai
 ---
 
-يطبّق cherry-pick تغييرات [commit](../commit/) موجود على branch آخر في شكل commit جديد.
+يطبّق cherry-pick (الانتقاء) تغييرات [commit](../commit/) موجود على branch آخر في شكل commit جديد.
 
 هي طريقة لنسخ تغيير محدد من دون تنفيذ merge للـ [branch](../branch/) الذي جاء منه التغيير كاملًا.
 
